@@ -2,6 +2,15 @@
 
 # Moins chercher, mieux servir
 
+<p align="center">
+<a href="https://sandrineanne.github.io/moins-chercher-mieux-servir/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="205" alt="Ouvrir l'outil, sans compte"></a>
+<a href="https://sandrineanne.github.io/moins-chercher-mieux-servir/Kit-moins-chercher-mieux-servir.zip"><img src="https://sandrineanne.github.io/images/boutons/telecharger.png" width="205" alt="Télécharger, pour s'en servir sans internet"></a>
+<a href="https://sandrineanne.github.io/mettre-a-jour/#bazar-compris"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="205" alt="Mettre à jour, pas à pas, sans rien casser"></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=bazar-compris"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="205" alt="Poser une question sur une carte postale"></a>
+</p>
+
+<p align="center"><b>Première visite ici ?</b> Rien à comprendre, rien à casser, pas de compte à créer. <a href="https://sandrineanne.github.io/premiere-visite/">GitHub, en deux minutes</a></p>
+
 **Derrière chaque dossier, quelqu'un attend une réponse : un habitant, un client, un patient, un collègue.** Et derrière chaque réponse, il y a souvent « Nouveau dossier (2) ».
 
 Deux outils pour les dossiers partagés en désordre. **Bazar compris** trouve le bon fichier tout de suite. **Dossiers au clair** aide à ranger, sans rien toucher.
