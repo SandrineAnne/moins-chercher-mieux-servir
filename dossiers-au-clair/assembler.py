@@ -60,7 +60,7 @@ def assembler(essai=False):
     page = bloc(page, "script", "code-outil", outil)
     # le navigateur n'exécute que ces deux scripts, reconnus à leur empreinte, et refuse toute connexion
     empreintes = " ".join("'sha256-" + base64.b64encode(hashlib.sha256(c.encode()).digest()).decode() + "'" for c in (aide, outil))
-    page = page.replace("'EMPREINTES'", empreintes).replace('content="VERSION"', 'content="%s"' % VERSION)
+    page = page.replace("'EMPREINTES'", empreintes).replace('content="VERSION"', 'content="%s"' % VERSION).replace("{{NUMERO}}", VERSION)
     # l'outil lit, il ne change rien : ces instructions ne doivent jamais y entrer
     interdits = re.findall(r"showDirectoryPicker|createWritable|removeEntry|XMLHttpRequest|\bfetch\(|sendBeacon|WebSocket", outil + aide)
     assert not interdits, interdits

@@ -12,6 +12,8 @@ Deux outils pour les dossiers partagés en désordre. **Bazar compris** trouve l
 >
 > 🧪 **Essayés pour de vrai.** Les deux outils ont été essayés par une agente publique sur ses propres dossiers de travail, avec des données réelles. Aucune équipe entière ne s'en est encore servie. Rien de ces dossiers n'est dans ce dépôt : tous les exemples sont inventés.
 >
+> 🔄 **Déjà téléchargés ?** Les mettre à jour, pas à pas : [Bazar compris](https://sandrineanne.github.io/mettre-a-jour/#bazar-compris), [Dossiers au clair](https://sandrineanne.github.io/mettre-a-jour/#dossiers-au-clair). Rien d'urgent, rien à casser.
+>
 > 🤝 **Un commun numérique.** Gratuit, libre, à utiliser, à adapter et à améliorer ensemble.
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/), sans compte.

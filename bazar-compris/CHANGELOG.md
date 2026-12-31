@@ -1,5 +1,9 @@
 # Journal des versions
 
+## [0.6.2] — 2026-12-31
+
+- **Mettre à jour sans crainte** : dans « Aide », un lien dit si le fichier téléchargé est à jour, et une page explique comment le remplacer, pas à pas, sans perdre son travail. Rien ne part tout seul : il faut cliquer.
+
 ## [0.6.1] — 2026-12-31
 - **Un vocabulaire partagé avec Dossiers au clair** : environ 3 000 mots de plus pour reconnaître les missions des collectivités.
 - Les abréviations courantes en mairie sont comprises : « urba », « compta », « biblio », « périsco ».

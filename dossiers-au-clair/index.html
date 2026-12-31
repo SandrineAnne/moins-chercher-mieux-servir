@@ -2,9 +2,9 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pEhx3AUNhh1S8bAabCcHz5X3oFUh7fLQqjHRq6C7aXA=' 'sha256-2FCYbVq/UlyDEmfJ3GLGCe9AsyghPBqX4nwoS0oK8cM='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pEhx3AUNhh1S8bAabCcHz5X3oFUh7fLQqjHRq6C7aXA=' 'sha256-6GPVvu14eBLO0WH3YsTxjSlMCabURchx4+GjSABntcw='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="application-version" content="0.2.1">
+<meta name="application-version" content="0.2.2">
 <title>Dossiers au clair</title>
 <style id="style-aide">/* ================= Prise en main intégrée — module générique (v1.3.2) ==========   --pem-accent : turquoise (repères, contours) · --pem-fonce : bleu foncé (boutons, titres)
    --pem-focus : couleur du contour de focus clavier ; elle doit garder au moins 3 contre 1 avec le fond
@@ -521,7 +521,7 @@ body:has(.cadre-pied) .annonce{bottom:74px}
 <footer class="pied">
   <p id="pied-guide"></p>
   <p>Un défaut, une idée ? <a href="https://sandrineanne.github.io/ecrire/?outil=dossiers-au-clair" target="_blank" rel="noopener noreferrer">Écrire une carte postale</a>, sans compte. Le code : <a href="https://github.com/SandrineAnne/moins-chercher-mieux-servir/tree/main/dossiers-au-clair" target="_blank" rel="noopener noreferrer">dépôt GitHub</a>.</p>
-  <p class="garde"><b>Au travail :</b> les documents d’un service citent des gens. L’avis du DPO et du RSSI avant de s’en servir. Aucun de ces documents dans une IA. Une personne vérifie et décide. <a href="https://sandrineanne.github.io/mentions/#travail" target="_blank" rel="noopener noreferrer">Précautions et mentions légales</a>.</p>
+  <p class="garde"><b>Au travail :</b> les documents d’un service citent des gens. L’avis du DPO et du RSSI avant de s’en servir. Aucun de ces documents dans une IA. Une personne vérifie et décide. <a href="https://sandrineanne.github.io/mentions/#travail" target="_blank" rel="noopener noreferrer">Précautions et mentions légales</a>. <a href="https://sandrineanne.github.io/mettre-a-jour/?outil=dossiers-au-clair&amp;v=0.2.2" target="_blank" rel="noopener noreferrer">Vérifier si cette version est à jour</a>.</p>
   <details><summary>Accessibilité : non conforme</summary>
     <p>Cet outil n'a pas fait l'objet d'un audit d'accessibilité : il est donc déclaré non conforme. Il a été conçu pour être utilisable au clavier et avec un lecteur d'écran.</p>
     <p>Une difficulté pour l'utiliser ? En parler à la personne qui conduit la démarche, qui proposera une solution.</p></details>
@@ -531,9 +531,9 @@ body:has(.cadre-pied) .annonce{bottom:74px}
 <div class="annonce" id="annonce" role="status"></div>
 </template>
 <script id="tete" type="text/plain"><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pEhx3AUNhh1S8bAabCcHz5X3oFUh7fLQqjHRq6C7aXA=' 'sha256-2FCYbVq/UlyDEmfJ3GLGCe9AsyghPBqX4nwoS0oK8cM='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pEhx3AUNhh1S8bAabCcHz5X3oFUh7fLQqjHRq6C7aXA=' 'sha256-6GPVvu14eBLO0WH3YsTxjSlMCabURchx4+GjSABntcw='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="application-version" content="0.2.1">
+<meta name="application-version" content="0.2.2">
 <title>Dossiers au clair</title></script>
 <script id="profil" type="text/plain">{"nom": "Dossiers au clair", "titre": "Dossiers au clair", "archives": {"nom": "les Archives départementales", "mail": "", "page": "", "bordereau": ""}, "pdf": "non"}</script>
 <script id="plan-commun" type="text/plain" data-origine="Rangement proposé aux communes et intercommunalités, à valider">Code;Nom;Exemples;Mots qui y conduisent;Mots moins sûrs;Mots de tous les jours;Accès réservé;Thème INSPIRE possible;Politique votée
@@ -13776,7 +13776,7 @@ Manque : ` + x3.manque.join(" ; ")
     ];
   }
 
-  var APP_VERSION = "0.2.1",
+  var APP_VERSION = "0.2.2",
     PROFIL = JSON.parse($("profil").textContent),
     WORD3 = "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     CSV2 = "text/csv;charset=utf-8",

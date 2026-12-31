@@ -179,6 +179,13 @@ function ouvrirAide(lancer2) {
         rel: "noopener noreferrer",
         texte: "Précautions et mentions légales",
       }),
+      ". ",
+      el("a", {
+        href: "https://sandrineanne.github.io/mettre-a-jour/?outil=bazar-compris&v={{VERSION}}",
+        target: "_blank",
+        rel: "noopener noreferrer",
+        texte: "Vérifier si cette version est à jour",
+      }),
       ".",
     ),
   ),

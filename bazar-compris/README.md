@@ -16,7 +16,7 @@ Un seul fichier. Gratuit. Sans compte, sans installation, sans intelligence arti
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=bazar-compris), sans compte.
 
-<img alt="Version 0.6.1" src="https://img.shields.io/badge/version-0.6.1-1f7d9a"> <img alt="Licence EUPL 1.2" src="https://img.shields.io/badge/licence-EUPL%201.2-0b2f3d">
+<img alt="Version 0.6.2" src="https://img.shields.io/badge/version-0.6.2-1f7d9a"> <img alt="Licence EUPL 1.2" src="https://img.shields.io/badge/licence-EUPL%201.2-0b2f3d">
 
 ---
 

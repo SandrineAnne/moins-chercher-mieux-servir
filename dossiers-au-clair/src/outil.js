@@ -12296,7 +12296,7 @@ Manque : ` + x3.manque.join(" ; ")
     ];
   }
 
-  var APP_VERSION = "0.2.1",
+  var APP_VERSION = "0.2.2",
     PROFIL = JSON.parse($("profil").textContent),
     WORD3 = "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     CSV2 = "text/csv;charset=utf-8",

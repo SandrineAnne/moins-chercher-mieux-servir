@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 0.2.2 — 2026-12-31
+
+- **Mettre à jour sans crainte** : un lien en bas de l'outil dit si le fichier téléchargé est à jour, et une page explique comment le remplacer, pas à pas, sans perdre son travail. Rien ne part tout seul : il faut cliquer.
+
 ## 0.2.1 — 2026-12-31
 - Rejoint le kit « Moins chercher, mieux servir », avec Bazar compris. Les adresses changent.
 - La fabrication donne maintenant le même fichier sur tous les ordinateurs. L'outil n'a pas changé.
