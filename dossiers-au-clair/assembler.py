@@ -6,7 +6,7 @@
 
 Il faut Python 3.9 ou plus. Rien d'autre à installer.
 """
-import base64, gzip, hashlib, json, pathlib, re, sys, zipfile
+import base64, hashlib, json, pathlib, re, struct, sys, zipfile, zlib
 
 ICI = pathlib.Path(__file__).parent
 SRC = ICI / "src"
@@ -25,10 +25,17 @@ def bloc(page, balise, identifiant, contenu):
     return page
 
 
+def emballer(octets):
+    """Un fichier gzip sans compression : la compression, elle, change d'un ordinateur à l'autre."""
+    blocs = [octets[i:i + 65535] for i in range(0, len(octets), 65535)]
+    corps = b"".join(struct.pack("<BHH", n == len(blocs) - 1, len(b), 65535 - len(b)) + b for n, b in enumerate(blocs))
+    return b"\x1f\x8b\x08\x00" + b"\x00" * 4 + b"\x00\xff" + corps + struct.pack("<II", zlib.crc32(octets), len(octets))
+
+
 def exemple(nom):
-    """Les exemples inventés sont rangés en clair dans src/exemples, et compressés dans l'outil."""
+    """Les exemples inventés sont rangés en clair dans src/exemples, et emballés dans l'outil."""
     texte = json.dumps(json.loads(lire("exemples/" + nom + ".json")), ensure_ascii=False, separators=(",", ":"))
-    return base64.b64encode(gzip.compress(texte.encode(), 9, mtime=0)).decode()
+    return base64.b64encode(emballer(texte.encode())).decode()
 
 
 def assembler(essai=False):

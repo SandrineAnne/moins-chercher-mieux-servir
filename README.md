@@ -97,7 +97,7 @@ flowchart LR
 - **Aucun code étranger** : scripts reconnus à leur empreinte SHA-256.
 - **Documents piégés sans effet** : ni code exécuté, ni entité externe, ni bombe de décompression.
 - **Lecture seule**, avec les droits de la personne.
-- **Fabrication identique, à l'octet près**, sans rien télécharger.
+- **Fabrication identique** : les deux outils se refont à l'octet près, sans rien télécharger.
 
 **[Toutes les mesures, les essais et les limites](SECURITE.md)**, dont celles que la CSP n'arrête pas.
 

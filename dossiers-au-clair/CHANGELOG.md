@@ -1,7 +1,8 @@
 # Journal des versions
 
 ## 0.2.1 — 2026-12-31
-- Rejoint le kit « Moins chercher, mieux servir », avec Bazar compris. Seules les adresses changent.
+- Rejoint le kit « Moins chercher, mieux servir », avec Bazar compris. Les adresses changent.
+- La fabrication donne maintenant le même fichier sur tous les ordinateurs. L'outil n'a pas changé.
 
 ## 0.2.0 — 2026-12-31
 L'outil comprend d'emblée une mairie, une intercommunalité, un département.
