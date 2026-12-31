@@ -6,7 +6,7 @@
 
 Deux outils pour les dossiers partagés en désordre. **Bazar compris** trouve le bon fichier tout de suite. **Dossiers au clair** aide à ranger, sans rien toucher.
 
-### [➜ Ouvrir les outils](https://sandrineanne.github.io/moins-chercher-mieux-servir/) · [➜ Les découvrir en images](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html) · [➜ Les garder sur un ordinateur](https://github.com/SandrineAnne/moins-chercher-mieux-servir/raw/main/Kit-moins-chercher-mieux-servir.zip)
+### [➜ Ouvrir les outils](https://sandrineanne.github.io/moins-chercher-mieux-servir/) · [➜ Les découvrir en images](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html) · [➜ Voir les films](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html#films) · [➜ Les garder sur un ordinateur](https://github.com/SandrineAnne/moins-chercher-mieux-servir/raw/main/Kit-moins-chercher-mieux-servir.zip)
 
 > 🔒 **100 % local : rien ne sort de l'ordinateur.** Ni compte, ni installation, ni IA, ni serveur. Pour le constater : débrancher Internet, tout marche. [Les preuves](SECURITE.md).
 >
@@ -15,6 +15,15 @@ Deux outils pour les dossiers partagés en désordre. **Bazar compris** trouve l
 > 🤝 **Un commun numérique.** Gratuit, libre, à utiliser, à adapter et à améliorer ensemble.
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/), sans compte.
+
+## Les deux films
+
+Un clic ouvre la page où ils se regardent. Un peu plus d'une minute chacun, compréhensibles sans le son.
+
+| Trouver : Bazar compris, 1 min 08 | Ranger : Dossiers au clair, 1 min 14 |
+|:---:|:---:|
+| [![Une torche éclaire une montagne de papiers. Une feuille en sort : « Règlement salle VF ». Un bouton lance la lecture](images/film-bazar-compris-lecture.webp)](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html#films) | [![Un dossier vu comme une ville. Une flèche bleue arrive au quatrième arrêt : « Supprimer 14 anciennes versions ». Un bouton lance la lecture](images/film-dossiers-au-clair-lecture.webp)](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html#films) |
+| [Télécharger](https://github.com/SandrineAnne/moins-chercher-mieux-servir/raw/main/film/bazar-compris.mp4) (11 Mo) | [Télécharger](https://github.com/SandrineAnne/moins-chercher-mieux-servir/raw/main/film/dossiers-au-clair.mp4) (12 Mo) |
 
 ## Choisir son niveau
 

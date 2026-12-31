@@ -4,7 +4,7 @@
 
 **« Règlement VF », « Règlement V3 def », « copie de Règlement (2) » : lequel est le bon ?** Dans un dossier partagé, tout le monde a déjà posé cette question. Cet outil lit le dossier et répond : voici le plus à jour, voici pourquoi, et voici la phrase cherchée.
 
-[**Ouvrir l'outil**](https://sandrineanne.github.io/moins-chercher-mieux-servir/bazar-compris/Bazar-compris.html) · [L'histoire de sa fabrication](HISTOIRE.md) · [Ce qui a changé](CHANGELOG.md)
+[**Ouvrir l'outil**](https://sandrineanne.github.io/moins-chercher-mieux-servir/bazar-compris/Bazar-compris.html) · [Voir le film, 1 min 08](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html#films) · [L'histoire de sa fabrication](HISTOIRE.md) · [Ce qui a changé](CHANGELOG.md)
 
 Un seul fichier. Gratuit. Sans compte, sans installation, sans intelligence artificielle. Rien ne sort de l'ordinateur. Pour une entreprise, une association, un établissement de soins, une collectivité.
 

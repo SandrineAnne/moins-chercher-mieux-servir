@@ -4,7 +4,7 @@
 
 [![La carte du nettoyage : chaque dossier est un quartier, chaque fichier un bâtiment. Un itinéraire bleu conduit d'un arrêt au suivant, dit quoi faire à chacun, et les quartiers terminés passent au vert](images/carte-animee.webp)](https://sandrineanne.github.io/moins-chercher-mieux-servir/dossiers-au-clair/)
 
-### [➜ Essayer l'outil](https://sandrineanne.github.io/moins-chercher-mieux-servir/dossiers-au-clair/) · [➜ Le garder sur un ordinateur](https://github.com/SandrineAnne/moins-chercher-mieux-servir/raw/main/dossiers-au-clair/Dossiers-au-clair.zip)
+### [➜ Essayer l'outil](https://sandrineanne.github.io/moins-chercher-mieux-servir/dossiers-au-clair/) · [➜ Voir le film, 1 min 14](https://sandrineanne.github.io/moins-chercher-mieux-servir/decouvrir.html#films) · [➜ Le garder sur un ordinateur](https://github.com/SandrineAnne/moins-chercher-mieux-servir/raw/main/dossiers-au-clair/Dossiers-au-clair.zip)
 
 > **Fait partie du kit [Moins chercher, mieux servir](../README.md).** Pour trouver un fichier sans rien ranger : [Bazar compris](../bazar-compris).
 >

@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Découvrir les deux outils : débutants, initiés, experts</title>
 <meta name="description" content="Bazar compris et Dossiers au clair, en images, à trois niveaux. Tout reste sur l'ordinateur.">
@@ -22,13 +22,14 @@ h1,h2,h3{font-family:Bricolage,sans-serif;font-weight:800;letter-spacing:-.018em
 h1{font-size:clamp(2.2rem,5.4vw,4.1rem)}h2{font-size:clamp(2rem,4.2vw,3.2rem)}h3{font-size:clamp(1.35rem,2.3vw,1.8rem);margin-top:clamp(2.4rem,5vw,4rem)}
 .large{max-width:70rem;margin:0 auto;padding:0 5vw}
 header{padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,3vw,2.6rem)}
-nav{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(3,1fr);font-weight:700;text-align:center;line-height:1.2}
+nav{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);font-weight:700;text-align:center;line-height:1.2}
 nav a{padding:.95rem .4rem;text-decoration:none}nav a:hover{text-decoration:underline}
-nav a:nth-child(1){background:var(--jaune);color:var(--nuit)}nav a:nth-child(2){background:var(--marine);color:#fff}nav a:nth-child(3){background:var(--nuit);color:#fff}
+nav a:nth-child(1){background:var(--papier);color:var(--marine);box-shadow:inset 0 0 0 2px var(--marine)}nav a:nth-child(2){background:var(--jaune);color:var(--nuit)}nav a:nth-child(3){background:var(--marine);color:#fff}nav a:nth-child(4){background:var(--nuit);color:#fff}
 section{padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.8rem,6vw,5.4rem)}
 .pour{font-size:1.25rem;margin-top:.8rem}
 .moyen{background:var(--ciel)}.expert{background:var(--nuit);color:#fff}.expert h2{color:var(--jaune);font-family:Bowlby,"Arial Black",sans-serif;font-weight:400;font-size:clamp(1.7rem,3.6vw,2.7rem)}.expert h3{color:#fff}.expert :focus-visible{outline-color:var(--jaune)}
 img{display:block;width:100%;height:auto;border-radius:12px;margin:1.2rem 0 0;border:1px solid #cfc8e2}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;margin:1.2rem 0 0;background:var(--nuit)}details{margin-top:1rem}summary{cursor:pointer;font-weight:700;padding:.4rem 0}#films{padding-bottom:0}
 .expert img{border:0}.sans{border:0}
 .gestes{list-style:none;padding:0;margin:1rem 0 0;counter-reset:g}
 .gestes>li{counter-increment:g;padding:1.1rem 0 1.1rem 4.2rem;position:relative;border-top:2px solid #e2dccb}
@@ -45,7 +46,7 @@ footer{padding:clamp(2.4rem,5vw,4rem) 0;background:#f1edf8}footer h2{font-size:c
 @media(max-width:760px){.deux{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.7rem}.gestes>li{padding-left:3.1rem}.tab{overflow-x:auto}.tab table{min-width:34rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @page{size:A4;margin:0}
-@media print{html{font-size:11px}p{max-width:none}nav,.saut,.boutons{display:none}.large{padding:0 15mm}header{padding:14mm 0 0}section{padding:12mm 0 0;break-before:page}main section:first-child{break-before:auto;padding-top:6mm}.moyen{min-height:594mm}.expert{min-height:0;padding-bottom:7mm}.expert img{width:66%!important}footer{padding:6mm 0;min-height:44mm;break-before:avoid}h3{margin-top:7mm!important;break-after:avoid}img,li,tr,dl,p,.deux>div{break-inside:avoid}.deux{gap:0 8mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}#debutants img{width:66%}#debutants .sans{width:100%}}
+@media print{#films{display:none}html{font-size:11px}p{max-width:none}nav,.saut,.boutons{display:none}.large{padding:0 15mm}header{padding:14mm 0 0}section{padding:12mm 0 0;break-before:page}#debutants{break-before:auto;padding-top:6mm}.moyen{min-height:594mm}.expert{min-height:0;padding-bottom:7mm}.expert img{width:66%!important}footer{padding:6mm 0;min-height:44mm;break-before:avoid}h3{margin-top:7mm!important;break-after:avoid}img,li,tr,dl,p,.deux>div{break-inside:avoid}.deux{gap:0 8mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}#debutants img{width:66%}#debutants .sans{width:100%}}
 </style>
 </head>
 <body>
@@ -54,8 +55,19 @@ footer{padding:clamp(2.4rem,5vw,4rem) 0;background:#f1edf8}footer h2{font-size:c
 <h1>Découvrir, chacun à son niveau</h1>
 <p class="pour">Deux outils pour les dossiers partagés en désordre. <b>Bazar compris</b> trouve le bon fichier. <b>Dossiers au clair</b> aide à ranger. <b>100 % local : rien ne sort de l’ordinateur.</b></p>
 </div></header>
-<nav aria-label="Niveaux"><a href="#debutants">Débutants</a><a href="#inities">Initiés</a><a href="#experts">Experts</a></nav>
+<nav aria-label="Sur cette page"><a href="#films">Films</a><a href="#debutants">Débutants</a><a href="#inities">Initiés</a><a href="#experts">Experts</a></nav>
 <main>
+
+<section id="films"><div class="large">
+<h2>Les deux films</h2>
+<p class="pour">Un peu plus d’une minute chacun. Ils se comprennent sans le son : une phrase explique chaque image.</p>
+<h3>Bazar compris : trouver</h3>
+<video controls preload="none" playsinline poster="images/film-bazar-compris.webp" width="1280" height="720" aria-label="Le film de Bazar compris, 1 minute 8"><source src="film/bazar-compris.mp4" type="video/mp4"><a href="film/bazar-compris.mp4">Télécharger le film</a></video>
+<details><summary>Lire ce film en texte</summary><p>La nuit, une montagne de papiers. « La caution de la salle des fêtes ? » Une torche éclaire des feuilles, qui sortent du tas avec leur nom : quatre règlements, lequel est le bon ? On écrit la question dans la case jaune. La torche trouve la feuille. Le règlement le plus à jour arrive en tête, et la phrase cherchée est surlignée : 800 euros. L’outil prévient que d’anciens règlements disent 500 et 300 euros.</p><p>Il compte aussi dans les tableaux : 8 factures, 108 000 euros à encaisser, avec la règle appliquée. Il relie les documents d’une même affaire et voit la lettre qui manque. Il rappelle les dates à ne pas rater, reconnaît les missions des collectivités et lit les pages scannées. Un seul fichier suffit pour toute l’équipe. 100 % local, rien ne sort. La mairie du film est inventée.</p></details>
+<h3>Dossiers au clair : ranger</h3>
+<video controls preload="none" playsinline poster="images/film-dossiers-au-clair.webp" width="1280" height="720" aria-label="Le film de Dossiers au clair, 1 minute 14"><source src="film/dossiers-au-clair.mp4" type="video/mp4"><a href="film/dossiers-au-clair.mp4">Télécharger le film</a></video>
+<details><summary>Lire ce film en texte</summary><p>Un dossier partagé, vu comme une ville : un quartier est un dossier, un bâtiment est un fichier. L’outil lit le dossier et dit par où commencer. Une flèche bleue suit les rues, d’arrêt en arrêt : mettre à l’abri 4 pièces personnelles, puis un tableau sensible ; supprimer 16 fichiers en trop, puis 14 anciennes versions ; préparer l’accord des Archives. Ce qui est fait passe au vert. L’outil montre, l’équipe décide et agit elle-même.</p><p>« Où ranger la cantine ? » L’outil répond : écoles, enfance et jeunesse. Il montre le dossier d’aujourd’hui et celui de demain. Il repère les erreurs dans les tableaux, dit de quoi parle le dossier, révèle les données utiles aux habitants et prépare la rencontre avec la direction. 100 % local, aucun fichier n’est modifié. Le service du film est inventé.</p></details>
+</div></section>
 
 <section id="debutants"><div class="large">
 <h2>Pour débuter</h2>

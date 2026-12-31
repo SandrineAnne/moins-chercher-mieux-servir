@@ -23,7 +23,7 @@ lancer("outils/partager-le-vocabulaire.py")
 lancer("bazar-compris/assembler.py")
 lancer("dossiers-au-clair/assembler.py")
 
-en_ligne = page(PARTAGE='<meta property="og:title" content="Moins chercher, mieux servir"><meta property="og:type" content="website"><meta property="og:image" content="https://sandrineanne.github.io/moins-chercher-mieux-servir/images/partage.jpg">', DECOUVRIR='\n<p>Découvrir en images : <a href="decouvrir.html#debutants">débutants</a>, <a href="decouvrir.html#inities">initiés</a>, <a href="decouvrir.html#experts">experts</a></p>',
+en_ligne = page(PARTAGE='<meta property="og:title" content="Moins chercher, mieux servir"><meta property="og:type" content="website"><meta property="og:image" content="https://sandrineanne.github.io/moins-chercher-mieux-servir/images/partage.jpg">', DECOUVRIR='\n<p>Découvrir en images : <a href="decouvrir.html#films">deux films</a>, <a href="decouvrir.html#debutants">débutants</a>, <a href="decouvrir.html#inities">initiés</a>, <a href="decouvrir.html#experts">experts</a></p>',
                 BAZAR="bazar-compris/Bazar-compris.html", DOSSIERS="dossiers-au-clair/index.html",
                 GARDER=f'<a href="{ZIP}"><b>Garder les deux outils sur un ordinateur</b></a> : un zip à décompresser, puis un double-clic. Rien à installer.')
 (ICI / "index.html").write_bytes(en_ligne.encode())
