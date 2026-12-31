@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-RapPClaA0F+NlD/wb/UFztExbAA99VABD7rOlxBnRfc=' 'sha256-pqTS2P+atbF3U9Vp1/wNCxSdhf4u7ehJP60csPRT7d0=' 'wasm-unsafe-eval'; worker-src blob:;  style-src 'sha256-OGCLlTY5mKKeyHOErgxIIExl2OFMRZcGImDs/R85Z78='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CevjbyMkZ6ifzKKD542+otxH41Dn23tXk6atLc2ShOw=' 'sha256-pqTS2P+atbF3U9Vp1/wNCxSdhf4u7ehJP60csPRT7d0=' 'wasm-unsafe-eval'; worker-src blob:;  style-src 'sha256-OGCLlTY5mKKeyHOErgxIIExl2OFMRZcGImDs/R85Z78='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="application-version" content="0.6.1">
@@ -236,7 +236,7 @@ dialog { width: min(760px, 94vw); max-height: 90vh; padding: 26px 32px 34px; bor
 <dialog id="d-aide" aria-labelledby="t-aide"></dialog>
 </template>
 <script id="tete-html" type="text/plain"><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-RapPClaA0F+NlD/wb/UFztExbAA99VABD7rOlxBnRfc=' 'sha256-pqTS2P+atbF3U9Vp1/wNCxSdhf4u7ehJP60csPRT7d0=' 'wasm-unsafe-eval'; worker-src blob:;  style-src 'sha256-OGCLlTY5mKKeyHOErgxIIExl2OFMRZcGImDs/R85Z78='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CevjbyMkZ6ifzKKD542+otxH41Dn23tXk6atLc2ShOw=' 'sha256-pqTS2P+atbF3U9Vp1/wNCxSdhf4u7ehJP60csPRT7d0=' 'wasm-unsafe-eval'; worker-src blob:;  style-src 'sha256-OGCLlTY5mKKeyHOErgxIIExl2OFMRZcGImDs/R85Z78='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="application-version" content="0.6.1">
@@ -7551,6 +7551,18 @@ function ouvrirAide(lancer2) {
         target: "_blank",
         rel: "noopener noreferrer",
         texte: "voir le code",
+      }),
+      ".",
+    ),
+    el(
+      "p",
+      { classe: "note" },
+      "Au travail : les documents d’un service citent des gens. L’avis du DPO et du RSSI avant de s’en servir. Aucun de ces documents dans une IA. Une personne vérifie et décide. ",
+      el("a", {
+        href: "https://sandrineanne.github.io/mentions/#travail",
+        target: "_blank",
+        rel: "noopener noreferrer",
+        texte: "Précautions et mentions légales",
       }),
       ".",
     ),

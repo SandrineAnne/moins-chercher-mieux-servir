@@ -169,6 +169,18 @@ function ouvrirAide(lancer2) {
       }),
       ".",
     ),
+    el(
+      "p",
+      { classe: "note" },
+      "Au travail : les documents d’un service citent des gens. L’avis du DPO et du RSSI avant de s’en servir. Aucun de ces documents dans une IA. Une personne vérifie et décide. ",
+      el("a", {
+        href: "https://sandrineanne.github.io/mentions/#travail",
+        target: "_blank",
+        rel: "noopener noreferrer",
+        texte: "Précautions et mentions légales",
+      }),
+      ".",
+    ),
   ),
     d.showModal ? d.showModal() : d.setAttribute("open", ""),
     (d.scrollTop = 0));
