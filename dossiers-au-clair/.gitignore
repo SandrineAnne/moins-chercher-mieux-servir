@@ -1,0 +1,9 @@
+# Une vraie liste de fichiers n'a rien à faire ici
+essai.html
+*.csv
+!src/plans/*.csv
+*.xlsx
+*.docx
+node_modules/
+__pycache__/
+.DS_Store

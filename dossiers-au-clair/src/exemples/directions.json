@@ -1,0 +1,2238 @@
+[
+ {
+  "type": "dossiers-au-clair",
+  "v": 1,
+  "direction": "Direction des sports et de la culture",
+  "date": 1798545984626,
+  "redacteur": "exemple inventé",
+  "dossiers": [
+   {
+    "racine": "COMMUN-SPORTS (exemple)",
+    "source": "releve",
+    "n": 181,
+    "o": 18588841,
+    "mesures": {
+     "unicite": 86,
+     "fraicheur": null,
+     "durees": null,
+     "noms": 99,
+     "classement": 93,
+     "formats": 100
+    },
+    "par": {
+     "libre": {
+      "n": 19,
+      "o": 7703221
+     },
+     "visa": {
+      "n": 0,
+      "o": 0
+     },
+     "trier": {
+      "n": 0,
+      "o": 0
+     },
+     "verser": {
+      "n": 0,
+      "o": 0
+     },
+     "decider": {
+      "n": 0,
+      "o": 0
+     },
+     "garder": {
+      "n": 162,
+      "o": 10885620
+     }
+    },
+    "copies": 13,
+    "versions": 2,
+    "sensibles": 2,
+    "droits": {
+     "lus": 31,
+     "lecture": 0,
+     "ecriture": 0,
+     "rompus": 0,
+     "orphelins": 1,
+     "ouverts": []
+    },
+    "plan": {
+     "plan": "YWPDXL",
+     "mission": "26",
+     "rubriques": [
+      [
+       "031",
+       6,
+       658785,
+       0,
+       6,
+       0,
+       0
+      ],
+      [
+       "032",
+       42,
+       10598259,
+       0,
+       42,
+       0,
+       0
+      ],
+      [
+       "042",
+       9,
+       1095084,
+       0,
+       9,
+       0,
+       0
+      ],
+      [
+       "053",
+       14,
+       1980629,
+       0,
+       14,
+       0,
+       0
+      ],
+      [
+       "091",
+       8,
+       941732,
+       0,
+       5,
+       0,
+       3
+      ],
+      [
+       "261",
+       22,
+       3809289,
+       0,
+       22,
+       0,
+       0
+      ],
+      [
+       "263",
+       50,
+       10589711,
+       0,
+       50,
+       0,
+       0
+      ]
+     ],
+     "adecider": 11,
+     "horsplan": 19,
+     "maintenant": [
+      8,
+      148
+     ],
+     "choix": []
+    }
+   }
+  ],
+  "tableaux": [
+   {
+    "nom": "Salles 2026.ods",
+    "chemin": "Salles 2026.ods",
+    "objet": "",
+    "feuilles": 1,
+    "lignes": 60,
+    "colonnes": 4,
+    "criteres": {
+     "complet": 97,
+     "juste": 100,
+     "coherent": 100,
+     "unique": 95,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 240,
+     "remplies": 233,
+     "verifiables": 60,
+     "fausses": 0,
+     "ecrites": 233,
+     "incoherentes": 0,
+     "doubles": 3,
+     "titres": 0
+    },
+    "regles": {
+     "doublon": 3,
+     "vide": 7
+    },
+    "graves": 3,
+    "perso": [],
+    "recent": 1796256000000,
+    "date": 1796817984626,
+    "empreintes": null,
+    "cols": [
+     {
+      "f": "Salles",
+      "titre": "Salle",
+      "nature": "liste",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 4,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Salles",
+      "titre": "Date",
+      "nature": "date",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 12,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Salles",
+      "titre": "Places",
+      "nature": "nombre",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 4,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Salles",
+      "titre": "Réservée par",
+      "nature": "liste",
+      "remplies": 53,
+      "lignes": 60,
+      "distincts": 10,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-5n6rrrzwwf",
+     "resume": "",
+     "responsable": "",
+     "maj": "",
+     "acces": "",
+     "ia": "",
+     "place": "263"
+    }
+   },
+   {
+    "nom": "Aides aux associations.xlsx",
+    "chemin": "Suivi/Aides aux associations.xlsx",
+    "objet": "Subventions",
+    "feuilles": 1,
+    "lignes": 120,
+    "colonnes": 8,
+    "criteres": {
+     "complet": 99,
+     "juste": 99,
+     "coherent": 99,
+     "unique": 100,
+     "clair": 62
+    },
+    "bilan": {
+     "attendues": 840,
+     "remplies": 839,
+     "verifiables": 360,
+     "fausses": 2,
+     "ecrites": 899,
+     "incoherentes": 1,
+     "doubles": 0,
+     "titres": 3
+    },
+    "regles": {
+     "ordre": 2,
+     "titredouble": 2,
+     "sanstitre": 1,
+     "vide": 1,
+     "fusion": 1,
+     "avant": 2,
+     "frappe": 1,
+     "masquee": 1
+    },
+    "graves": 5,
+    "perso": [],
+    "recent": 1795132800000,
+    "date": 1794139584626,
+    "empreintes": {
+     "cle": "siren",
+     "n": 120,
+     "h": [
+      23811471,
+      57777942,
+      73889985,
+      119942421,
+      134073118,
+      143845942,
+      201689497,
+      207773404,
+      210072187,
+      437568550,
+      439018569,
+      522854213,
+      601933120,
+      700243393,
+      701658779,
+      719460751,
+      739159475,
+      746245677,
+      778585622,
+      889967346,
+      957821093,
+      989903046,
+      1042785802,
+      1049968636,
+      1077338027,
+      1135911561,
+      1156272978,
+      1157152169,
+      1228866448,
+      1244716202,
+      1246207341,
+      1259696444,
+      1283741316,
+      1346660011,
+      1412687434,
+      1431428944,
+      1437334948,
+      1460979807,
+      1507091542,
+      1509883889,
+      1622669197,
+      1701274158,
+      1706809903,
+      1754398732,
+      1764825000,
+      1767751023,
+      1775496162,
+      1870163146,
+      1934429203,
+      1997558839,
+      2059384159,
+      2102423220,
+      2128745016,
+      2139088934,
+      2158792913,
+      2165437576,
+      2230828460,
+      2283422493,
+      2286669423,
+      2427041581,
+      2486150321,
+      2517361764,
+      2536439585,
+      2562530386,
+      2581400027,
+      2619010374,
+      2699030538,
+      2702656572,
+      2771889005,
+      2904425408,
+      2912351110,
+      2931154367,
+      2994759371,
+      3016333789,
+      3044962504,
+      3046799214,
+      3051911924,
+      3118040543,
+      3135739644,
+      3223582201,
+      3241895002,
+      3250115129,
+      3263574373,
+      3329743605,
+      3348398892,
+      3371062325,
+      3380269804,
+      3395779938,
+      3446923490,
+      3455402212,
+      3465625104,
+      3518616051,
+      3546608994,
+      3559760211,
+      3571437831,
+      3593958486,
+      3595923731,
+      3680497765,
+      3767184610,
+      3773574526,
+      3790822162,
+      3823731936,
+      3857838231,
+      3864104506,
+      3903749194,
+      3957918561,
+      3986240265,
+      3990361430,
+      4038407830,
+      4061634779,
+      4120042809,
+      4146991181,
+      4179816269,
+      4201908749,
+      4232919030,
+      4245190986,
+      4246015167,
+      4256602846,
+      4259494053,
+      4281698614
+     ]
+    },
+    "cols": [
+     {
+      "f": "Aides",
+      "titre": "Association",
+      "nature": "texte",
+      "remplies": 120,
+      "lignes": 120,
+      "distincts": 120,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "SIRET",
+      "nature": "siret",
+      "remplies": 120,
+      "lignes": 120,
+      "distincts": 120,
+      "perso": "",
+      "cle": true
+     },
+     {
+      "f": "Aides",
+      "titre": "Type d’aide",
+      "nature": "liste",
+      "remplies": 120,
+      "lignes": 120,
+      "distincts": 4,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Montant",
+      "nature": "montant",
+      "remplies": 119,
+      "lignes": 120,
+      "distincts": 119,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Date de début",
+      "nature": "date",
+      "remplies": 120,
+      "lignes": 120,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Date de fin",
+      "nature": "date",
+      "remplies": 120,
+      "lignes": 120,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "",
+      "nature": "liste",
+      "remplies": 60,
+      "lignes": 120,
+      "distincts": 1,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Montant",
+      "nature": "montant",
+      "remplies": 120,
+      "lignes": 120,
+      "distincts": 120,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-h01xb61o3t",
+     "resume": "",
+     "responsable": "",
+     "maj": "",
+     "acces": "",
+     "ia": "",
+     "place": "263"
+    }
+   },
+   {
+    "nom": "Associations 2026.xlsx",
+    "chemin": "Suivi/Associations 2026.xlsx",
+    "objet": "Associations",
+    "feuilles": 1,
+    "lignes": 242,
+    "colonnes": 11,
+    "criteres": {
+     "complet": 99,
+     "juste": 99,
+     "coherent": 99,
+     "unique": 98,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 2662,
+     "remplies": 2647,
+     "verifiables": 1437,
+     "fausses": 12,
+     "ecrites": 2647,
+     "incoherentes": 13,
+     "doubles": 4,
+     "titres": 0
+    },
+    "regles": {
+     "nombretexte": 6,
+     "siret": 3,
+     "dateimpossible": 3,
+     "doublon": 2,
+     "identifiant": 2,
+     "vide": 12,
+     "graphie": 5,
+     "telephone": 4,
+     "bouchon": 3,
+     "courriel": 2,
+     "datetexte": 2,
+     "total": 1,
+     "eloigne": 1
+    },
+    "graves": 16,
+    "perso": [],
+    "recent": 1576454400000,
+    "date": 1791461184626,
+    "empreintes": {
+     "cle": "siren",
+     "n": 237,
+     "h": [
+      18270043,
+      23811471,
+      51561210,
+      57777942,
+      64169221,
+      73889985,
+      74918143,
+      109335815,
+      111287337,
+      119942421,
+      134073118,
+      143845942,
+      165048566,
+      181983696,
+      192990414,
+      201689497,
+      207773404,
+      210072187,
+      263429051,
+      368303539,
+      394302696,
+      437568550,
+      439018569,
+      442719149,
+      489854001,
+      497163001,
+      503573706,
+      522854213,
+      542924853,
+      563269220,
+      601933120,
+      625389398,
+      646089995,
+      699955217,
+      700243393,
+      701658779,
+      719394201,
+      719460751,
+      725856294,
+      739066428,
+      739159475,
+      763097929,
+      772836991,
+      774899747,
+      778585622,
+      781802485,
+      790127813,
+      800672574,
+      802805136,
+      805498879,
+      819428220,
+      844780017,
+      889967346,
+      921548818,
+      957821093,
+      961002816,
+      965367457,
+      989903046,
+      1042785802,
+      1049968636,
+      1077338027,
+      1126584616,
+      1135911561,
+      1140203922,
+      1156272978,
+      1157152169,
+      1192526013,
+      1214772864,
+      1224220141,
+      1228866448,
+      1244716202,
+      1246207341,
+      1254672050,
+      1259696444,
+      1261062812,
+      1283741316,
+      1291887073,
+      1346660011,
+      1412687434,
+      1431428944,
+      1437334948,
+      1460979807,
+      1469820939,
+      1472360374,
+      1505648841,
+      1507091542,
+      1509883889,
+      1533053788,
+      1537259630,
+      1555940758,
+      1579775668,
+      1622669197,
+      1623106291,
+      1626423698,
+      1643812081,
+      1679983751,
+      1701274158,
+      1706809903,
+      1734788586,
+      1754398732,
+      1764825000,
+      1767751023,
+      1775496162,
+      1798968245,
+      1870163146,
+      1883891986,
+      1894761471,
+      1911030409,
+      1922493768,
+      1934429203,
+      1990781721,
+      1997558839,
+      1998790347,
+      2059384159,
+      2090947336,
+      2102423220,
+      2122639914,
+      2128745016,
+      2158792913,
+      2165437576,
+      2182639295,
+      2195529423,
+      2207192196,
+      2230828460,
+      2236781091,
+      2283422493,
+      2286669423,
+      2331770545,
+      2405119992,
+      2427041581,
+      2438839159,
+      2483409370,
+      2486150321,
+      2517361764,
+      2526448808,
+      2536439585,
+      2562530386,
+      2573548155,
+      2581400027,
+      2590998718,
+      2619010374,
+      2632946993,
+      2667775168,
+      2692637967,
+      2699030538,
+      2702656572,
+      2733457237,
+      2771889005,
+      2833263777,
+      2849675207,
+      2904425408,
+      2909849070,
+      2910439837,
+      2912351110,
+      2931154367,
+      2994759371,
+      3016333789,
+      3018802018,
+      3026531599,
+      3040685983,
+      3044962504,
+      3045860685,
+      3046799214,
+      3051911924,
+      3099506220,
+      3100651803,
+      3108813931,
+      3118040543,
+      3122274388,
+      3135739644,
+      3179349388,
+      3223582201,
+      3225644367,
+      3241895002,
+      3250115129,
+      3256788397,
+      3263574373,
+      3265692389,
+      3300612165,
+      3303003934,
+      3329743605,
+      3348398892,
+      3371062325,
+      3380269804,
+      3395779938,
+      3446923490,
+      3455402212,
+      3465625104,
+      3508534390,
+      3518616051,
+      3526291593,
+      3540395519,
+      3546608994,
+      3559760211,
+      3571437831,
+      3593958486,
+      3595923731,
+      3616591542,
+      3635827077,
+      3638049437,
+      3680497765,
+      3712849660,
+      3755455682,
+      3762116334,
+      3762562298,
+      3767184610,
+      3773574526,
+      3790822162,
+      3823731936,
+      3855425875,
+      3856064667,
+      3857838231,
+      3864104506,
+      3878469789,
+      3887384201,
+      3903749194,
+      3916578101,
+      3921142058,
+      3957918561,
+      3990361430,
+      4038407830,
+      4061634779,
+      4063185257,
+      4114795002,
+      4120042809,
+      4127833473,
+      4138057626,
+      4146991181,
+      4179816269,
+      4201908749,
+      4232919030,
+      4245190986,
+      4246015167,
+      4256602846,
+      4259494053,
+      4266666956,
+      4281698614
+     ]
+    },
+    "cols": [
+     {
+      "f": "Associations",
+      "titre": "Identifiant",
+      "nature": "texte",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 238,
+      "perso": "",
+      "cle": true
+     },
+     {
+      "f": "Associations",
+      "titre": "Nom de l’association",
+      "nature": "texte",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 240,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "SIRET",
+      "nature": "siret",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 240,
+      "perso": "",
+      "cle": true
+     },
+     {
+      "f": "Associations",
+      "titre": "Commune",
+      "nature": "liste",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 7,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Code INSEE",
+      "nature": "insee",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Code postal",
+      "nature": "postal",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Courriel",
+      "nature": "courriel",
+      "remplies": 230,
+      "lignes": 242,
+      "distincts": 227,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Téléphone",
+      "nature": "telephone",
+      "remplies": 239,
+      "lignes": 242,
+      "distincts": 237,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Date de création",
+      "nature": "date",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 238,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Subvention demandée",
+      "nature": "montant",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 36,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Associations",
+      "titre": "Subvention accordée",
+      "nature": "montant",
+      "remplies": 242,
+      "lignes": 242,
+      "distincts": 31,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-si1jxmopy1",
+     "resume": "Savoir quels clubs sont aidés",
+     "responsable": "Chef du service des sports",
+     "maj": "an",
+     "acces": "administration",
+     "ia": "",
+     "place": "264"
+    }
+   }
+  ],
+  "bases": [
+   {
+    "nom": "sport",
+    "n": 5,
+    "colonnes": 24,
+    "lignes": 8200,
+    "constats": {
+     "sanscle": 1,
+     "jumelles": 1,
+     "anciennes": 2,
+     "colonnesvides": 3,
+     "videes": 1,
+     "dormantes": 0,
+     "nondecrites": 4
+    },
+    "sensibles": 1,
+    "tables": [
+     {
+      "nom": "association",
+      "objet": "Associations",
+      "lignes": 2000,
+      "decrite": true,
+      "cols": [
+       {
+        "titre": "id",
+        "nature": "integer",
+        "remplies": 2000,
+        "distincts": 2000,
+        "perso": "",
+        "cle": true
+       },
+       {
+        "titre": "nom",
+        "nature": "text",
+        "remplies": 2000,
+        "distincts": 2000,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "siret",
+        "nature": "character varying(14)",
+        "remplies": 2000,
+        "distincts": 2000,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "commune",
+        "nature": "text",
+        "remplies": 2000,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "telephone",
+        "nature": "text",
+        "remplies": 40,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "date_creation",
+        "nature": "date",
+        "remplies": 2000,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       }
+      ]
+     },
+     {
+      "nom": "association_old",
+      "objet": "Associations",
+      "lignes": 900,
+      "decrite": false,
+      "cols": [
+       {
+        "titre": "id",
+        "nature": "integer",
+        "remplies": 900,
+        "distincts": 900,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "nom",
+        "nature": "text",
+        "remplies": 900,
+        "distincts": 900,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "siret",
+        "nature": "character varying(14)",
+        "remplies": 900,
+        "distincts": 900,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "commune",
+        "nature": "text",
+        "remplies": 900,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "telephone",
+        "nature": "text",
+        "remplies": 18,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "date_creation",
+        "nature": "date",
+        "remplies": 900,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       }
+      ]
+     },
+     {
+      "nom": "beneficiaire",
+      "objet": "Usagers et bénéficiaires",
+      "lignes": 300,
+      "decrite": false,
+      "cols": [
+       {
+        "titre": "id",
+        "nature": "integer",
+        "remplies": 300,
+        "distincts": 300,
+        "perso": "",
+        "cle": true
+       },
+       {
+        "titre": "nom",
+        "nature": "text",
+        "remplies": 300,
+        "distincts": 300,
+        "perso": "identite",
+        "cle": false
+       },
+       {
+        "titre": "prenom",
+        "nature": "text",
+        "remplies": 300,
+        "distincts": 9,
+        "perso": "identite",
+        "cle": false
+       },
+       {
+        "titre": "date_naissance",
+        "nature": "date",
+        "remplies": 300,
+        "distincts": 300,
+        "perso": "identite",
+        "cle": false
+       },
+       {
+        "titre": "nir",
+        "nature": "text",
+        "remplies": 0,
+        "distincts": 0,
+        "perso": "sensible",
+        "cle": false
+       },
+       {
+        "titre": "taux_handicap",
+        "nature": "integer",
+        "remplies": 300,
+        "distincts": 80,
+        "perso": "sensible",
+        "cle": false
+       }
+      ]
+     },
+     {
+      "nom": "subvention",
+      "objet": "Subventions",
+      "lignes": 5000,
+      "decrite": false,
+      "cols": [
+       {
+        "titre": "id",
+        "nature": "integer",
+        "remplies": 5000,
+        "distincts": 5000,
+        "perso": "",
+        "cle": true
+       },
+       {
+        "titre": "association_id",
+        "nature": "integer",
+        "remplies": 5000,
+        "distincts": 2000,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "montant",
+        "nature": "numeric",
+        "remplies": 5000,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "annee",
+        "nature": "integer",
+        "remplies": 5000,
+        "distincts": 1,
+        "perso": "",
+        "cle": false
+       }
+      ]
+     },
+     {
+      "nom": "tmp_import",
+      "objet": "",
+      "lignes": 0,
+      "decrite": false,
+      "cols": [
+       {
+        "titre": "a",
+        "nature": "text",
+        "remplies": null,
+        "distincts": null,
+        "perso": "",
+        "cle": false
+       },
+       {
+        "titre": "b",
+        "nature": "text",
+        "remplies": null,
+        "distincts": null,
+        "perso": "",
+        "cle": false
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "niveaux": {
+   "cap": {
+    "n": 3,
+    "preuve": "Feuille de route du service, une page"
+   },
+   "decider": {
+    "n": 2,
+    "preuve": "Bilan refait à la main chaque trimestre"
+   },
+   "partager": {
+    "n": 2,
+    "preuve": "Envoi de la liste des clubs par messagerie"
+   }
+  },
+  "essentielles": [
+   {
+    "nom": "Associations aidées",
+    "objet": "Associations",
+    "source": "Associations 2026.xlsx",
+    "responsable": "Chef du service des sports",
+    "copies": "Aides aux associations",
+    "maj": ""
+   },
+   {
+    "nom": "Subventions versées",
+    "objet": "Subventions",
+    "source": "Logiciel financier",
+    "responsable": "Responsable financier",
+    "copies": "",
+    "maj": ""
+   }
+  ],
+  "notes": "",
+  "exemple": true,
+  "geo": [],
+  "tresors": [
+   {
+    "racine": "COMMUN-SPORTS (exemple)",
+    "chemin": "Suivi/Associations 2026.xlsx",
+    "nom": "Associations 2026.xlsx",
+    "pour": [
+     "usagers",
+     "communes"
+    ],
+    "usage": "Trouver un club près de chez soi",
+    "responsable": "",
+    "contredit": true
+   },
+   {
+    "racine": "COMMUN-SPORTS (exemple)",
+    "chemin": "Salles 2026.ods",
+    "nom": "Salles 2026.ods",
+    "pour": [
+     "communes",
+     "partenaires"
+    ],
+    "usage": "Savoir quelle salle est libre, et la réserver",
+    "responsable": "",
+    "contredit": false
+   }
+  ]
+ },
+ {
+  "type": "dossiers-au-clair",
+  "v": 1,
+  "direction": "Direction des territoires",
+  "date": 1798545984695,
+  "redacteur": "exemple inventé",
+  "dossiers": [
+   {
+    "racine": "COMMUN-TERRITOIRES (exemple)",
+    "source": "dossier",
+    "n": 175,
+    "o": 39522838,
+    "mesures": {
+     "unicite": 100,
+     "fraicheur": 100,
+     "durees": 100,
+     "noms": 92,
+     "classement": 92,
+     "formats": 100
+    },
+    "par": {
+     "libre": {
+      "n": 0,
+      "o": 0
+     },
+     "visa": {
+      "n": 0,
+      "o": 0
+     },
+     "trier": {
+      "n": 0,
+      "o": 0
+     },
+     "verser": {
+      "n": 0,
+      "o": 0
+     },
+     "decider": {
+      "n": 0,
+      "o": 0
+     },
+     "garder": {
+      "n": 175,
+      "o": 39522838
+     }
+    },
+    "copies": 0,
+    "versions": 0,
+    "sensibles": 0,
+    "plan": {
+     "plan": "YWPDXL",
+     "mission": "29",
+     "rubriques": [
+      [
+       "032",
+       18,
+       2831607,
+       0,
+       18,
+       0,
+       0
+      ],
+      [
+       "053",
+       9,
+       1095084,
+       0,
+       9,
+       0,
+       0
+      ],
+      [
+       "264",
+       11,
+       1425545,
+       0,
+       11,
+       0,
+       0
+      ],
+      [
+       "283",
+       12,
+       1602654,
+       0,
+       12,
+       0,
+       0
+      ],
+      [
+       "292",
+       16,
+       2390280,
+       0,
+       16,
+       0,
+       0
+      ],
+      [
+       "293",
+       95,
+       28197039,
+       0,
+       95,
+       0,
+       0
+      ]
+     ],
+     "adecider": 14,
+     "horsplan": 0,
+     "maintenant": [
+      7,
+      161
+     ],
+     "choix": []
+    }
+   }
+  ],
+  "tableaux": [
+   {
+    "nom": "Aides aux communes 2025.xlsx",
+    "chemin": "Aides aux communes 2025.xlsx",
+    "objet": "Subventions",
+    "feuilles": 1,
+    "lignes": 90,
+    "colonnes": 7,
+    "criteres": {
+     "complet": 100,
+     "juste": 100,
+     "coherent": 100,
+     "unique": 100,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 630,
+     "remplies": 630,
+     "verifiables": 270,
+     "fausses": 0,
+     "ecrites": 630,
+     "incoherentes": 0,
+     "doubles": 0,
+     "titres": 0
+    },
+    "regles": {},
+    "graves": 0,
+    "perso": [],
+    "recent": 1764720000000,
+    "date": 1796817984695,
+    "empreintes": null,
+    "cols": [
+     {
+      "f": "Aides",
+      "titre": "Commune",
+      "nature": "liste",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Code INSEE",
+      "nature": "insee",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Opération",
+      "nature": "liste",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 4,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Coût total",
+      "nature": "montant",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 90,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Subvention accordée",
+      "nature": "montant",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 90,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Date de dépôt",
+      "nature": "date",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Aides",
+      "titre": "Date de décision",
+      "nature": "date",
+      "remplies": 90,
+      "lignes": 90,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-u8t8vl7xvz",
+     "resume": "Suivre les aides versées aux communes",
+     "responsable": "Responsable des aides aux communes",
+     "maj": "trimestre",
+     "acces": "administration",
+     "ia": "",
+     "place": "293"
+    }
+   },
+   {
+    "nom": "Associations partenaires.xls",
+    "chemin": "Associations partenaires.xls",
+    "objet": "Associations",
+    "feuilles": 1,
+    "lignes": 100,
+    "colonnes": 6,
+    "criteres": {
+     "complet": 100,
+     "juste": 100,
+     "coherent": 100,
+     "unique": 100,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 600,
+     "remplies": 600,
+     "verifiables": 200,
+     "fausses": 0,
+     "ecrites": 600,
+     "incoherentes": 0,
+     "doubles": 0,
+     "titres": 0
+    },
+    "regles": {},
+    "graves": 0,
+    "perso": [],
+    "recent": 1733097600000,
+    "date": 1794139584695,
+    "empreintes": {
+     "cle": "siren",
+     "n": 100,
+     "h": [
+      57777942,
+      118753013,
+      134073118,
+      143845942,
+      207773404,
+      210072187,
+      437568550,
+      439018569,
+      523929336,
+      587249582,
+      607443558,
+      644715545,
+      700243393,
+      746245677,
+      778585622,
+      957821093,
+      1028322955,
+      1042785802,
+      1049968636,
+      1056596912,
+      1156272978,
+      1157152169,
+      1244716202,
+      1246207341,
+      1247815045,
+      1259696444,
+      1283741316,
+      1346660011,
+      1431428944,
+      1460979807,
+      1507091542,
+      1509883889,
+      1622669197,
+      1687870667,
+      1706809903,
+      1754398732,
+      1764825000,
+      1774698971,
+      1775496162,
+      1870163146,
+      1934429203,
+      1997558839,
+      2059384159,
+      2128745016,
+      2139088934,
+      2165437576,
+      2200145620,
+      2230828460,
+      2269163322,
+      2283422493,
+      2286669423,
+      2427041581,
+      2471587844,
+      2536439585,
+      2562477936,
+      2619010374,
+      2675117719,
+      2699030538,
+      2781504358,
+      2784473989,
+      2836367744,
+      2912351110,
+      2994759371,
+      3016333789,
+      3044962504,
+      3046799214,
+      3053294128,
+      3118040543,
+      3135739644,
+      3136980529,
+      3220709771,
+      3263574373,
+      3279986632,
+      3348398892,
+      3371062325,
+      3380269804,
+      3395779938,
+      3455402212,
+      3536276553,
+      3549841813,
+      3593958486,
+      3595923731,
+      3607591654,
+      3680497765,
+      3739154254,
+      3767184610,
+      3773574526,
+      3790822162,
+      3842656464,
+      3857838231,
+      3903749194,
+      3986240265,
+      3990361430,
+      4062385644,
+      4120042809,
+      4160734670,
+      4179031211,
+      4179816269,
+      4246015167,
+      4281698614
+     ]
+    },
+    "cols": [
+     {
+      "f": "Partenaires",
+      "titre": "Structure",
+      "nature": "texte",
+      "remplies": 100,
+      "lignes": 100,
+      "distincts": 100,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Partenaires",
+      "titre": "SIRET",
+      "nature": "siret",
+      "remplies": 100,
+      "lignes": 100,
+      "distincts": 100,
+      "perso": "",
+      "cle": true
+     },
+     {
+      "f": "Partenaires",
+      "titre": "Commune",
+      "nature": "liste",
+      "remplies": 100,
+      "lignes": 100,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Partenaires",
+      "titre": "Référent",
+      "nature": "texte",
+      "remplies": 100,
+      "lignes": 100,
+      "distincts": 80,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Partenaires",
+      "titre": "Date de convention",
+      "nature": "date",
+      "remplies": 100,
+      "lignes": 100,
+      "distincts": 12,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Partenaires",
+      "titre": "Montant",
+      "nature": "montant",
+      "remplies": 100,
+      "lignes": 100,
+      "distincts": 100,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-cz45lh3em7",
+     "resume": "",
+     "responsable": "",
+     "maj": "",
+     "acces": "",
+     "ia": "",
+     "place": "264"
+    }
+   },
+   {
+    "nom": "Contacts communes.csv",
+    "chemin": "Contacts communes.csv",
+    "objet": "Communes",
+    "feuilles": 1,
+    "lignes": 60,
+    "colonnes": 6,
+    "criteres": {
+     "complet": 100,
+     "juste": 99,
+     "coherent": 100,
+     "unique": 100,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 360,
+     "remplies": 360,
+     "verifiables": 240,
+     "fausses": 2,
+     "ecrites": 360,
+     "incoherentes": 0,
+     "doubles": 0,
+     "titres": 0
+    },
+    "regles": {
+     "insee": 2
+    },
+    "graves": 2,
+    "perso": [
+     "identite"
+    ],
+    "recent": 0,
+    "date": 1791461184695,
+    "empreintes": null,
+    "cols": [
+     {
+      "f": "",
+      "titre": "Commune",
+      "nature": "texte",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 60,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "",
+      "titre": "Code INSEE",
+      "nature": "insee",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 7,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "",
+      "titre": "Code postal",
+      "nature": "postal",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "",
+      "titre": "Nom du maire",
+      "nature": "texte",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 60,
+      "perso": "identite",
+      "cle": false
+     },
+     {
+      "f": "",
+      "titre": "Courriel",
+      "nature": "courriel",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 60,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "",
+      "titre": "Téléphone",
+      "nature": "telephone",
+      "remplies": 60,
+      "lignes": 60,
+      "distincts": 60,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-6exze2z63a",
+     "resume": "Joindre les mairies",
+     "responsable": "Assistante de direction",
+     "maj": "mois",
+     "acces": "administration",
+     "ia": "",
+     "place": "293"
+    }
+   }
+  ],
+  "bases": [],
+  "niveaux": {
+   "decider": {
+    "n": 3,
+    "preuve": "Tableau de bord des aides"
+   }
+  },
+  "essentielles": [
+   {
+    "nom": "Associations partenaires",
+    "objet": "Associations",
+    "source": "Associations partenaires.xls",
+    "responsable": "",
+    "copies": "",
+    "maj": ""
+   },
+   {
+    "nom": "Contacts des communes",
+    "objet": "Communes",
+    "source": "Contacts communes.csv",
+    "responsable": "Assistante de direction",
+    "copies": "Messagerie",
+    "maj": ""
+   }
+  ],
+  "notes": "",
+  "exemple": true,
+  "geo": [],
+  "tresors": [
+   {
+    "racine": "COMMUN-TERRITOIRES (exemple)",
+    "chemin": "Aides aux communes 2025.xlsx",
+    "nom": "Aides aux communes 2025.xlsx",
+    "pour": [
+     "communes",
+     "elus"
+    ],
+    "usage": "Montrer à chaque maire toutes les aides reçues",
+    "responsable": "",
+    "contredit": false
+   }
+  ]
+ },
+ {
+  "type": "dossiers-au-clair",
+  "v": 1,
+  "direction": "Direction des solidarités",
+  "date": 1798545984708,
+  "redacteur": "exemple inventé",
+  "dossiers": [
+   {
+    "racine": "COMMUN-SOLIDARITES (exemple)",
+    "source": "releve",
+    "n": 201,
+    "o": 18588841,
+    "mesures": {
+     "unicite": 86,
+     "fraicheur": null,
+     "durees": null,
+     "noms": 99,
+     "classement": 93,
+     "formats": 100
+    },
+    "par": {
+     "libre": {
+      "n": 19,
+      "o": 7703221
+     },
+     "visa": {
+      "n": 0,
+      "o": 0
+     },
+     "trier": {
+      "n": 0,
+      "o": 0
+     },
+     "verser": {
+      "n": 0,
+      "o": 0
+     },
+     "decider": {
+      "n": 0,
+      "o": 0
+     },
+     "garder": {
+      "n": 182,
+      "o": 10885620
+     }
+    },
+    "copies": 13,
+    "versions": 2,
+    "sensibles": 2,
+    "droits": {
+     "lus": 31,
+     "lecture": 3,
+     "ecriture": 1,
+     "rompus": 0,
+     "orphelins": 1,
+     "ouverts": [
+      "6. Dossiers suivis"
+     ]
+    },
+    "plan": {
+     "plan": "YWPDXL",
+     "mission": "22",
+     "rubriques": [
+      [
+       "032",
+       25,
+       4625700,
+       0,
+       25,
+       0,
+       0
+      ],
+      [
+       "042",
+       7,
+       796299,
+       0,
+       7,
+       0,
+       0
+      ],
+      [
+       "053",
+       12,
+       1602654,
+       0,
+       12,
+       0,
+       0
+      ],
+      [
+       "063",
+       3,
+       293757,
+       0,
+       3,
+       0,
+       0
+      ],
+      [
+       "222",
+       79,
+       21863097,
+       0,
+       79,
+       0,
+       0
+      ],
+      [
+       "223",
+       47,
+       12790439,
+       0,
+       47,
+       0,
+       0
+      ]
+     ],
+     "adecider": 9,
+     "horsplan": 19,
+     "maintenant": [
+      7,
+      173
+     ],
+     "choix": []
+    }
+   }
+  ],
+  "tableaux": [
+   {
+    "nom": "Services à domicile.xlsx",
+    "chemin": "Services à domicile.xlsx",
+    "objet": "Organismes",
+    "feuilles": 1,
+    "lignes": 40,
+    "colonnes": 6,
+    "criteres": {
+     "complet": 100,
+     "juste": 100,
+     "coherent": 100,
+     "unique": 100,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 240,
+     "remplies": 240,
+     "verifiables": 80,
+     "fausses": 0,
+     "ecrites": 240,
+     "incoherentes": 0,
+     "doubles": 0,
+     "titres": 0
+    },
+    "regles": {},
+    "graves": 0,
+    "perso": [],
+    "recent": 1614556800000,
+    "date": 1796817984708,
+    "empreintes": {
+     "cle": "siren",
+     "n": 40,
+     "h": [
+      143845942,
+      168884328,
+      404930096,
+      610388529,
+      700243393,
+      703691300,
+      931053791,
+      964590917,
+      1026664370,
+      1042785802,
+      1046056739,
+      1148533722,
+      1157152169,
+      1306599374,
+      1432231171,
+      1433339554,
+      1504069607,
+      1546077167,
+      1775496162,
+      1838352111,
+      1870163146,
+      2059384159,
+      2090661915,
+      2128745016,
+      2246179136,
+      2272099008,
+      2531312677,
+      2536439585,
+      2604952263,
+      2879153732,
+      2889668881,
+      2994759371,
+      3142755368,
+      3348398892,
+      3377408733,
+      3481122607,
+      3534211631,
+      3773574526,
+      3862336386,
+      4183636331
+     ]
+    },
+    "cols": [
+     {
+      "f": "Services",
+      "titre": "Raison sociale",
+      "nature": "texte",
+      "remplies": 40,
+      "lignes": 40,
+      "distincts": 40,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Services",
+      "titre": "SIRET",
+      "nature": "siret",
+      "remplies": 40,
+      "lignes": 40,
+      "distincts": 40,
+      "perso": "",
+      "cle": true
+     },
+     {
+      "f": "Services",
+      "titre": "Commune",
+      "nature": "liste",
+      "remplies": 40,
+      "lignes": 40,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Services",
+      "titre": "Tarif horaire",
+      "nature": "montant",
+      "remplies": 40,
+      "lignes": 40,
+      "distincts": 40,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Services",
+      "titre": "Date d’autorisation",
+      "nature": "date",
+      "remplies": 40,
+      "lignes": 40,
+      "distincts": 10,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Services",
+      "titre": "Associations gestionnaires",
+      "nature": "ouinon",
+      "remplies": 40,
+      "lignes": 40,
+      "distincts": 2,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-xm3268734k",
+     "resume": "",
+     "responsable": "Responsable de l’offre à domicile",
+     "maj": "",
+     "acces": "",
+     "ia": "",
+     "place": "222"
+    }
+   },
+   {
+    "nom": "Suivi des demandes.xlsx",
+    "chemin": "Suivi des demandes.xlsx",
+    "objet": "Usagers et bénéficiaires",
+    "feuilles": 1,
+    "lignes": 150,
+    "colonnes": 10,
+    "criteres": {
+     "complet": 100,
+     "juste": 99,
+     "coherent": 99,
+     "unique": 100,
+     "clair": 100
+    },
+    "bilan": {
+     "attendues": 1200,
+     "remplies": 1200,
+     "verifiables": 413,
+     "fausses": 1,
+     "ecrites": 1314,
+     "incoherentes": 1,
+     "doubles": 0,
+     "titres": 0
+    },
+    "regles": {
+     "datefuture": 1,
+     "graphie": 1,
+     "presquevide": 1,
+     "homonyme": 1
+    },
+    "graves": 1,
+    "perso": [
+     "identite",
+     "sensible"
+    ],
+    "recent": 1791504000000,
+    "date": 1794139584708,
+    "empreintes": null,
+    "cols": [
+     {
+      "f": "Demandes",
+      "titre": "N° dossier",
+      "nature": "code",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 150,
+      "perso": "",
+      "cle": true
+     },
+     {
+      "f": "Demandes",
+      "titre": "Nom",
+      "nature": "texte",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 149,
+      "perso": "identite",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Prénom",
+      "nature": "liste",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 10,
+      "perso": "identite",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Date de naissance",
+      "nature": "date",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 61,
+      "perso": "identite",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Commune",
+      "nature": "liste",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 6,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Type de handicap",
+      "nature": "liste",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 3,
+      "perso": "sensible",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Date de dépôt",
+      "nature": "date",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 5,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Date de décision",
+      "nature": "date",
+      "remplies": 113,
+      "lignes": 150,
+      "distincts": 5,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Décision",
+      "nature": "liste",
+      "remplies": 150,
+      "lignes": 150,
+      "distincts": 4,
+      "perso": "",
+      "cle": false
+     },
+     {
+      "f": "Demandes",
+      "titre": "Observations",
+      "nature": "vide",
+      "remplies": 1,
+      "lignes": 150,
+      "distincts": 1,
+      "perso": "",
+      "cle": false
+     }
+    ],
+    "cat": {
+     "id": "dac-29cs3oo2it",
+     "resume": "",
+     "responsable": "",
+     "maj": "",
+     "acces": "",
+     "ia": "",
+     "place": "222"
+    }
+   }
+  ],
+  "bases": [],
+  "niveaux": {},
+  "essentielles": [],
+  "notes": "",
+  "exemple": true,
+  "geo": [],
+  "tresors": [
+   {
+    "racine": "COMMUN-SOLIDARITES (exemple)",
+    "chemin": "Services à domicile.xlsx",
+    "nom": "Services à domicile.xlsx",
+    "pour": [
+     "usagers",
+     "communes"
+    ],
+    "usage": "Trouver une aide à domicile dans sa commune",
+    "responsable": "",
+    "contredit": false
+   }
+  ]
+ }
+]

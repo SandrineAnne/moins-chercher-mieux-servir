@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '{{EMPREINTE_CODE}}' 'sha256-pqTS2P+atbF3U9Vp1/wNCxSdhf4u7ehJP60csPRT7d0=' 'wasm-unsafe-eval'; worker-src blob:;  style-src '{{EMPREINTE_STYLE}}'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="application-version" content="{{VERSION}}">
+<title>Bazar compris</title>
+<style id="style">{{STYLE}}</style>
+</head>
+<body>
+<div id="appli"></div>
+<template id="page"><a class="saut" href="#q">Aller à la recherche</a>
+<header id="tete">
+  <button type="button" id="b-accueil" class="enseigne" aria-label="Bazar compris, revenir au début"><span aria-hidden="true"><i>B</i><i>a</i><i>z</i><i>a</i><i>r</i></span> <b aria-hidden="true">compris</b></button>
+  <form id="champ" role="search">
+    <label for="q" class="invisible">Un sujet, un nom, un numéro, une question</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Un sujet, un nom, un numéro…">
+    <button type="submit" id="b-chercher">Chercher</button>
+  </form>
+  <button type="button" id="b-aide">Aide</button>
+</header>
+<main id="vue">
+  <section id="gauche" aria-label="Les documents"></section>
+  <section id="scene" aria-label="Le tas">
+    <canvas id="tas" aria-hidden="true"></canvas>
+    <div id="invite"><h1 id="titre"></h1><p id="accroche"></p></div>
+    <p id="bulle" aria-hidden="true"></p>
+  </section>
+  <article id="feuille" tabindex="-1" aria-label="Le document ouvert"></article>
+  <section id="atelier" tabindex="-1" aria-label="Le fichier de l’équipe"></section>
+</main>
+<footer id="pied">
+  <p id="etat"></p>
+  <div id="fond" hidden></div>
+  <div id="scans"></div>
+  <button type="button" id="b-ouvrir">Changer de dossier</button>
+  <button type="button" id="b-partager">Préparer le fichier de l’équipe</button>
+</footer>
+<p id="lu" class="invisible" role="status"></p>
+<p id="annonce" role="status"></p>
+<dialog id="d-aide" aria-labelledby="t-aide"></dialog>
+</template>
+<script id="tete-html" type="text/plain"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '{{EMPREINTE_CODE}}' 'sha256-pqTS2P+atbF3U9Vp1/wNCxSdhf4u7ehJP60csPRT7d0=' 'wasm-unsafe-eval'; worker-src blob:;  style-src '{{EMPREINTE_STYLE}}'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="application-version" content="{{VERSION}}">
+<title>Bazar compris</title></script>
+<script id="donnees-bazar" type="text/plain"></script>
+<script id="donnees-exemple" type="text/plain">{{EXEMPLES}}</script>
+<script id="lib-pdf" type="text/plain">{{pdf.js}}</script>
+<script id="scan-moteur" type="text/plain">{{tesseract-core.js}}</script>
+<script id="scan-ouvrier" type="text/plain">{{lecteur-de-scans.js}}</script>
+<script id="scan-coeur" type="text/plain">{{tesseract-core.wasm.gz}}</script>
+<script id="scan-lettres" type="text/plain">{{fra.traineddata.gz}}</script>
+<script id="scan-jbig2" type="text/plain">{{jbig2.wasm.gz}}</script>
+<script id="scan-openjpeg" type="text/plain">{{openjpeg.wasm.gz}}</script>
+<script id="code">{{CODE}}</script>
+</body>
+</html>

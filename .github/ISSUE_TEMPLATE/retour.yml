@@ -1,0 +1,20 @@
+name: Un défaut, une idée, une question
+description: Quelques mots suffisent
+body:
+  - type: markdown
+    attributes:
+      value: "**Ce message sera public.** Aucun vrai document, aucun nom de personne, aucun vrai nom de dossier, et jamais le fichier « INTERNE - … ». En inventer un qui ressemble."
+  - type: dropdown
+    id: outil
+    attributes:
+      label: "Quel outil ?"
+      options: ["Bazar compris (chercher)", "Dossiers au clair (ranger)", "La page d'entrée, ou les deux"]
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: "Que se passe-t-il, ou que manque-t-il ?"
+      placeholder: "Ce qui a été fait, ce qui s'affiche, ce qui était attendu. Ou l'idée, en une phrase."
+    validations:
+      required: true

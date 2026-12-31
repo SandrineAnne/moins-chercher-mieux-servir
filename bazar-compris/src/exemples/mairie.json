@@ -1,0 +1,3838 @@
+{
+ "v": 1,
+ "version": "0.1.0",
+ "date": 1798545600000,
+ "racine": "Mairie de Saint-Bazar",
+ "docs": [
+  {
+   "c": "Bâtiments/D-2022-118 couverture.docx",
+   "n": "D-2022-118 couverture",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2341,
+   "p": 1669636800000,
+   "b": [
+    [
+     "h",
+     "Devis n° D-2022-118"
+    ],
+    [
+     "p",
+     "Les Couvreurs du Lac. Établi le 28 novembre 2022."
+    ],
+    [
+     "tr",
+     "Dépose des bacs abîmés\t6 000 €"
+    ],
+    [
+     "tr",
+     "Bacs neufs et isolant\t16 500 €"
+    ],
+    [
+     "tr",
+     "Nettoyage et évacuation\t2 500 €"
+    ],
+    [
+     "tr",
+     "Total\t25 000 €"
+    ],
+    [
+     "p",
+     "Devis valable six mois."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2023/Extrait registre 7 mars.docx",
+   "n": "Extrait registre 7 mars",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2276,
+   "p": 1678276800000,
+   "b": [
+    [
+     "h",
+     "Délibération n° 2023-022"
+    ],
+    [
+     "p",
+     "Séance du 7 mars 2023"
+    ],
+    [
+     "p",
+     "Vu la lettre de l'association du gymnase en date du 2 février 2023,"
+    ],
+    [
+     "p",
+     "Vu le devis n° D-2022-118 du 28 novembre 2022,"
+    ],
+    [
+     "p",
+     "Le conseil accorde une aide de 12 500 euros, soit la moitié du devis, pour réparer la toiture."
+    ],
+    [
+     "p",
+     "Adopté à l'unanimité."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Sans titre 9.docx",
+   "n": "Sans titre 9",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2289,
+   "p": 1697457600000,
+   "b": [
+    [
+     "h",
+     "Facture n° F-2023-402"
+    ],
+    [
+     "p",
+     "Les Couvreurs du Lac, le 16 octobre 2023"
+    ],
+    [
+     "p",
+     "Travaux terminés, selon le devis n° D-2022-118 du 28 novembre 2022."
+    ],
+    [
+     "tr",
+     "Total à payer\t25 000 €"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Finances/solde 2 VF.docx",
+   "n": "solde 2 VF",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2227,
+   "p": 1705320000000,
+   "b": [
+    [
+     "h",
+     "Versement du solde, le 15 janvier 2024"
+    ],
+    [
+     "p",
+     "Vu la délibération n° 2023-22 du 7 mars 2023,"
+    ],
+    [
+     "p",
+     "Vu la facture n° F-2023-402 du 16 octobre 2023,"
+    ],
+    [
+     "p",
+     "Le solde de 5 000 euros est versé à l'association. Le dossier peut être refermé."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier/URGENT fuite.docx",
+   "n": "URGENT fuite",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2245,
+   "p": 1795089600000,
+   "b": [
+    [
+     "h",
+     "Fuite au-dessus des gradins"
+    ],
+    [
+     "p",
+     "Constatée le 19 novembre 2026. L'eau passe au niveau du troisième bac."
+    ],
+    [
+     "p",
+     "Les travaux sont ceux de la facture n° F-2023-402 du 16 octobre 2023. Ils sont garantis dix ans : l'entreprise doit revenir, sans frais."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Finances/copieurs signé (1).docx",
+   "n": "copieurs signé (1)",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2367,
+   "p": 1713787200000,
+   "b": [
+    [
+     "h",
+     "Contrat de location de deux copieurs"
+    ],
+    [
+     "p",
+     "Contrat n° 2024-07 entre la commune de Saint-Bazar et la société Papier Froissé."
+    ],
+    [
+     "h",
+     "Durée"
+    ],
+    [
+     "p",
+     "Le contrat est conclu pour trois ans, à compter du 1er mai 2024. Il se renouvelle ensuite par tacite reconduction, un an à la fois."
+    ],
+    [
+     "h",
+     "Résiliation"
+    ],
+    [
+     "p",
+     "Pour l'arrêter à son terme, il faut écrire en recommandé, avec un préavis de trois mois."
+    ],
+    [
+     "h",
+     "Loyer"
+    ],
+    [
+     "p",
+     "Le loyer est de 186 euros par mois pour les deux appareils."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier/convention local jeunes.docx",
+   "n": "convention local jeunes",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2290,
+   "p": 1743163200000,
+   "b": [
+    [
+     "h",
+     "Convention de mise à disposition du local des jeunes"
+    ],
+    [
+     "p",
+     "La commune prête l'ancien presbytère à l'association Les Mercredis."
+    ],
+    [
+     "h",
+     "Durée"
+    ],
+    [
+     "p",
+     "La convention commence le 1er avril 2025 et prend fin le 31 mars 2027. Pour la prolonger, il faut une nouvelle convention."
+    ],
+    [
+     "h",
+     "Entretien"
+    ],
+    [
+     "p",
+     "L'association fait le ménage. La commune paie le chauffage."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/ANCIEN/Règlement salle.doc",
+   "n": "Règlement salle",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 917,
+   "p": 1305547200000,
+   "b": [
+    [
+     "p",
+     "Règlement de la salle des fêtes"
+    ],
+    [
+     "p",
+     "La salle des fêtes de Saint-Bazar se loue aux habitants, aux associations et aux personnes extérieures."
+    ],
+    [
+     "p",
+     "Tarifs"
+    ],
+    [
+     "p",
+     "Week-end, habitant | 180 €"
+    ],
+    [
+     "p",
+     "Week-end, extérieur | 360 €"
+    ],
+    [
+     "p",
+     "Soirée en semaine | 60 €"
+    ],
+    [
+     "p",
+     "Caution"
+    ],
+    [
+     "p",
+     "La caution est de 300 euros. Elle est rendue dans les huit jours, si la salle est propre et le matériel complet."
+    ],
+    [
+     "p",
+     "Remise des clés"
+    ],
+    [
+     "p",
+     "Les clés se retirent à l'accueil le vendredi avant 16 h 30. Elles reviennent le lundi matin."
+    ],
+    [
+     "p",
+     "Ménage"
+    ],
+    [
+     "p",
+     "Balayer la grande salle et la cuisine"
+    ],
+    [
+     "p",
+     "Vider les poubelles dans les bacs derrière la salle"
+    ],
+    [
+     "p",
+     "Laisser les chaises par piles de dix"
+    ],
+    [
+     "p",
+     "Bruit"
+    ],
+    [
+     "p",
+     "La musique s'arrête à 1 heure du matin."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/Règlement salle VF.docx",
+   "n": "Règlement salle VF",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2610,
+   "p": 1549886400000,
+   "b": [
+    [
+     "h",
+     "Règlement de la salle des fêtes"
+    ],
+    [
+     "p",
+     "La salle des fêtes de Saint-Bazar se loue aux habitants, aux associations et aux personnes extérieures."
+    ],
+    [
+     "h",
+     "Tarifs"
+    ],
+    [
+     "tr",
+     "Week-end, habitant\t240 €"
+    ],
+    [
+     "tr",
+     "Week-end, extérieur\t480 €"
+    ],
+    [
+     "tr",
+     "Soirée en semaine\t80 €"
+    ],
+    [
+     "h",
+     "Caution"
+    ],
+    [
+     "p",
+     "La caution est de 500 euros. Elle est rendue dans les huit jours, si la salle est propre et le matériel complet."
+    ],
+    [
+     "h",
+     "Remise des clés"
+    ],
+    [
+     "p",
+     "Les clés se retirent à l'accueil le vendredi avant 16 h 30. Elles reviennent le lundi matin."
+    ],
+    [
+     "h",
+     "Ménage"
+    ],
+    [
+     "li",
+     "Balayer la grande salle et la cuisine"
+    ],
+    [
+     "li",
+     "Vider les poubelles dans les bacs derrière la salle"
+    ],
+    [
+     "li",
+     "Laisser les chaises par piles de dix"
+    ],
+    [
+     "h",
+     "Bruit"
+    ],
+    [
+     "p",
+     "La musique s'arrête à 1 heure du matin."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/Copie de Règlement salle VF (2).docx",
+   "n": "Copie de Règlement salle VF (2)",
+   "e": "docx",
+   "m": 1795176000000,
+   "t": 2610,
+   "p": 1549886400000,
+   "b": [
+    [
+     "h",
+     "Règlement de la salle des fêtes"
+    ],
+    [
+     "p",
+     "La salle des fêtes de Saint-Bazar se loue aux habitants, aux associations et aux personnes extérieures."
+    ],
+    [
+     "h",
+     "Tarifs"
+    ],
+    [
+     "tr",
+     "Week-end, habitant\t240 €"
+    ],
+    [
+     "tr",
+     "Week-end, extérieur\t480 €"
+    ],
+    [
+     "tr",
+     "Soirée en semaine\t80 €"
+    ],
+    [
+     "h",
+     "Caution"
+    ],
+    [
+     "p",
+     "La caution est de 500 euros. Elle est rendue dans les huit jours, si la salle est propre et le matériel complet."
+    ],
+    [
+     "h",
+     "Remise des clés"
+    ],
+    [
+     "p",
+     "Les clés se retirent à l'accueil le vendredi avant 16 h 30. Elles reviennent le lundi matin."
+    ],
+    [
+     "h",
+     "Ménage"
+    ],
+    [
+     "li",
+     "Balayer la grande salle et la cuisine"
+    ],
+    [
+     "li",
+     "Vider les poubelles dans les bacs derrière la salle"
+    ],
+    [
+     "li",
+     "Laisser les chaises par piles de dix"
+    ],
+    [
+     "h",
+     "Bruit"
+    ],
+    [
+     "p",
+     "La musique s'arrête à 1 heure du matin."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/Règlement salle V3 def.docx",
+   "n": "Règlement salle V3 def",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2655,
+   "p": 1773057600000,
+   "b": [
+    [
+     "h",
+     "Règlement de la salle des fêtes"
+    ],
+    [
+     "p",
+     "La salle des fêtes de Saint-Bazar se loue aux habitants, aux associations et aux personnes extérieures."
+    ],
+    [
+     "h",
+     "Tarifs"
+    ],
+    [
+     "tr",
+     "Week-end, habitant\t320 €"
+    ],
+    [
+     "tr",
+     "Week-end, extérieur\t640 €"
+    ],
+    [
+     "tr",
+     "Soirée en semaine\t110 €"
+    ],
+    [
+     "h",
+     "Caution"
+    ],
+    [
+     "p",
+     "La caution est de 800 euros. Elle est rendue dans les huit jours, si la salle est propre et le matériel complet."
+    ],
+    [
+     "p",
+     "Pour une association de la commune, une seule caution vaut pour toute l'année."
+    ],
+    [
+     "h",
+     "Remise des clés"
+    ],
+    [
+     "p",
+     "Les clés se retirent à l'accueil le vendredi avant 16 h 30. Elles reviennent le lundi matin."
+    ],
+    [
+     "h",
+     "Ménage"
+    ],
+    [
+     "li",
+     "Balayer la grande salle et la cuisine"
+    ],
+    [
+     "li",
+     "Vider les poubelles dans les bacs derrière la salle"
+    ],
+    [
+     "li",
+     "Laisser les chaises par piles de dix"
+    ],
+    [
+     "h",
+     "Bruit"
+    ],
+    [
+     "p",
+     "La musique s'arrête à 1 heure du matin."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/Etat des lieux - trame.docx",
+   "n": "Etat des lieux - trame",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2385,
+   "p": 1725278400000,
+   "b": [
+    [
+     "h",
+     "État des lieux de la salle des fêtes"
+    ],
+    [
+     "p",
+     "À remplir à deux, à la remise des clés puis au retour."
+    ],
+    [
+     "tr",
+     "Chaises\t120\tcassées :"
+    ],
+    [
+     "tr",
+     "Tables\t24\tcassées :"
+    ],
+    [
+     "tr",
+     "Réfrigérateur\tpropre et vide"
+    ],
+    [
+     "tr",
+     "Sol de la grande salle\tétat :"
+    ],
+    [
+     "p",
+     "En cas de casse, noter l'objet et prendre une photo. Le montant est retenu sur la caution."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/plan chaises MARIAGE.xlsx",
+   "n": "plan chaises MARIAGE",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2111,
+   "p": 1655467200000,
+   "b": [
+    [
+     "tr",
+     "Table\tPlaces\tRemarque"
+    ],
+    [
+     "tr",
+     "1\t8\tprès de la porte"
+    ],
+    [
+     "tr",
+     "2\t10\tenfants"
+    ],
+    [
+     "tr",
+     "3\t8\tloin de l'enceinte, demande expresse de la grand-mère"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Salle des fêtes/Convention de location - modèle.docx",
+   "n": "Convention de location - modèle",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2318,
+   "p": 1737374400000,
+   "b": [
+    [
+     "h",
+     "Convention de location de la salle des fêtes"
+    ],
+    [
+     "p",
+     "Entre la commune de Saint-Bazar et la personne qui loue la salle."
+    ],
+    [
+     "h",
+     "Objet"
+    ],
+    [
+     "p",
+     "La commune prête la salle des fêtes pour la durée indiquée ci-dessous."
+    ],
+    [
+     "h",
+     "Assurance"
+    ],
+    [
+     "p",
+     "La personne qui loue remet une attestation d'assurance avant de recevoir les clés."
+    ],
+    [
+     "h",
+     "Annulation"
+    ],
+    [
+     "p",
+     "Une annulation plus de trente jours avant la date ne coûte rien. Après, la moitié du prix reste due."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/Divers 2/doc1.docx",
+   "n": "doc1",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2295,
+   "p": 1759752000000,
+   "b": [
+    [
+     "p",
+     "Quand la photocopieuse est en panne"
+    ],
+    [
+     "p",
+     "Éteindre, attendre trente secondes, rallumer. Dans huit cas sur dix, cela suffit."
+    ],
+    [
+     "p",
+     "Si le voyant reste orange, ouvrir le bac 2 et retirer la feuille coincée au fond, à gauche."
+    ],
+    [
+     "p",
+     "Si rien ne marche, appeler le dépannage au numéro collé sur le capot. Donner le numéro de contrat, écrit dessous."
+    ],
+    [
+     "p",
+     "Ne pas taper dessus. Cela a été essayé."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Accueil/mémo accueil.docx",
+   "n": "mémo accueil",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2443,
+   "p": 1781524800000,
+   "b": [
+    [
+     "h",
+     "Mémo de l'accueil"
+    ],
+    [
+     "h",
+     "Un chien perdu"
+    ],
+    [
+     "p",
+     "Un habitant amène un chien trouvé : regarder d'abord s'il porte une médaille, puis appeler le vétérinaire de garde, qui lit la puce."
+    ],
+    [
+     "p",
+     "Sans puce, prévenir la fourrière avant 17 heures. En attendant, l'enclos est derrière les ateliers, et la gamelle dans le placard du bas."
+    ],
+    [
+     "h",
+     "Un objet trouvé"
+    ],
+    [
+     "p",
+     "Noter le jour, l'heure et le lieu dans le cahier vert. L'objet est gardé un an et un jour."
+    ],
+    [
+     "h",
+     "Une personne en colère"
+    ],
+    [
+     "p",
+     "Proposer une chaise et un verre d'eau. Écouter jusqu'au bout, puis redire la demande avec d'autres mots. Ne jamais rester seul si le ton monte."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Accueil/Horaires été.docx",
+   "n": "Horaires été",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2201,
+   "p": 1782907200000,
+   "b": [
+    [
+     "h",
+     "Horaires d'été de la mairie"
+    ],
+    [
+     "p",
+     "Du 6 juillet au 28 août, la mairie ouvre le matin seulement, de 8 h 30 à 12 h 30."
+    ],
+    [
+     "p",
+     "Une permanence est tenue le mercredi après-midi, sur rendez-vous."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Accueil/liste des clés.xlsx",
+   "n": "liste des clés",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2191,
+   "p": 1745841600000,
+   "b": [
+    [
+     "tr",
+     "Clé\tNuméro\tOù\tDouble"
+    ],
+    [
+     "tr",
+     "Salle des fêtes\t12\ttableau, crochet 3\toui"
+    ],
+    [
+     "tr",
+     "Église\t4\ttableau, crochet 9\tchez la sacristine"
+    ],
+    [
+     "tr",
+     "Atelier\t7\ttableau, crochet 1\toui"
+    ],
+    [
+     "tr",
+     "Placard à fournitures\t21\tintrouvable depuis mars\tnon"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier/Sans titre 4.docx",
+   "n": "Sans titre 4",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2208,
+   "p": 1708344000000,
+   "b": [
+    [
+     "p",
+     "Panneau de sens interdit rue du Four"
+    ],
+    [
+     "p",
+     "Demande des riverains : les camions passent encore et accrochent le mur."
+    ],
+    [
+     "p",
+     "Le panneau a été commandé le 12 février. Il sera posé au printemps, après accord sur l'arrêté de circulation."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Télétravail/Charte télétravail 2020.docx",
+   "n": "Charte télétravail 2020",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1604491200000,
+   "b": [
+    [
+     "h",
+     "Charte du télétravail"
+    ],
+    [
+     "p",
+     "Le télétravail est ouvert à titre exceptionnel, un jour par semaine au plus."
+    ],
+    [
+     "p",
+     "La demande se fait par courrier, un mois à l'avance."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Télétravail/Charte télétravail 2026 VALIDÉE.docx",
+   "n": "Charte télétravail 2026 VALIDÉE",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2439,
+   "p": 1770033600000,
+   "b": [
+    [
+     "h",
+     "Charte du télétravail"
+    ],
+    [
+     "p",
+     "Applicable au 2 février 2026."
+    ],
+    [
+     "h",
+     "Combien de jours"
+    ],
+    [
+     "p",
+     "Le télétravail est possible deux jours par semaine au plus, pour un temps plein. À temps partiel, un jour."
+    ],
+    [
+     "p",
+     "Le jeudi, toute l'équipe est sur place."
+    ],
+    [
+     "h",
+     "Comment demander"
+    ],
+    [
+     "p",
+     "Remplir le formulaire de demande et en parler avec la personne responsable du service. La réponse arrive sous quinze jours."
+    ],
+    [
+     "h",
+     "Matériel"
+    ],
+    [
+     "p",
+     "La commune prête un ordinateur portable et un casque. Le téléphone est renvoyé vers le poste."
+    ],
+    [
+     "h",
+     "Horaires"
+    ],
+    [
+     "p",
+     "Les horaires sont les mêmes qu'au bureau. On ne répond pas aux messages en dehors."
+    ]
+   ],
+   "s": "ok",
+   "v": 1770033600000
+  },
+  {
+   "c": "RH/Télétravail/Formulaire demande télétravail.docx",
+   "n": "Formulaire demande télétravail",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2288,
+   "p": 1770033600000,
+   "b": [
+    [
+     "h",
+     "Demande de télétravail"
+    ],
+    [
+     "tr",
+     "Service"
+    ],
+    [
+     "tr",
+     "Jours souhaités"
+    ],
+    [
+     "tr",
+     "Date de début"
+    ],
+    [
+     "p",
+     "Avis de la personne responsable du service :"
+    ],
+    [
+     "p",
+     "Joindre l'attestation de conformité de l'installation électrique."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Congés/regles conges.pdf",
+   "n": "regles conges",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 1252,
+   "p": 1765195200000,
+   "b": [
+    [
+     "pg",
+     "1"
+    ],
+    [
+     "t",
+     "Règles de pose des congés"
+    ],
+    [
+     "p",
+     "Les congés d'été se posent avant le 31 mars. Pour les autres périodes, prévenir au moins quinze jours à l'avance."
+    ],
+    [
+     "p",
+     "Deux personnes au moins restent présentes à l'accueil."
+    ],
+    [
+     "p",
+     "Les jours non pris se reportent jusqu'au 30 avril, dans la limite de cinq jours."
+    ],
+    [
+     "p",
+     "En cas de désaccord sur les dates, les familles avec enfants scolarisés passent en premier pendant les vacances."
+    ]
+   ],
+   "s": "ok",
+   "g": 1
+  },
+  {
+   "c": "RH/Congés/Fiche action - Poser des congés.docx",
+   "n": "Fiche action - Poser des congés",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2387,
+   "p": 1768219200000,
+   "b": [
+    [
+     "h",
+     "Fiche action : poser des congés"
+    ],
+    [
+     "h",
+     "En bref"
+    ],
+    [
+     "p",
+     "Deux clics et un accord : la demande se fait en ligne."
+    ],
+    [
+     "h",
+     "Marche à suivre"
+    ],
+    [
+     "li",
+     "Vérifier le planning de l'équipe"
+    ],
+    [
+     "li",
+     "Déposer la demande en ligne, quinze jours avant au moins"
+    ],
+    [
+     "li",
+     "Attendre l'accord de la personne responsable du service"
+    ],
+    [
+     "li",
+     "Mettre un message d'absence et désigner un relais"
+    ],
+    [
+     "h",
+     "Documents associés"
+    ],
+    [
+     "li",
+     "regles conges"
+    ],
+    [
+     "h",
+     "À savoir"
+    ],
+    [
+     "p",
+     "Pour l'été, la date limite est le 31 mars."
+    ]
+   ],
+   "s": "ok",
+   "f": {
+    "titre": "poser des congés",
+    "cles": [],
+    "bref": [
+     "Deux clics et un accord : la demande se fait en ligne."
+    ],
+    "etapes": [
+     "Vérifier le planning de l'équipe",
+     "Déposer la demande en ligne, quinze jours avant au moins",
+     "Attendre l'accord de la personne responsable du service",
+     "Mettre un message d'absence et désigner un relais"
+    ],
+    "docs": [
+     "regles conges"
+    ],
+    "gestes": [],
+    "logiciel": "",
+    "savoir": [
+     "Pour l'été, la date limite est le 31 mars."
+    ],
+    "valide": ""
+   }
+  },
+  {
+   "c": "RH/Congés/Planning été 2026.xlsx",
+   "n": "Planning été 2026",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2140,
+   "p": 1775217600000,
+   "b": [
+    [
+     "tr",
+     "Semaine\tAccueil\tAteliers\tCantine"
+    ],
+    [
+     "tr",
+     "28\t2 présents\t3 présents\tfermé"
+    ],
+    [
+     "tr",
+     "29\t1 présent\t3 présents\tfermé"
+    ],
+    [
+     "tr",
+     "30\t2 présents\t2 présents\tfermé"
+    ],
+    [
+     "tr",
+     "Semaine 29 : il manque quelqu'un à l'accueil, à revoir"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Frais/frais de déplacement 2026.docx",
+   "n": "frais de déplacement 2026",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2372,
+   "p": 1768478400000,
+   "b": [
+    [
+     "h",
+     "Se faire rembourser un déplacement"
+    ],
+    [
+     "h",
+     "Avant de partir"
+    ],
+    [
+     "p",
+     "Demander un ordre de mission, même pour une demi-journée. Sans lui, aucun remboursement n'est possible."
+    ],
+    [
+     "h",
+     "Les repas"
+    ],
+    [
+     "p",
+     "Un repas pris pendant un déplacement est remboursé 20 euros, sur présentation du ticket."
+    ],
+    [
+     "h",
+     "Le trajet"
+    ],
+    [
+     "p",
+     "Le train d'abord. Avec une voiture personnelle, le remboursement se fait au kilomètre."
+    ],
+    [
+     "h",
+     "Au retour"
+    ],
+    [
+     "p",
+     "Remettre l'état de frais et les tickets sous deux mois. Le remboursement arrive avec la paie suivante."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Frais/Etat de frais.xlsx",
+   "n": "Etat de frais",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2069,
+   "p": 1768478400000,
+   "b": [
+    [
+     "tr",
+     "Date\tMotif\tTrajet\tKilomètres\tRepas\tTotal"
+    ],
+    [
+     "tr",
+     "Joindre l'ordre de mission et les tickets"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Frais/frais déplacement 2017.doc",
+   "n": "frais déplacement 2017",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 296,
+   "p": 1488801600000,
+   "b": [
+    [
+     "p",
+     "Se faire rembourser un déplacement"
+    ],
+    [
+     "p",
+     "Un repas pris pendant un déplacement est remboursé 15,25 euros."
+    ],
+    [
+     "p",
+     "L'état de frais est à remettre au secrétariat, en deux exemplaires."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/Arrivée nouvel agent.docx",
+   "n": "Arrivée nouvel agent",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2392,
+   "p": 1757937600000,
+   "b": [
+    [
+     "h",
+     "Accueillir une nouvelle personne"
+    ],
+    [
+     "h",
+     "Une semaine avant"
+    ],
+    [
+     "li",
+     "Préparer le bureau, l'ordinateur et le badge"
+    ],
+    [
+     "li",
+     "Demander les accès à la messagerie et au dossier commun"
+    ],
+    [
+     "li",
+     "Prévenir l'équipe et choisir une personne qui accompagne"
+    ],
+    [
+     "h",
+     "Le premier jour"
+    ],
+    [
+     "li",
+     "Café d'accueil à 9 heures"
+    ],
+    [
+     "li",
+     "Tour des bureaux et des ateliers"
+    ],
+    [
+     "li",
+     "Remise des clés et du livret d'accueil"
+    ],
+    [
+     "h",
+     "Au bout d'un mois"
+    ],
+    [
+     "p",
+     "Prendre une demi-heure pour demander ce qui manque. C'est là qu'on apprend le plus."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "RH/arret maladie que faire.docx",
+   "n": "arret maladie que faire",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2227,
+   "p": 1739188800000,
+   "b": [
+    [
+     "h",
+     "Prévenir en cas d'arrêt de travail"
+    ],
+    [
+     "p",
+     "Téléphoner au service le jour même, avant 9 heures 30."
+    ],
+    [
+     "p",
+     "Envoyer l'arrêt de travail sous 48 heures au secrétariat."
+    ],
+    [
+     "p",
+     "À la reprise, un échange est proposé avec la personne responsable du service."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Règlement cantine 2026-2027.docx",
+   "n": "Règlement cantine 2026-2027",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2352,
+   "p": 1787572800000,
+   "b": [
+    [
+     "h",
+     "Règlement de la cantine"
+    ],
+    [
+     "h",
+     "Inscription"
+    ],
+    [
+     "p",
+     "L'inscription se fait avant le 15 août pour l'année entière. Une inscription en cours d'année est possible, avec huit jours de délai."
+    ],
+    [
+     "h",
+     "Prix du repas"
+    ],
+    [
+     "p",
+     "Le prix dépend du revenu du foyer : de 1 euro à 4,60 euros."
+    ],
+    [
+     "h",
+     "Absence"
+    ],
+    [
+     "p",
+     "Un repas annulé la veille avant 10 heures n'est pas facturé."
+    ],
+    [
+     "h",
+     "Allergies"
+    ],
+    [
+     "p",
+     "Un protocole d'accueil est signé avec la famille et le médecin avant le premier repas."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Règlement cantine 2023-2024.docx",
+   "n": "Règlement cantine 2023-2024",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2193,
+   "p": 1692619200000,
+   "b": [
+    [
+     "h",
+     "Règlement de la cantine"
+    ],
+    [
+     "h",
+     "Prix du repas"
+    ],
+    [
+     "p",
+     "Le prix est le même pour tous : 3,80 euros."
+    ],
+    [
+     "h",
+     "Absence"
+    ],
+    [
+     "p",
+     "Un repas annulé 48 heures avant n'est pas facturé."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/tarif cantine.xlsx",
+   "n": "tarif cantine",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2110,
+   "p": 1787572800000,
+   "b": [
+    [
+     "tr",
+     "Tranche\tRevenu mensuel du foyer\tPrix du repas"
+    ],
+    [
+     "tr",
+     "1\tmoins de 1 000 €\t1,00 €"
+    ],
+    [
+     "tr",
+     "2\tde 1 000 à 2 500 €\t2,90 €"
+    ],
+    [
+     "tr",
+     "3\tplus de 2 500 €\t4,60 €"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Bâtiments/chaudière école - notice courte.docx",
+   "n": "chaudière école - notice courte",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2277,
+   "p": 1697457600000,
+   "b": [
+    [
+     "h",
+     "La chaudière de l'école"
+    ],
+    [
+     "p",
+     "Si l'école est froide un lundi matin : vérifier l'horloge, elle se dérègle après une coupure de courant."
+    ],
+    [
+     "p",
+     "Appuyer sur le bouton vert, attendre dix minutes. La pression doit être entre 1 et 2."
+    ],
+    [
+     "p",
+     "Si le voyant rouge s'allume, ne pas insister et appeler le chauffagiste sous contrat."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Bâtiments/toit atelier fuite.docx",
+   "n": "toit atelier fuite",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2236,
+   "p": 1732536000000,
+   "b": [
+    [
+     "h",
+     "Fuite au toit de l'atelier"
+    ],
+    [
+     "p",
+     "La fuite revient à chaque gros orage, au-dessus de l'établi."
+    ],
+    [
+     "p",
+     "Trois devis ont été demandés. Le moins cher ne comprend pas la gouttière."
+    ],
+    [
+     "p",
+     "En attendant, la bâche bleue est rangée sous l'escalier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Bâtiments/Vérifications obligatoires.xlsx",
+   "n": "Vérifications obligatoires",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2157,
+   "p": 1791806400000,
+   "b": [
+    [
+     "tr",
+     "Bâtiment\tQuoi\tDernier passage\tProchain passage"
+    ],
+    [
+     "tr",
+     "École\textincteurs\toctobre 2026\toctobre 2027"
+    ],
+    [
+     "tr",
+     "Salle des fêtes\tinstallation électrique\tmars 2026\tmars 2027"
+    ],
+    [
+     "tr",
+     "Mairie\talarme incendie\tseptembre 2026\tseptembre 2027"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Bâtiments/procédure déneigement.docx",
+   "n": "procédure déneigement",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2328,
+   "p": 1670241600000,
+   "b": [
+    [
+     "h",
+     "Déneiger la commune"
+    ],
+    [
+     "p",
+     "La sortie se décide à 4 heures 30, d'après la météo et l'état des routes."
+    ],
+    [
+     "h",
+     "L'ordre de passage"
+    ],
+    [
+     "li",
+     "La côte de l'école et l'arrêt de car"
+    ],
+    [
+     "li",
+     "La route de la maison de retraite"
+    ],
+    [
+     "li",
+     "Le centre-bourg, puis les hameaux"
+    ],
+    [
+     "p",
+     "Le sel est stocké aux ateliers. Chaque habitant déneige le trottoir devant chez lui."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/pot de depart liste courses (3).xlsx",
+   "n": "pot de depart liste courses (3)",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2178,
+   "p": 1751025600000,
+   "b": [
+    [
+     "tr",
+     "Quoi\tCombien\tQui"
+    ],
+    [
+     "tr",
+     "Jus de pomme\t12 bouteilles\tl'accueil"
+    ],
+    [
+     "tr",
+     "Quiches\t6\tles ateliers"
+    ],
+    [
+     "tr",
+     "Gobelets\tceux de la dernière fois, s'ils existent encore\tà chercher"
+    ],
+    [
+     "tr",
+     "Discours\t1, court\tpersonne ne s'est proposé"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/Qui a la clé du placard.docx",
+   "n": "Qui a la clé du placard",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2136,
+   "p": 1773748800000,
+   "b": [
+    [
+     "p",
+     "Personne."
+    ],
+    [
+     "p",
+     "Le double a été commandé. En attendant, les fournitures sont dans le carton sous le bureau de l'accueil."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/IMPORTANT A LIRE.docx",
+   "n": "IMPORTANT A LIRE",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2126,
+   "p": 1357560000000,
+   "b": [
+    [
+     "p",
+     "Merci de ranger le dossier commun avant la fin du mois."
+    ],
+    [
+     "p",
+     "Chacun trie ses fichiers et supprime ce qui ne sert plus."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/Rangement du commun - on s'y met.docx",
+   "n": "Rangement du commun - on s'y met",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2254,
+   "p": 1547467200000,
+   "b": [
+    [
+     "h",
+     "Rangement du dossier commun"
+    ],
+    [
+     "p",
+     "Objectif : tout ranger avant l'été."
+    ],
+    [
+     "li",
+     "Janvier : chacun regarde ses dossiers"
+    ],
+    [
+     "li",
+     "Février : on choisit une règle pour les noms"
+    ],
+    [
+     "li",
+     "Mars : on supprime les doublons"
+    ],
+    [
+     "p",
+     "Réunion de lancement reportée."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Subvention vélo.docx",
+   "n": "Subvention vélo",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2214,
+   "p": 1747656000000,
+   "b": [
+    [
+     "h",
+     "Aide à l'achat d'un vélo"
+    ],
+    [
+     "p",
+     "La commune verse 100 euros pour l'achat d'un vélo, neuf ou d'occasion, une fois par foyer."
+    ],
+    [
+     "p",
+     "Joindre la facture et un justificatif de domicile. La demande se dépose à l'accueil ou par mail."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/marché du samedi placement.docx",
+   "n": "marché du samedi placement",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2264,
+   "p": 1712577600000,
+   "b": [
+    [
+     "h",
+     "Le marché du samedi"
+    ],
+    [
+     "p",
+     "Les commerçants s'installent entre 6 heures 30 et 8 heures. Le placement se fait par ordre d'arrivée pour les places libres."
+    ],
+    [
+     "p",
+     "Un mètre d'étal coûte 0,80 euro. L'électricité est comprise."
+    ],
+    [
+     "p",
+     "En cas de vent fort, le marché est annulé avant 6 heures : prévenir par message."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/cimetière concession tarifs.docx",
+   "n": "cimetière concession tarifs",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2177,
+   "p": 1631534400000,
+   "b": [
+    [
+     "h",
+     "Concessions du cimetière"
+    ],
+    [
+     "p",
+     "Une concession dure quinze ou trente ans. Elle se renouvelle dans les deux ans qui suivent la fin."
+    ],
+    [
+     "p",
+     "Trente ans : 260 euros. Quinze ans : 140 euros."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/bulletin ete 2009.doc",
+   "n": "bulletin ete 2009",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 314,
+   "p": 1245672000000,
+   "b": [
+    [
+     "p",
+     "Bulletin municipal, été 2009"
+    ],
+    [
+     "p",
+     "La fête du village aura lieu le 11 juillet. Concours de tartes, retraite aux flambeaux et bal."
+    ],
+    [
+     "p",
+     "La nouvelle photocopieuse est arrivée : elle fait aussi les couleurs."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2012/CR réunion mars 2012.docx",
+   "n": "CR réunion mars 2012",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2179,
+   "p": 1332072000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2012"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2012/CR réunion mai 2012.docx",
+   "n": "CR réunion mai 2012",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2180,
+   "p": 1337342400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2012"
+    ],
+    [
+     "p",
+     "Points abordés : l'éclairage la nuit, puis l'éclairage la nuit."
+    ],
+    [
+     "p",
+     "Le point sur l'éclairage la nuit est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2012/CR réunion septembre 2012.docx",
+   "n": "CR réunion septembre 2012",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1347969600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2012"
+    ],
+    [
+     "p",
+     "Points abordés : la rentrée et la cantine, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur la rentrée et la cantine est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2013/CR réunion janvier 2013.docx",
+   "n": "CR réunion janvier 2013",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2194,
+   "p": 1358510400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2013"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2013/CR réunion mai 2013.docx",
+   "n": "CR réunion mai 2013",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2191,
+   "p": 1368878400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2013"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2013/CR réunion juillet 2013.docx",
+   "n": "CR réunion juillet 2013",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2193,
+   "p": 1374148800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2013"
+    ],
+    [
+     "p",
+     "Points abordés : la rentrée et la cantine, puis les travaux de voirie."
+    ],
+    [
+     "p",
+     "Le point sur la rentrée et la cantine est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2013/CR réunion novembre 2013.docx",
+   "n": "CR réunion novembre 2013",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2189,
+   "p": 1384776000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2013"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2014/CR réunion mars 2014.docx",
+   "n": "CR réunion mars 2014",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2189,
+   "p": 1395144000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2014"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2014/CR réunion juillet 2014.docx",
+   "n": "CR réunion juillet 2014",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2196,
+   "p": 1405684800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2014"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2014/CR réunion septembre 2014.docx",
+   "n": "CR réunion septembre 2014",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2196,
+   "p": 1411041600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2014"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis l'éclairage la nuit."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2015/CR réunion janvier 2015.docx",
+   "n": "CR réunion janvier 2015",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2193,
+   "p": 1421582400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2015"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2015/CR réunion mai 2015.docx",
+   "n": "CR réunion mai 2015",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2191,
+   "p": 1431950400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2015"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2015/CR réunion septembre 2015.docx",
+   "n": "CR réunion septembre 2015",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1442577600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2015"
+    ],
+    [
+     "p",
+     "Points abordés : la salle des fêtes, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur la salle des fêtes est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2015/CR réunion novembre 2015.docx",
+   "n": "CR réunion novembre 2015",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2190,
+   "p": 1447848000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2015"
+    ],
+    [
+     "p",
+     "Points abordés : le fleurissement, puis les travaux de voirie."
+    ],
+    [
+     "p",
+     "Le point sur le fleurissement est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2016/CR réunion janvier 2016.docx",
+   "n": "CR réunion janvier 2016",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1453118400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2016"
+    ],
+    [
+     "p",
+     "Points abordés : la rentrée et la cantine, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur la rentrée et la cantine est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2016/CR réunion mars 2016.docx",
+   "n": "CR réunion mars 2016",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1458302400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2016"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2016/CR réunion juillet 2016.docx",
+   "n": "CR réunion juillet 2016",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2181,
+   "p": 1468843200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2016"
+    ],
+    [
+     "p",
+     "Points abordés : la salle des fêtes, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur la salle des fêtes est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2016/CR réunion novembre 2016.docx",
+   "n": "CR réunion novembre 2016",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1479470400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2016"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2017/CR réunion mars 2017.docx",
+   "n": "CR réunion mars 2017",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2187,
+   "p": 1489838400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2017"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2017/CR réunion mai 2017.docx",
+   "n": "CR réunion mai 2017",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2187,
+   "p": 1495108800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2017"
+    ],
+    [
+     "p",
+     "Points abordés : la salle des fêtes, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur la salle des fêtes est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2017/CR réunion septembre 2017.docx",
+   "n": "CR réunion septembre 2017",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1505736000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2017"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2018/CR réunion janvier 2018.docx",
+   "n": "CR réunion janvier 2018",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2194,
+   "p": 1516276800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2018"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis l'éclairage la nuit."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2018/CR réunion mai 2018.docx",
+   "n": "CR réunion mai 2018",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2186,
+   "p": 1526644800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2018"
+    ],
+    [
+     "p",
+     "Points abordés : le fleurissement, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur le fleurissement est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2018/CR réunion juillet 2018.docx",
+   "n": "CR réunion juillet 2018",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1531915200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2018"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2018/CR réunion novembre 2018.docx",
+   "n": "CR réunion novembre 2018",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2192,
+   "p": 1542542400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2018"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2019/CR réunion mars 2019.docx",
+   "n": "CR réunion mars 2019",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2187,
+   "p": 1552910400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2019"
+    ],
+    [
+     "p",
+     "Points abordés : le fleurissement, puis les travaux de voirie."
+    ],
+    [
+     "p",
+     "Le point sur le fleurissement est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2019/CR réunion juillet 2019.docx",
+   "n": "CR réunion juillet 2019",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2192,
+   "p": 1563451200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2019"
+    ],
+    [
+     "p",
+     "Points abordés : l'éclairage la nuit, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur l'éclairage la nuit est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2019/CR réunion septembre 2019.docx",
+   "n": "CR réunion septembre 2019",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2193,
+   "p": 1568808000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2019"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2020/CR réunion janvier 2020.docx",
+   "n": "CR réunion janvier 2020",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2179,
+   "p": 1579348800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2020"
+    ],
+    [
+     "p",
+     "Points abordés : le fleurissement, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur le fleurissement est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2020/CR réunion mai 2020.docx",
+   "n": "CR réunion mai 2020",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2180,
+   "p": 1589803200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2020"
+    ],
+    [
+     "p",
+     "Points abordés : l'éclairage la nuit, puis l'éclairage la nuit."
+    ],
+    [
+     "p",
+     "Le point sur l'éclairage la nuit est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2020/CR réunion septembre 2020.docx",
+   "n": "CR réunion septembre 2020",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1600430400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2020"
+    ],
+    [
+     "p",
+     "Points abordés : la rentrée et la cantine, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur la rentrée et la cantine est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2020/CR réunion novembre 2020.docx",
+   "n": "CR réunion novembre 2020",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2185,
+   "p": 1605700800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2020"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2021/CR réunion janvier 2021.docx",
+   "n": "CR réunion janvier 2021",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2194,
+   "p": 1610971200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2021"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2021/CR réunion mars 2021.docx",
+   "n": "CR réunion mars 2021",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2192,
+   "p": 1616068800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2021"
+    ],
+    [
+     "p",
+     "Points abordés : l'éclairage la nuit, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur l'éclairage la nuit est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2021/CR réunion juillet 2021.docx",
+   "n": "CR réunion juillet 2021",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2193,
+   "p": 1626609600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2021"
+    ],
+    [
+     "p",
+     "Points abordés : la rentrée et la cantine, puis les travaux de voirie."
+    ],
+    [
+     "p",
+     "Le point sur la rentrée et la cantine est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2021/CR réunion novembre 2021.docx",
+   "n": "CR réunion novembre 2021",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2188,
+   "p": 1637236800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2021"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2022/CR réunion mars 2022.docx",
+   "n": "CR réunion mars 2022",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2189,
+   "p": 1647604800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2022"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2022/CR réunion mai 2022.docx",
+   "n": "CR réunion mai 2022",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2186,
+   "p": 1652875200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2022"
+    ],
+    [
+     "p",
+     "Points abordés : la rentrée et la cantine, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur la rentrée et la cantine est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2022/CR réunion septembre 2022.docx",
+   "n": "CR réunion septembre 2022",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1663502400000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2022"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis l'éclairage la nuit."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2023/CR réunion janvier 2023.docx",
+   "n": "CR réunion janvier 2023",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2193,
+   "p": 1674043200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2023"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2023/CR réunion mai 2023.docx",
+   "n": "CR réunion mai 2023",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2191,
+   "p": 1684411200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2023"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2023/CR réunion juillet 2023.docx",
+   "n": "CR réunion juillet 2023",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2194,
+   "p": 1689681600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2023"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2023/CR réunion novembre 2023.docx",
+   "n": "CR réunion novembre 2023",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2190,
+   "p": 1700308800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2023"
+    ],
+    [
+     "p",
+     "Points abordés : le fleurissement, puis les travaux de voirie."
+    ],
+    [
+     "p",
+     "Le point sur le fleurissement est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2024/CR réunion mars 2024.docx",
+   "n": "CR réunion mars 2024",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1710763200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2024"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2024/CR réunion juillet 2024.docx",
+   "n": "CR réunion juillet 2024",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1721304000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2024"
+    ],
+    [
+     "p",
+     "Points abordés : la salle des fêtes, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur la salle des fêtes est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2024/CR réunion septembre 2024.docx",
+   "n": "CR réunion septembre 2024",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2181,
+   "p": 1726660800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2024"
+    ],
+    [
+     "p",
+     "Points abordés : le fleurissement, puis le fleurissement."
+    ],
+    [
+     "p",
+     "Le point sur le fleurissement est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2025/CR réunion janvier 2025.docx",
+   "n": "CR réunion janvier 2025",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1737201600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2025"
+    ],
+    [
+     "p",
+     "Points abordés : le budget et les tarifs, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur le budget et les tarifs est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2025/CR réunion mai 2025.docx",
+   "n": "CR réunion mai 2025",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2186,
+   "p": 1747569600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mai 2025"
+    ],
+    [
+     "p",
+     "Points abordés : la salle des fêtes, puis la fête du village."
+    ],
+    [
+     "p",
+     "Le point sur la salle des fêtes est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2025/CR réunion septembre 2025.docx",
+   "n": "CR réunion septembre 2025",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1758196800000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de septembre 2025"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2025/CR réunion novembre 2025.docx",
+   "n": "CR réunion novembre 2025",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1763467200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2025"
+    ],
+    [
+     "p",
+     "Points abordés : l'éclairage la nuit, puis la rentrée et la cantine."
+    ],
+    [
+     "p",
+     "Le point sur l'éclairage la nuit est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2026/CR réunion janvier 2026.docx",
+   "n": "CR réunion janvier 2026",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2194,
+   "p": 1768737600000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de janvier 2026"
+    ],
+    [
+     "p",
+     "Points abordés : les travaux de voirie, puis l'éclairage la nuit."
+    ],
+    [
+     "p",
+     "Le point sur les travaux de voirie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2026/CR réunion mars 2026.docx",
+   "n": "CR réunion mars 2026",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2190,
+   "p": 1773835200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de mars 2026"
+    ],
+    [
+     "p",
+     "Points abordés : la salle des fêtes, puis les horaires de la mairie."
+    ],
+    [
+     "p",
+     "Le point sur la salle des fêtes est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2026/CR réunion juillet 2026.docx",
+   "n": "CR réunion juillet 2026",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2195,
+   "p": 1784376000000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de juillet 2026"
+    ],
+    [
+     "p",
+     "Points abordés : la fête du village, puis le budget et les tarifs."
+    ],
+    [
+     "p",
+     "Le point sur la fête du village est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Conseil municipal/2026/CR réunion novembre 2026.docx",
+   "n": "CR réunion novembre 2026",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2192,
+   "p": 1795003200000,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la réunion de novembre 2026"
+    ],
+    [
+     "p",
+     "Points abordés : les horaires de la mairie, puis la salle des fêtes."
+    ],
+    [
+     "p",
+     "Le point sur les horaires de la mairie est reporté à la prochaine réunion."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/IMG_104.jpg",
+   "n": "IMG 104",
+   "e": "jpg",
+   "m": 1452427200000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_141.jpg",
+   "n": "IMG 141",
+   "e": "jpg",
+   "m": 1486814400000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_178.jpg",
+   "n": "IMG 178",
+   "e": "jpg",
+   "m": 1520856000000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_215.jpg",
+   "n": "IMG 215",
+   "e": "jpg",
+   "m": 1555156800000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_252.jpg",
+   "n": "IMG 252",
+   "e": "jpg",
+   "m": 1589457600000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_289.jpg",
+   "n": "IMG 289",
+   "e": "jpg",
+   "m": 1623758400000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_326.jpg",
+   "n": "IMG 326",
+   "e": "jpg",
+   "m": 1468670400000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_363.jpg",
+   "n": "IMG 363",
+   "e": "jpg",
+   "m": 1502971200000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Divers/IMG_400.jpg",
+   "n": "IMG 400",
+   "e": "jpg",
+   "m": 1537272000000,
+   "t": 160,
+   "b": [],
+   "s": "nom"
+  },
+  {
+   "c": "Nouveau dossier/scan104.pdf",
+   "n": "scan104",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1420891200000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan141.pdf",
+   "n": "scan141",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1455192000000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan178.pdf",
+   "n": "scan178",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1489320000000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan215.pdf",
+   "n": "scan215",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1523620800000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan252.pdf",
+   "n": "scan252",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1557835200000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan289.pdf",
+   "n": "scan289",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1592222400000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan326.pdf",
+   "n": "scan326",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1437048000000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier/scan363.pdf",
+   "n": "scan363",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 616,
+   "p": 1471435200000,
+   "b": [],
+   "s": "scan",
+   "g": 1
+  },
+  {
+   "c": "Nouveau dossier (2)/Copie de Classeur104.xlsx",
+   "n": "Copie de Classeur104",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2015,
+   "p": 1515585600000,
+   "b": [
+    [
+     "tr",
+     "Total\t0 €"
+    ],
+    [
+     "tr",
+     "à compléter"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier (2)/Copie de Classeur141.xlsx",
+   "n": "Copie de Classeur141",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2016,
+   "p": 1549886400000,
+   "b": [
+    [
+     "tr",
+     "Total\t0 €"
+    ],
+    [
+     "tr",
+     "à compléter"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier (2)/Copie de Classeur178.xlsx",
+   "n": "Copie de Classeur178",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2016,
+   "p": 1584014400000,
+   "b": [
+    [
+     "tr",
+     "Total\t0 €"
+    ],
+    [
+     "tr",
+     "à compléter"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier (2)/Copie de Classeur215.xlsx",
+   "n": "Copie de Classeur215",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2016,
+   "p": 1618315200000,
+   "b": [
+    [
+     "tr",
+     "Total\t0 €"
+    ],
+    [
+     "tr",
+     "à compléter"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier (2)/Copie de Classeur252.xlsx",
+   "n": "Copie de Classeur252",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2017,
+   "p": 1652529600000,
+   "b": [
+    [
+     "tr",
+     "Total\t0 €"
+    ],
+    [
+     "tr",
+     "à compléter"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Nouveau dossier (2)/Copie de Classeur289.xlsx",
+   "n": "Copie de Classeur289",
+   "e": "xlsx",
+   "m": 1796299200000,
+   "t": 2016,
+   "p": 1686830400000,
+   "b": [
+    [
+     "tr",
+     "Total\t0 €"
+    ],
+    [
+     "tr",
+     "à compléter"
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document104.doc",
+   "n": "Document104",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1199966400000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document141.doc",
+   "n": "Document141",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1234353600000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document178.doc",
+   "n": "Document178",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1268395200000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document215.doc",
+   "n": "Document215",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1302696000000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document252.doc",
+   "n": "Document252",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1336996800000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document289.doc",
+   "n": "Document289",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1371297600000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document326.doc",
+   "n": "Document326",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1216209600000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document363.doc",
+   "n": "Document363",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1250510400000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "A TRIER/Vieux serveur 2014/Document400.doc",
+   "n": "Document400",
+   "e": "doc",
+   "m": 1796299200000,
+   "t": 123,
+   "p": 1284811200000,
+   "b": [
+    [
+     "p",
+     "Document sans titre, à trier."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2019 semaine 13.docx",
+   "n": "Menus 2019 semaine 13",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1551700800000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2020 semaine 14.docx",
+   "n": "Menus 2020 semaine 14",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1583323200000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2021 semaine 15.docx",
+   "n": "Menus 2021 semaine 15",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1614859200000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2022 semaine 16.docx",
+   "n": "Menus 2022 semaine 16",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1646395200000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2023 semaine 10.docx",
+   "n": "Menus 2023 semaine 10",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2181,
+   "p": 1677931200000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2024 semaine 11.docx",
+   "n": "Menus 2024 semaine 11",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1709553600000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2025 semaine 12.docx",
+   "n": "Menus 2025 semaine 12",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1741089600000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Cantine/Menus/Menus 2026 semaine 13.docx",
+   "n": "Menus 2026 semaine 13",
+   "e": "docx",
+   "m": 1796299200000,
+   "t": 2182,
+   "p": 1772625600000,
+   "b": [
+    [
+     "p",
+     "Menu de la semaine"
+    ],
+    [
+     "p",
+     "Lundi : carottes râpées, poisson, riz."
+    ],
+    [
+     "p",
+     "Mardi : betteraves, gratin de pâtes."
+    ],
+    [
+     "p",
+     "Jeudi : soupe, poulet, haricots verts."
+    ],
+    [
+     "p",
+     "Vendredi : frites. Personne ne s'est plaint."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Courrier signé/2023/SKM_C25823031709.pdf",
+   "n": "SKM C25823031709",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 14306,
+   "p": 1679040000000,
+   "b": [
+    [
+     "pg",
+     "1"
+    ],
+    [
+     "p",
+     "Mairie de Saint-Bazar 1, place du Marché"
+    ],
+    [
+     "p",
+     "Saint-Bazar, le 14 mars 2023"
+    ],
+    [
+     "h",
+     "Objet : demande d'aide pour la toiture du gymnase"
+    ],
+    [
+     "h",
+     "Référence : 2023-041"
+    ],
+    [
+     "p",
+     "Monsieur le Président de l'association,"
+    ],
+    [
+     "p",
+     "Par votre lettre du 2 février, vous sollicitez une aide de la commune pour réparer la toiture du gymnase."
+    ],
+    [
+     "p",
+     "Après examen de votre dossier, j'ai le plaisir de vous informer que la commune vous accorde une subvention de 12 500 euros. Elle sera versée en deux fois : 60 % au début des travaux, 40 % sur présentation des factures acquittées."
+    ],
+    [
+     "p",
+     "Les travaux devront être achevés avant le 30 novembre 2023. Passé ce délai, le solde ne pourra plus être versé."
+    ],
+    [
+     "p",
+     "Mes services restent à votre disposition pour toute précision."
+    ],
+    [
+     "p",
+     "Je vous prie d'agréer, Monsieur le Président, l'expression de ma considération distinguée."
+    ],
+    [
+     "p",
+     "Le Maire de Saint-Bazar"
+    ]
+   ],
+   "s": "ok",
+   "g": 1,
+   "ocr": 94,
+   "l": 1678795200000,
+   "o": "Demande d'aide pour la toiture du gymnase"
+  },
+  {
+   "c": "Courrier signé/2024/SKM_C25824100409.pdf",
+   "n": "SKM C25824100409",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 13136,
+   "p": 1728025200000,
+   "b": [
+    [
+     "pg",
+     "1"
+    ],
+    [
+     "p",
+     "Mairie de Saint-Bazar"
+    ],
+    [
+     "p",
+     "1, place du Marché"
+    ],
+    [
+     "p",
+     "Saint-Bazar, le 3 octobre 2024"
+    ],
+    [
+     "h",
+     "Objet : fermeture provisoire du pont de la Garenne"
+    ],
+    [
+     "h",
+     "Référence : 2024-117"
+    ],
+    [
+     "p",
+     "Madame, Monsieur,"
+    ],
+    [
+     "p",
+     "Une inspection a révélé des fissures sous le tablier du pont de la Garenne. Par prudence, la circulation y est interdite aux véhicules de plus de 3,5 tonnes à compter du lundi 7 octobre, à 8 heures."
+    ],
+    [
+     "p",
+     "Une déviation est mise en place par la route des Étangs. Elle allonge le trajet de quatre kilomètres environ."
+    ],
+    [
+     "p",
+     "Les transports scolaires sont maintenus. L'arrêt « Moulin » est déplacé devant la salle des fêtes."
+    ],
+    [
+     "p",
+     "La réparation doit durer dix semaines. Je vous tiendrai informés de l'avancement du chantier."
+    ],
+    [
+     "p",
+     "Veuillez agréer, Madame, Monsieur, mes salutations les meilleures."
+    ],
+    [
+     "p",
+     "Le Maire de Saint-Bazar"
+    ]
+   ],
+   "s": "ok",
+   "g": 1,
+   "ocr": 94,
+   "l": 1727956800000,
+   "o": "Fermeture provisoire du pont de la Garenne"
+  },
+  {
+   "c": "Courrier signé/2025/SKM_C25825012109.pdf",
+   "n": "SKM C25825012109",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 11655,
+   "p": 1737446400000,
+   "b": [
+    [
+     "pg",
+     "1"
+    ],
+    [
+     "p",
+     "Mairie de Saint-Bazar"
+    ],
+    [
+     "p",
+     "1, place du Marché"
+    ],
+    [
+     "p",
+     "Saint-Bazar, le 20 janvier 2025"
+    ],
+    [
+     "h",
+     "Objet : réponse à une réclamation sur le bruit du chauffage"
+    ],
+    [
+     "h",
+     "Référence : 2025-008"
+    ],
+    [
+     "p",
+     "Madame,"
+    ],
+    [
+     "p",
+     "Vous m'avez alerté sur le bruit de la chaufferie de l'école, notamment la nuit."
+    ],
+    [
+     "p",
+     "Le chauffagiste est passé le 9 janvier. Il a remplacé une pompe usée et posé des plots antivibration. Une mesure faite ensuite, à 22 heures, donne 28 décibels devant votre fenêtre, contre 41 auparavant."
+    ],
+    [
+     "p",
+     "Si la gêne persiste, je vous invite à prendre rendez-vous avec le service des bâtiments."
+    ],
+    [
+     "p",
+     "Je vous prie de croire, Madame, à l'assurance de mes sentiments dévoués."
+    ],
+    [
+     "p",
+     "Le Maire de Saint-Bazar"
+    ]
+   ],
+   "s": "ok",
+   "g": 1,
+   "ocr": 94,
+   "l": 1737374400000,
+   "o": "Réponse à une réclamation sur le bruit du chauffage"
+  },
+  {
+   "c": "Conventions/scan0012.pdf",
+   "n": "scan0012",
+   "e": "pdf",
+   "m": 1796299200000,
+   "t": 16347,
+   "p": 1653894000000,
+   "b": [
+    [
+     "pg",
+     "1"
+    ],
+    [
+     "p",
+     "CONVENTION DE MISE À DISPOSITION"
+    ],
+    [
+     "p",
+     "Piscine de plein air"
+    ],
+    [
+     "p",
+     "Entre la commune de Saint-Bazar, représentée par son maire, et l'association des nageurs, représentée par sa présidente, il est convenu ce qui suit."
+    ],
+    [
+     "h",
+     "Article 1. Objet"
+    ],
+    [
+     "p",
+     "La commune met la piscine à la disposition de l'association, le mercredi de 18 heures à 20 heures et le samedi de 9 heures à midi."
+    ],
+    [
+     "h",
+     "Article 2. Durée"
+    ],
+    [
+     "p",
+     "La convention est conclue pour trois ans, à compter du 1er juin 2022. Elle prend fin le 31 mai 2025. Elle ne se renouvelle pas toute seule."
+    ],
+    [
+     "h",
+     "Article 3. Redevance"
+    ],
+    [
+     "p",
+     "L'association verse une redevance de 1 850 euros par an, payable avant le 30 juin."
+    ],
+    [
+     "h",
+     "Article 4. Assurance"
+    ],
+    [
+     "p",
+     "L'association fournit chaque année une attestation d'assurance de responsabilité civile."
+    ],
+    [
+     "h",
+     "Article 5. Résiliation"
+    ],
+    [
+     "p",
+     "Chaque partie peut mettre fin à la convention par lettre recommandée, avec un préavis de trois mois."
+    ],
+    [
+     "p",
+     "Fait à Saint-Bazar, en deux exemplaires, le 24 mai 2022."
+    ]
+   ],
+   "s": "ok",
+   "g": 1,
+   "ocr": 94,
+   "l": 1653393600000,
+   "o": "Convention de mise à disposition, piscine de plein air"
+  }
+ ],
+ "titre": "La mairie de Saint-Bazar",
+ "referent": "accueil",
+ "equiv": ""
+}

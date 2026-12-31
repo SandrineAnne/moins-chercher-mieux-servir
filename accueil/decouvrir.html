@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Découvrir les deux outils : débutants, initiés, experts</title>
+<meta name="description" content="Bazar compris et Dossiers au clair, en images, à trois niveaux. Tout reste sur l'ordinateur.">
+<meta property="og:title" content="Moins chercher, mieux servir : découvrir en images"><meta property="og:type" content="website"><meta property="og:image" content="https://sandrineanne.github.io/moins-chercher-mieux-servir/images/partage.jpg">
+<style>
+@font-face{font-family:Atkinson;src:url(data:font/woff2;base64,{{atkinson.woff2}}) format("woff2");font-weight:200 800}
+@font-face{font-family:Bowlby;src:url(data:font/woff2;base64,{{bowlby-one.woff2}}) format("woff2")}
+@font-face{font-family:Bricolage;src:url(data:font/woff2;base64,{{bricolage.woff2}}) format("woff2");font-weight:200 800}
+*{box-sizing:border-box}
+:root{--nuit:#1f0d44;--jaune:#ffe74a;--papier:#fffdf5;--marine:#25307c;--ciel:#eaf1fd;--encre:#221a3a}
+html{scroll-behavior:smooth;scroll-padding-top:4.2rem}
+body{margin:0;font:400 1.15rem/1.6 Atkinson,"Segoe UI",sans-serif;color:var(--encre);background:var(--papier)}
+a{color:inherit;text-underline-offset:.2em}p{margin:.7rem 0;max-width:39rem}
+:focus-visible{outline:4px solid #2f6fe0;outline-offset:3px;border-radius:5px}
+.saut{position:absolute;left:-99rem}.saut:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:9}
+h1,h2,h3{font-family:Bricolage,sans-serif;font-weight:800;letter-spacing:-.018em;line-height:1.1;color:var(--marine);margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5.4vw,4.1rem)}h2{font-size:clamp(2rem,4.2vw,3.2rem)}h3{font-size:clamp(1.35rem,2.3vw,1.8rem);margin-top:clamp(2.4rem,5vw,4rem)}
+.large{max-width:70rem;margin:0 auto;padding:0 5vw}
+header{padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,3vw,2.6rem)}
+nav{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(3,1fr);font-weight:700;text-align:center;line-height:1.2}
+nav a{padding:.95rem .4rem;text-decoration:none}nav a:hover{text-decoration:underline}
+nav a:nth-child(1){background:var(--jaune);color:var(--nuit)}nav a:nth-child(2){background:var(--marine);color:#fff}nav a:nth-child(3){background:var(--nuit);color:#fff}
+section{padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.8rem,6vw,5.4rem)}
+.pour{font-size:1.25rem;margin-top:.8rem}
+.moyen{background:var(--ciel)}.expert{background:var(--nuit);color:#fff}.expert h2{color:var(--jaune);font-family:Bowlby,"Arial Black",sans-serif;font-weight:400;font-size:clamp(1.7rem,3.6vw,2.7rem)}.expert h3{color:#fff}.expert :focus-visible{outline-color:var(--jaune)}
+img{display:block;width:100%;height:auto;border-radius:12px;margin:1.2rem 0 0;border:1px solid #cfc8e2}
+.expert img{border:0}.sans{border:0}
+.gestes{list-style:none;padding:0;margin:1rem 0 0;counter-reset:g}
+.gestes>li{counter-increment:g;padding:1.1rem 0 1.1rem 4.2rem;position:relative;border-top:2px solid #e2dccb}
+.gestes>li::before{content:counter(g);position:absolute;left:.2rem;top:.85rem;font:800 2.6rem/1 Bricolage,sans-serif;color:var(--marine)}
+.moyen .gestes>li{border-color:#c9d6f2}
+.gestes p{margin:.2rem 0 0}.gestes b{font-size:1.2rem}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.6rem;align-items:start}.deux h3{margin-top:clamp(1.8rem,4vw,3rem)}
+.rassure{background:#fff3b0;padding:1rem 1.3rem;border-radius:10px;max-width:none}
+dl{margin:1rem 0 0;display:grid;grid-template-columns:minmax(9rem,13rem) 1fr;gap:.7rem 1.6rem}dt{font-weight:700}dd{margin:0}
+table{border-collapse:collapse;width:100%;margin-top:1.2rem;font-size:1.05rem}th,td{text-align:left;vertical-align:top;padding:.75rem 1rem .75rem 0;border-bottom:1px solid #5a4690}th{color:var(--jaune)}
+code{font:600 .95em/1.5 ui-monospace,Consolas,monospace}pre{background:#130730;color:#fff;padding:1rem 1.2rem;border-radius:10px;overflow-x:auto}
+.boutons{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}.bouton{padding:.85rem 1.35rem;border-radius:10px;font-weight:700;text-decoration:none;background:var(--marine);color:#fff}.bouton.j{background:var(--jaune);color:var(--nuit)}
+footer{padding:clamp(2.4rem,5vw,4rem) 0;background:#f1edf8}footer h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+@media(max-width:760px){.deux{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.7rem}.gestes>li{padding-left:3.1rem}.tab{overflow-x:auto}.tab table{min-width:34rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:A4;margin:0}
+@media print{html{font-size:11px}p{max-width:none}nav,.saut,.boutons{display:none}.large{padding:0 15mm}header{padding:14mm 0 0}section{padding:12mm 0 0;break-before:page}main section:first-child{break-before:auto;padding-top:6mm}.moyen{min-height:594mm}.expert{min-height:0;padding-bottom:7mm}.expert img{width:66%!important}footer{padding:6mm 0;min-height:44mm;break-before:avoid}h3{margin-top:7mm!important;break-after:avoid}img,li,tr,dl,p,.deux>div{break-inside:avoid}.deux{gap:0 8mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}#debutants img{width:66%}#debutants .sans{width:100%}}
+</style>
+</head>
+<body>
+<a class="saut" href="#debutants">Aller au contenu</a>
+<header><div class="large">
+<h1>Découvrir, chacun à son niveau</h1>
+<p class="pour">Deux outils pour les dossiers partagés en désordre. <b>Bazar compris</b> trouve le bon fichier. <b>Dossiers au clair</b> aide à ranger. <b>100 % local : rien ne sort de l’ordinateur.</b></p>
+</div></header>
+<nav aria-label="Niveaux"><a href="#debutants">Débutants</a><a href="#inities">Initiés</a><a href="#experts">Experts</a></nav>
+<main>
+
+<section id="debutants"><div class="large">
+<h2>Pour débuter</h2>
+<p class="pour">Aucune connaissance en informatique n’est nécessaire. Savoir ouvrir un fichier suffit.</p>
+
+<h3>Le problème, en une image</h3>
+<p>Quelqu’un demande : « La caution de la salle des fêtes, c’est combien ? » Dans le dossier, il y a quatre règlements.</p>
+<img class="sans" src="images/quatre-reglements.webp" width="1280" height="500" alt="Quatre fichiers : Règlement salle (2011), dépassé. Règlement salle VF (2019), dépassé. Copie de Règlement salle VF, une copie. Règlement salle V3 def (9 mars 2026), le plus à jour.">
+<p>Bazar compris lit les quatre, compare les dates et le texte, et met le bon devant. Il surligne la phrase : 800 euros.</p>
+
+<h3>Trois gestes pour trouver</h3>
+<ol class="gestes">
+<li><b>Ouvrir Bazar compris, puis cliquer sur « une mairie »</b><p>C’est un dossier inventé. On peut cliquer partout, rien ne peut casser.</p></li>
+<li><b>Écrire ce qu’on cherche dans la case jaune</b><p>Avec ses mots : « caution salle des fêtes ». Les accents ne comptent pas, et un fichier mal nommé se trouve quand même.</p></li>
+<li><b>Lire</b><p>Le meilleur document s’ouvre à droite, avec la phrase surlignée et la date.</p></li>
+</ol>
+<img src="bazar-compris/docs/captures/bon-fichier.jpg" width="1360" height="850" loading="lazy" alt="Bazar compris. En haut, la recherche « caution salle des fêtes ». À gauche, deux documents. À droite, le règlement du 9 mars 2026, avec la phrase sur la caution surlignée en jaune.">
+
+<h3>Ranger, comme avec un GPS</h3>
+<p>Dossiers au clair dessine le dossier comme une ville. Chaque dossier est un quartier, chaque fichier un bâtiment. Un trajet mène d’un arrêt au suivant, et dit quoi faire à chacun.</p>
+<img src="dossiers-au-clair/images/carte-animee.webp" width="900" height="519" loading="lazy" alt="Dossiers au clair. Une carte avec un trajet bleu. À chaque arrêt, une consigne. Les quartiers terminés deviennent verts.">
+<p class="rassure"><b>L’outil ne touche à rien.</b> Il montre et il explique. C’est toujours une personne qui déplace ou supprime, elle-même, dans son dossier.</p>
+
+<h3>« Importer » ? Pas d’inquiétude</h3>
+<p>Avec un vrai dossier, le navigateur demande s’il faut « importer » les fichiers. Le mot est trompeur : <b>rien ne part sur Internet.</b> Les fichiers sont lus sur place, comme quand on ouvre un document. On peut même débrancher Internet avant de commencer.</p>
+
+<h3>Quatre mots utiles</h3>
+<dl>
+<dt>Navigateur</dt><dd>Le programme qui ouvre les pages web : Edge ou Chrome.</dd>
+<dt>Dossier partagé</dt><dd>Un dossier que plusieurs collègues voient, chacun depuis son ordinateur.</dd>
+<dt>En local</dt><dd>Sur l’ordinateur, sans passer par Internet.</dd>
+<dt>Zip</dt><dd>Un paquet de fichiers. Clic droit, puis « Extraire tout », pour l’ouvrir.</dd>
+</dl>
+<div class="boutons"><a class="bouton" href="bazar-compris/Bazar-compris.html">Essayer Bazar compris</a><a class="bouton" href="dossiers-au-clair/index.html">Essayer Dossiers au clair</a></div>
+</div></section>
+
+<section id="inities" class="moyen"><div class="large">
+<h2>Pour les initiés</h2>
+<p class="pour">Pour la personne à qui les collègues demandent toujours : « Tu saurais où c’est ? »</p>
+
+<h3>Préparer la recherche pour toute l’équipe</h3>
+<ol class="gestes">
+<li><b>Choisir un dossier de travail</b><p>Que toute l’équipe a déjà le droit de lire. Pas un disque entier, pas des dossiers de personnes.</p></li>
+<li><b>Vérifier avec trois questions dont la réponse est connue</b><p>Si un vieux fichier passe devant, ouvrir le bon et cliquer sur « C’est celui-ci qui fait foi ».</p></li>
+<li><b>« Préparer le fichier de l’équipe »</b><p>Décocher les sous-dossiers réservés, enregistrer, puis poser le fichier dans le dossier lu.</p></li>
+<li><b>Les collègues double-cliquent</b><p>La recherche est prête, sans rien lire ni installer.</p></li>
+</ol>
+<p class="rassure"><b>Le fichier « INTERNE » contient le texte de tous les documents.</b> Il reste dans le dossier de l’équipe : ni courriel, ni mise en ligne.</p>
+
+<div class="deux">
+<div><h3>Compter dans un tableau</h3><p>« Factures impayées » : l’outil compte, additionne et montre sa règle. Elle se corrige. S’il ne comprend pas un mot, il ne donne pas de chiffre.</p><img src="bazar-compris/docs/captures/chiffre.jpg" width="1360" height="850" loading="lazy" alt="8 factures, 108 000 euros à encaisser. La règle appliquée est écrite en dessous, avec le fichier et sa date."></div>
+<div><h3>Prendre le pouls d’un dossier</h3><p>De quoi parle-t-il ? Qu’est-ce qui monte ? Pour une collectivité, les missions sont reconnues toutes seules.</p><img src="dossiers-au-clair/images/pouls.webp" width="1280" height="740" loading="lazy" alt="Le pouls d’une mairie inventée : permis, cantine, rues, cimetière. La cantine est en hausse."></div>
+<div><h3>« Où ranger ? »</h3><p>On tape un mot, l’outil répond avec le dossier. Le même rangement sert à tous les services, et s’adapte dans Excel.</p><img src="dossiers-au-clair/images/ou-ranger.webp" width="1280" height="900" loading="lazy" alt="« Cantine » : ranger dans Écoles, enfance et jeunesse, Cantine et périscolaire."></div>
+<div><h3>Révéler les trésors</h3><p>Une liste de clubs peut servir aux habitants. L’outil aide à dire quelles données rendraient service, et ce qui leur manque.</p><img src="dossiers-au-clair/images/tresors.webp" width="1280" height="740" loading="lazy" alt="La liste « Associations 2026 » servirait aux habitants et aux communes. Deux conditions sur cinq sont remplies."></div>
+</div>
+
+<h3>Avant de supprimer</h3>
+<p>Faire une sauvegarde. Dans une administration, les documents sont des archives publiques : les supprimer demande le visa des Archives départementales. L’outil les signale, il ne remplace pas ce visa.</p>
+</div></section>
+
+<section id="experts" class="expert"><div class="large">
+<h2>Pour les experts</h2>
+<p class="pour">100 % local. Et cela se vérifie.</p>
+<img src="images/rien-ne-sort.webp" width="1280" height="670" loading="lazy" alt="21 chemins de sortie essayés depuis les deux outils, tous refusés : requête, image, police, formulaire, vidéo, code ajouté, et quinze autres.">
+<h3>Les protections, en bref</h3>
+<div class="tab"><table>
+<tr><th scope="col">Risque</th><th scope="col">Protection</th></tr>
+<tr><td>Une donnée part sur Internet</td><td>Le navigateur refuse toute connexion : <code>default-src 'none'</code>, <code>connect-src 'none'</code></td></tr>
+<tr><td>Un code étranger s’exécute</td><td>Seuls les scripts dont l’empreinte SHA-256 est connue démarrent. Un caractère changé, et rien ne se lance</td></tr>
+<tr><td>Un document est piégé</td><td>Son contenu est affiché comme du texte, jamais comme du code. Taille et décompression limitées</td></tr>
+<tr><td>Un fichier est modifié</td><td>Accès en lecture seule. Aucun outil n’écrit dans le dossier lu</td></tr>
+<tr><td>Un composant est remplacé</td><td>Tout est embarqué. La fabrication ne télécharge rien et redonne le même fichier, à l’octet près</td></tr>
+</table></div>
+<h3>Refaire l’épreuve soi-même</h3>
+<pre><code>npm install --no-save playwright@1.63.0 &amp;&amp; npx playwright install chromium
+node securite/rien-ne-sort.mjs</code></pre>
+<p>Un serveur piège écoute sur l’ordinateur. L’essai tente 21 sorties, puis ouvre des documents piégés. Il commence par une page sans protection, pour prouver que le piège fonctionne.</p>
+<p>Les deux outils ont aussi été essayés pour de vrai, par une agente publique, sur ses propres dossiers de travail. Il n’y a pas eu d’audit de sécurité extérieur. Les limites sont écrites aussi : une relecture par un expert est la bienvenue.</p>
+<div class="boutons"><a class="bouton j" href="https://github.com/SandrineAnne/moins-chercher-mieux-servir/blob/main/SECURITE.md">Toutes les mesures, et les limites</a></div>
+</div></section>
+</main>
+<footer><div class="large">
+<h2>Un commun numérique</h2>
+<p>Ces outils sont à tout le monde. On peut les <b>utiliser</b> sans demander, les <b>adapter</b> à son métier, et <b>rendre</b> ce qu’on améliore. Un mot qui manque, une phrase obscure, un défaut : cela compte autant que du code.</p>
+<p><a href="https://sandrineanne.github.io/ecrire/">Écrire une carte postale</a>, sans compte · <a href="index.html">Ouvrir les outils</a> · <a href="https://github.com/SandrineAnne/moins-chercher-mieux-servir">Le code</a></p>
+</div></footer>
+</body>
+</html>

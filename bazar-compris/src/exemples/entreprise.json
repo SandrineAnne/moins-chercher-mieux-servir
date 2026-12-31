@@ -1,0 +1,477 @@
+{
+ "v": 1,
+ "version": "0.6.0",
+ "date": 1798545600000,
+ "racine": "Menuiserie Copeau",
+ "titre": "La menuiserie Copeau",
+ "referent": "",
+ "equiv": "",
+ "docs": [
+  {
+   "c": "Compta/Suivi factures.xlsx",
+   "n": "Suivi factures",
+   "e": "xlsx",
+   "m": 1796032800000,
+   "t": 5746,
+   "b": [
+    [
+     "tr",
+     "numero_facture\tclient\tobjet\tmontant_facture\tmontant_encaisse\tstatut"
+    ],
+    [
+     "tr",
+     "F-2026-001\tClient B\tEscalier\t1000\t1000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-002\tClient C\tBibliothèque\t2000\t2000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-003\tClient D\tPlan de travail\t3000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-004\tClient E\tPose de porte\t4000\t4000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-005\tClient A\tEscalier\t5000\t5000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-006\tClient B\tBibliothèque\t6000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-007\tClient C\tPlan de travail\t7000\t7000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-008\tClient D\tPose de porte\t8000\t8000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-009\tClient E\tEscalier\t9000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-010\tClient A\tBibliothèque\t10000\t10000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-011\tClient B\tPlan de travail\t11000\t11000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-012\tClient C\tPose de porte\t12000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-013\tClient D\tEscalier\t13000\t13000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-014\tClient E\tBibliothèque\t14000\t14000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-015\tClient A\tPlan de travail\t15000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-016\tClient B\tPose de porte\t16000\t16000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-017\tClient C\tEscalier\t17000\t17000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-018\tClient D\tBibliothèque\t18000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-019\tClient E\tPlan de travail\t19000\t19000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-020\tClient A\tPose de porte\t20000\t20000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-021\tClient B\tEscalier\t21000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-022\tClient C\tBibliothèque\t22000\t22000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-023\tClient D\tPlan de travail\t23000\t23000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-024\tClient E\tPose de porte\t24000\t0\tEn cours"
+    ]
+   ],
+   "s": "ok",
+   "z": {}
+  },
+  {
+   "c": "Compta/Suivi factures copie du 30 juin.xlsx",
+   "n": "Suivi factures copie du 30 juin",
+   "e": "xlsx",
+   "m": 1782813600000,
+   "t": 5442,
+   "b": [
+    [
+     "tr",
+     "numero_facture\tclient\tobjet\tmontant_facture\tmontant_encaisse\tstatut"
+    ],
+    [
+     "tr",
+     "F-2026-001\tClient B\tEscalier\t1000\t1000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-002\tClient C\tBibliothèque\t2000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-003\tClient D\tPlan de travail\t3000\t3000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-004\tClient E\tPose de porte\t4000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-005\tClient A\tEscalier\t5000\t5000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-006\tClient B\tBibliothèque\t6000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-007\tClient C\tPlan de travail\t7000\t7000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-008\tClient D\tPose de porte\t8000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-009\tClient E\tEscalier\t9000\t9000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-010\tClient A\tBibliothèque\t10000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-011\tClient B\tPlan de travail\t11000\t11000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-012\tClient C\tPose de porte\t12000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "F-2026-013\tClient D\tEscalier\t13000\t13000\tSoldée"
+    ],
+    [
+     "tr",
+     "F-2026-014\tClient E\tBibliothèque\t14000\t0\tEn cours"
+    ]
+   ],
+   "s": "ok",
+   "z": {}
+  },
+  {
+   "c": "Commercial/Conditions generales de vente 2024.docx",
+   "n": "Conditions generales de vente 2024",
+   "e": "docx",
+   "m": 1704708000000,
+   "t": 36493,
+   "b": [
+    [
+     "h",
+     "Conditions générales de vente"
+    ],
+    [
+     "p",
+     "Version applicable au 1er janvier 2024."
+    ],
+    [
+     "p",
+     "Les factures se règlent sous quarante-cinq jours. La pose est garantie deux ans."
+    ]
+   ],
+   "s": "ok",
+   "p": 1704708000000,
+   "v": 1704110400000
+  },
+  {
+   "c": "Commercial/Conditions generales de vente 2026.docx",
+   "n": "Conditions generales de vente 2026",
+   "e": "docx",
+   "m": 1767607200000,
+   "t": 36488,
+   "b": [
+    [
+     "h",
+     "Conditions générales de vente"
+    ],
+    [
+     "p",
+     "Version applicable au 1er janvier 2026."
+    ],
+    [
+     "p",
+     "Les factures se règlent sous trente jours. La pose est garantie deux ans."
+    ]
+   ],
+   "s": "ok",
+   "p": 1767607200000,
+   "v": 1767268800000
+  },
+  {
+   "c": "Commercial/D-2026-014.docx",
+   "n": "D-2026-014",
+   "e": "docx",
+   "m": 1772445600000,
+   "t": 36538,
+   "b": [
+    [
+     "h",
+     "Devis n° D-2026-014"
+    ],
+    [
+     "p",
+     "Établi le 2 mars 2026. Client : Hôtel du Tilleul."
+    ],
+    [
+     "p",
+     "Fourniture et pose d’un escalier en chêne, garde-corps compris."
+    ],
+    [
+     "p",
+     "Montant : 8 400 euros hors taxes. Ce devis est valable trois mois."
+    ]
+   ],
+   "s": "ok",
+   "p": 1772445600000
+  },
+  {
+   "c": "Atelier/Entretien aspiration v1.docx",
+   "n": "Entretien aspiration v1",
+   "e": "docx",
+   "m": 1712138400000,
+   "t": 36459,
+   "b": [
+    [
+     "h",
+     "Entretien de l’aspiration"
+    ],
+    [
+     "p",
+     "Changer les filtres tous les ans."
+    ],
+    [
+     "p",
+     "Vider le bac à sciure chaque semaine."
+    ]
+   ],
+   "s": "ok",
+   "p": 1712138400000
+  },
+  {
+   "c": "Atelier/Consigne raboteuse.docx",
+   "n": "Consigne raboteuse",
+   "e": "docx",
+   "m": 1757498400000,
+   "t": 36467,
+   "b": [
+    [
+     "h",
+     "Consigne de sécurité : la raboteuse"
+    ],
+    [
+     "p",
+     "Porter les lunettes et le casque."
+    ],
+    [
+     "p",
+     "Arrêter la machine avant de retirer les copeaux."
+    ]
+   ],
+   "s": "ok",
+   "p": 1757498400000
+  },
+  {
+   "c": "Atelier/Entretien aspiration v2.docx",
+   "n": "Entretien aspiration v2",
+   "e": "docx",
+   "m": 1770804000000,
+   "t": 36482,
+   "b": [
+    [
+     "h",
+     "Entretien de l’aspiration"
+    ],
+    [
+     "p",
+     "Changer les filtres tous les six mois : l’atelier travaille davantage."
+    ],
+    [
+     "p",
+     "Vider le bac à sciure chaque vendredi."
+    ]
+   ],
+   "s": "ok",
+   "p": 1770804000000
+  },
+  {
+   "c": "Atelier/SAV/Fiche intervention 2026-31.docx",
+   "n": "Fiche intervention 2026-31",
+   "e": "docx",
+   "m": 1782122400000,
+   "t": 36532,
+   "b": [
+    [
+     "h",
+     "Fiche d’intervention n° 2026-31"
+    ],
+    [
+     "p",
+     "Le 22 juin 2026"
+    ],
+    [
+     "p",
+     "Hôtel du Tilleul, en réponse à la lettre du 15 juin 2026. Marche recollée, vis reprises. Plus aucun grincement. Sous garantie, rien à facturer."
+    ]
+   ],
+   "s": "ok",
+   "p": 1782122400000
+  },
+  {
+   "c": "Nouveau dossier (2)/bon pour accord tilleul.docx",
+   "n": "bon pour accord tilleul",
+   "e": "docx",
+   "m": 1774000800000,
+   "t": 36512,
+   "b": [
+    [
+     "h",
+     "Bon de commande"
+    ],
+    [
+     "p",
+     "Le 20 mars 2026"
+    ],
+    [
+     "p",
+     "L’Hôtel du Tilleul accepte le devis n° D-2026-014 pour l’escalier en chêne. Les travaux se feront pendant la fermeture annuelle."
+    ]
+   ],
+   "s": "ok",
+   "p": 1774000800000
+  },
+  {
+   "c": "RH/horaires ete.docx",
+   "n": "horaires ete",
+   "e": "docx",
+   "m": 1780308000000,
+   "t": 36486,
+   "b": [
+    [
+     "h",
+     "Les horaires d’été"
+    ],
+    [
+     "p",
+     "Du 1er juillet au 31 août, l’atelier ouvre à six heures et ferme à treize heures, à cause de la chaleur."
+    ]
+   ],
+   "s": "ok",
+   "p": 1780308000000
+  },
+  {
+   "c": "RH/Accueil nouvel arrivant.docx",
+   "n": "Accueil nouvel arrivant",
+   "e": "docx",
+   "m": 1762250400000,
+   "t": 36486,
+   "b": [
+    [
+     "h",
+     "Accueil d’un nouveau salarié"
+    ],
+    [
+     "p",
+     "Le premier jour : visite de l’atelier, remise des chaussures de sécurité, présentation de l’équipe."
+    ]
+   ],
+   "s": "ok",
+   "p": 1762250400000
+  },
+  {
+   "c": "Divers/essence de bois.txt",
+   "n": "essence de bois",
+   "e": "txt",
+   "m": 1741773600000,
+   "t": 139,
+   "b": [
+    [
+     "p",
+     "Le chêne pour les marches, le hêtre pour les plans de travail, le frêne pour les manches. Le sapin seulement pour ce qui ne se voit pas."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Divers/Document1.docx",
+   "n": "Document1",
+   "e": "docx",
+   "m": 1776160800000,
+   "t": 36507,
+   "b": [
+    [
+     "h",
+     "Contrat d’entretien de la camionnette"
+    ],
+    [
+     "p",
+     "Le garage révise la camionnette tous les vingt mille kilomètres. Le contrat se termine le 28 février 2027, avec un préavis de deux mois."
+    ]
+   ],
+   "s": "ok",
+   "p": 1776160800000
+  },
+  {
+   "c": "Divers/lettre hotel.docx",
+   "n": "lettre hotel",
+   "e": "docx",
+   "m": 1781517600000,
+   "t": 36532,
+   "b": [
+    [
+     "h",
+     "Objet : une marche de l’escalier grince"
+    ],
+    [
+     "p",
+     "Le 15 juin 2026"
+    ],
+    [
+     "p",
+     "L’escalier posé d’après le devis n° D-2026-014 est superbe. La troisième marche grince, et réveille les clients de la chambre 4. Merci de passer."
+    ]
+   ],
+   "s": "ok",
+   "p": 1781517600000
+  }
+ ]
+}

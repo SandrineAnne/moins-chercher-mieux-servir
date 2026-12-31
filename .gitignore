@@ -1,0 +1,11 @@
+# Les fichiers produits à partir de vrais dossiers n'ont rien à faire ici
+INTERNE*
+interne*
+Interne*
+Bazar compris - *
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+.DS_Store
+images/.trames/

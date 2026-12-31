@@ -1,0 +1,31 @@
+# À chaque changement : les fichiers distribués sont-ils à jour, puis les essais des deux outils.
+name: Essais
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  essais:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Bazar compris est bien celui que donnent les sources
+        run: python3 outils/partager-le-vocabulaire.py && python3 bazar-compris/assembler.py && git diff --exit-code bazar-compris
+      - run: pip install python-docx openpyxl
+      - run: npm install --no-save --ignore-scripts playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Bazar compris
+        run: cd bazar-compris && node tests/verifier.mjs
+      - name: Dossiers au clair
+        run: cd dossiers-au-clair && sh essais.sh
+      - name: Rien ne sort
+        run: node securite/rien-ne-sort.mjs

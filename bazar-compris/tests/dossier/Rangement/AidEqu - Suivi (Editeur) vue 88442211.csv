@@ -1,0 +1,63 @@
+﻿num_aide,libelle_projet,aide_statut,commune,nom_canton,programme,montant_projet,montant_aide,montant_mandate,date_maj,courriel
+A-0000,Achat de tables,Validé,Valbourg,Orvange,APPEL A PROJETS VOLET 2 COMMUNES,122588.5,61294.25,30647.12,2026-10-12T09:00:00,contact0@exemple.fr
+A-0001,Pose de clôtures au stade,Clôturé,Orvange,Brisevent,APPEL A PROJETS VOLET 3 COMMUNES,122444.5,61222.25,61222.25,2026-10-12T09:00:00,contact1@exemple.fr
+A-0002,Achat de tables,Projet,Mirepuits,Valbourg,APPEL A PROJETS VOLET 4 COMMUNES,52406.5,26203.25,26203.25,2026-10-12T09:00:00,contact2@exemple.fr
+A-0003,Pose de clôtures au stade,Validé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 2 COMMUNES,169118.5,84559.25,84559.25,2026-10-12T09:00:00,contact3@exemple.fr
+A-0004,Extension de l’école,Validé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 3 COMMUNES,28673.0,14336.5,7168.25,2026-10-12T09:00:00,contact4@exemple.fr
+A-0005,Réfection de la toiture,Clôturé,Valbourg,Orvange,APPEL A PROJETS VOLET 4 COMMUNES,41170,20585,20585,2026-10-12T09:00:00,contact5@exemple.fr
+A-0006,Achat de tables,Projet,Orvange,Brisevent,APPEL A PROJETS VOLET 2 COMMUNES,160091.0,80045.5,80045.5,2026-10-12T09:00:00,contact6@exemple.fr
+A-0007,Pose de clôtures au stade,Validé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 3 COMMUNES,175420.5,87710.25,87710.25,2026-10-12T09:00:00,contact7@exemple.fr
+A-0008,Réfection de la toiture,Validé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 4 COMMUNES,167348,83674,41837.0,2026-10-12T09:00:00,contact8@exemple.fr
+A-0009,Pose de clôtures au stade,Clôturé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 2 COMMUNES,19610,9805,9805,2026-10-12T09:00:00,contact9@exemple.fr
+A-0010,Réfection de la toiture,Projet,Valbourg,Orvange,APPEL A PROJETS VOLET 3 COMMUNES,67422.5,33711.25,33711.25,2026-10-12T09:00:00,contact10@exemple.fr
+A-0011,"Toiture, charpente
+et ""bardage""",Validé,Orvange,Brisevent,APPEL A PROJETS VOLET 4 COMMUNES,125617.0,62808.5,0,2026-10-12T09:00:00,contact11@exemple.fr
+A-0012,Pose de clôtures au stade,Validé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 2 COMMUNES,158916,79458,39729.0,2026-10-12T09:00:00,contact12@exemple.fr
+A-0013,Achat de tables,Clôturé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 3 COMMUNES,171849.0,85924.5,85924.5,2026-10-12T09:00:00,contact13@exemple.fr
+A-0014,Réfection de la toiture,Projet,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 4 COMMUNES,5204.5,2602.25,2602.25,2026-10-12T09:00:00,contact14@exemple.fr
+A-0015,Extension de l’école,Validé,Valbourg,Orvange,APPEL A PROJETS VOLET 2 COMMUNES,123886.5,61943.25,voir courrier,2026-10-12T09:00:00,contact15@exemple.fr
+A-0016,Réfection de la toiture,Validé,Orvange,Brisevent,APPEL A PROJETS VOLET 3 COMMUNES,110634.5,55317.25,27658.62,2026-10-12T09:00:00,contact16@exemple.fr
+A-0017,Pose de clôtures au stade,Clôturé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 4 COMMUNES,70583.0,35291.5,35291.5,2026-10-12T09:00:00,contact17@exemple.fr
+A-0018,Réfection de la toiture,Projet,Brisevent,Mirepuits,APPEL A PROJETS VOLET 2 COMMUNES,138449.0,69224.5,69224.5,2026-10-12T09:00:00,contact18@exemple.fr
+A-0019,Réfection de la toiture,Validé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 3 COMMUNES,22408.5,11204.25,0,2026-10-12T09:00:00,contact19@exemple.fr
+A-0020,Extension de l’école,Validé,Valbourg,Orvange,APPEL A PROJETS VOLET 4 COMMUNES,108962,54481,27240.5,2026-10-12T09:00:00,contact20@exemple.fr
+A-0021,Réfection de la toiture,Clôturé,Orvange,Brisevent,APPEL A PROJETS VOLET 2 COMMUNES,105322,52661,52661,2026-10-12T09:00:00,contact21@exemple.fr
+A-0022,Pose de clôtures au stade,Projet,Mirepuits,Valbourg,APPEL A PROJETS VOLET 3 COMMUNES,4142,2071,2071,2026-10-12T09:00:00,contact22@exemple.fr
+A-0023,Achat de tables,Validé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 4 COMMUNES,17717.0,8858.5,0,2026-10-12T09:00:00,contact23@exemple.fr
+A-0024,Réfection de la toiture,Validé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 2 COMMUNES,108183.0,54091.5,27045.75,2026-10-12T09:00:00,contact24@exemple.fr
+A-0025,Pose de clôtures au stade,Clôturé,Valbourg,Orvange,APPEL A PROJETS VOLET 3 COMMUNES,152436.5,76218.25,76218.25,2026-10-12T09:00:00,contact25@exemple.fr
+A-0026,Réfection de la toiture,Projet,Orvange,Brisevent,APPEL A PROJETS VOLET 4 COMMUNES,74721.0,37360.5,37360.5,2026-10-12T09:00:00,contact26@exemple.fr
+A-0027,Réfection de la toiture,Validé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 2 COMMUNES,85581.0,42790.5,0,2026-10-12T09:00:00,contact27@exemple.fr
+A-0028,Pose de clôtures au stade,Validé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 3 COMMUNES,111492,55746,27873.0,2026-10-12T09:00:00,contact28@exemple.fr
+A-0029,Réfection de la toiture,Clôturé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 4 COMMUNES,68588.5,34294.25,34294.25,2026-10-12T09:00:00,contact29@exemple.fr
+A-0030,Achat de tables,Projet,Valbourg,Orvange,APPEL A PROJETS VOLET 2 COMMUNES,6870,3435,3435,2026-10-12T09:00:00,contact30@exemple.fr
+A-0031,Pose de clôtures au stade,Validé,Orvange,Brisevent,APPEL A PROJETS VOLET 3 COMMUNES,131616,65808,0,2026-10-12T09:00:00,contact31@exemple.fr
+A-0032,Pose de clôtures au stade,Validé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 4 COMMUNES,121288.5,60644.25,30322.12,2026-10-12T09:00:00,contact32@exemple.fr
+A-0033,Achat de tables,Clôturé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 2 COMMUNES,38333.0,19166.5,19166.5,2026-10-12T09:00:00,contact33@exemple.fr
+A-0034,Achat de tables,Projet,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 3 COMMUNES,34541.0,17270.5,17270.5,2026-10-12T09:00:00,contact34@exemple.fr
+A-0035,Extension de l’école,Validé,Valbourg,Orvange,APPEL A PROJETS VOLET 4 COMMUNES,59800,29900,0,2026-10-12T09:00:00,contact35@exemple.fr
+A-0036,Réfection de la toiture,Validé,Orvange,Brisevent,APPEL A PROJETS VOLET 2 COMMUNES,159383.0,79691.5,39845.75,2026-10-12T09:00:00,contact36@exemple.fr
+A-0037,Achat de tables,Clôturé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 3 COMMUNES,59236,29618,29618,2026-10-12T09:00:00,contact37@exemple.fr
+A-0038,Réfection de la toiture,Projet,Brisevent,Mirepuits,APPEL A PROJETS VOLET 4 COMMUNES,161814.5,80907.25,80907.25,2026-10-12T09:00:00,contact38@exemple.fr
+A-0039,Pose de clôtures au stade,Validé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 2 COMMUNES,15038,7519,0,2026-10-12T09:00:00,contact39@exemple.fr
+A-0040,Réfection de la toiture,Validé,Valbourg,Orvange,APPEL A PROJETS VOLET 3 COMMUNES,119747.0,59873.5,29936.75,2026-10-12T09:00:00,contact40@exemple.fr
+A-0041,Extension de l’école,Clôturé,Orvange,Brisevent,APPEL A PROJETS VOLET 4 COMMUNES,163995.0,81997.5,81997.5,2026-10-12T09:00:00,contact41@exemple.fr
+A-0042,Réfection de la toiture,Projet,Mirepuits,Valbourg,APPEL A PROJETS VOLET 2 COMMUNES,105232,52616,52616,2026-10-12T09:00:00,contact42@exemple.fr
+A-0043,Pose de clôtures au stade,Validé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 3 COMMUNES,27622,13811,0,2026-10-12T09:00:00,contact43@exemple.fr
+A-0044,Extension de l’école,Validé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 4 COMMUNES,8064.5,4032.25,2016.12,2026-10-12T09:00:00,contact44@exemple.fr
+A-0045,Achat de tables,Clôturé,Valbourg,Orvange,APPEL A PROJETS VOLET 2 COMMUNES,101438.5,50719.25,50719.25,2026-10-12T09:00:00,contact45@exemple.fr
+A-0046,Achat de tables,Projet,Orvange,Brisevent,APPEL A PROJETS VOLET 3 COMMUNES,37350.5,18675.25,18675.25,2026-10-12T09:00:00,contact46@exemple.fr
+A-0047,Achat de tables,Validé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 4 COMMUNES,154620,77310,0,2026-10-12T09:00:00,contact47@exemple.fr
+A-0048,Pose de clôtures au stade,Validé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 2 COMMUNES,51926.5,25963.25,12981.62,2026-10-12T09:00:00,contact48@exemple.fr
+A-0049,Pose de clôtures au stade,Clôturé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 3 COMMUNES,85476,42738,42738,2026-10-12T09:00:00,contact49@exemple.fr
+A-0050,Pose de clôtures au stade,Projet,Valbourg,Orvange,APPEL A PROJETS VOLET 4 COMMUNES,53754,26877,26877,2026-10-12T09:00:00,contact50@exemple.fr
+A-0051,Réfection de la toiture,Validé,Orvange,Brisevent,APPEL A PROJETS VOLET 2 COMMUNES,105767.0,52883.5,0,2026-10-12T09:00:00,contact51@exemple.fr
+A-0052,Réfection de la toiture,Validé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 3 COMMUNES,114482,57241,28620.5,2026-10-12T09:00:00,contact52@exemple.fr
+A-0053,Extension de l’école,Clôturé,Brisevent,Mirepuits,APPEL A PROJETS VOLET 4 COMMUNES,32586,16293,16293,2026-10-12T09:00:00,contact53@exemple.fr
+A-0054,Achat de tables,Projet,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 2 COMMUNES,66496.5,33248.25,33248.25,2026-10-12T09:00:00,contact54@exemple.fr
+A-0055,Achat de tables,Validé,Valbourg,Orvange,APPEL A PROJETS VOLET 3 COMMUNES,71367.0,35683.5,0,2026-10-12T09:00:00,contact55@exemple.fr
+A-0056,Pose de clôtures au stade,Validé,Orvange,Brisevent,APPEL A PROJETS VOLET 4 COMMUNES,80922.5,40461.25,20230.62,2026-10-12T09:00:00,contact56@exemple.fr
+A-0057,Pose de clôtures au stade,Clôturé,Mirepuits,Valbourg,APPEL A PROJETS VOLET 2 COMMUNES,22028,11014,11014,2026-10-12T09:00:00,contact57@exemple.fr
+A-0058,Réfection de la toiture,Projet,Brisevent,Mirepuits,APPEL A PROJETS VOLET 3 COMMUNES,129644.5,64822.25,64822.25,2026-10-12T09:00:00,contact58@exemple.fr
+A-0059,Pose de clôtures au stade,Validé,Saint-Exemple,Saint-Exemple,APPEL A PROJETS VOLET 4 COMMUNES,77456,38728,0,2026-10-12T09:00:00,contact59@exemple.fr
+Total général,,,,,,5288881.5,2644440.75,,,

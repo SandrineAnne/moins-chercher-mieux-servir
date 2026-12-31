@@ -1,0 +1,360 @@
+{
+ "v": 1,
+ "version": "0.6.0",
+ "date": 1798545600000,
+ "racine": "Clinique des Trois Ponts",
+ "titre": "La clinique des Trois Ponts",
+ "referent": "",
+ "equiv": "",
+ "docs": [
+  {
+   "c": "Logistique/Document sans nom.docx",
+   "n": "Document sans nom",
+   "e": "docx",
+   "m": 1776852000000,
+   "t": 36472,
+   "b": [
+    [
+     "h",
+     "Prêt de fauteuils roulants"
+    ],
+    [
+     "p",
+     "Un fauteuil se prête pour une semaine, contre une fiche signée. L’accueil tient la liste."
+    ]
+   ],
+   "s": "ok",
+   "p": 1776852000000
+  },
+  {
+   "c": "Logistique/Plan blanc.docx",
+   "n": "Plan blanc",
+   "e": "docx",
+   "m": 1733133600000,
+   "t": 36441,
+   "b": [
+    [
+     "h",
+     "Plan blanc"
+    ],
+    [
+     "p",
+     "La direction déclenche le plan. Chaque cadre rappelle son équipe."
+    ]
+   ],
+   "s": "ok",
+   "p": 1733133600000
+  },
+  {
+   "c": "Logistique/repas de garde.docx",
+   "n": "repas de garde",
+   "e": "docx",
+   "m": 1768471200000,
+   "t": 36459,
+   "b": [
+    [
+     "h",
+     "Les repas des équipes de garde"
+    ],
+    [
+     "p",
+     "Un plateau froid est livré à dix-neuf heures. Commander avant midi."
+    ]
+   ],
+   "s": "ok",
+   "p": 1768471200000
+  },
+  {
+   "c": "Qualite/Protocole hygiene des mains v2 2025.docx",
+   "n": "Protocole hygiene des mains v2 2025",
+   "e": "docx",
+   "m": 1760004000000,
+   "t": 36494,
+   "b": [
+    [
+     "h",
+     "Protocole : hygiène des mains"
+    ],
+    [
+     "p",
+     "Version du 9 octobre 2025. Remplace la version de 2023."
+    ],
+    [
+     "p",
+     "Se frictionner les mains avant et après chaque soin, et en entrant dans la chambre."
+    ]
+   ],
+   "s": "ok",
+   "p": 1760004000000,
+   "v": 1760011200000
+  },
+  {
+   "c": "Qualite/Protocole hygiene des mains v1 2023.docx",
+   "n": "Protocole hygiene des mains v1 2023",
+   "e": "docx",
+   "m": 1675591200000,
+   "t": 36462,
+   "b": [
+    [
+     "h",
+     "Protocole : hygiène des mains"
+    ],
+    [
+     "p",
+     "Version du 5 février 2023."
+    ],
+    [
+     "p",
+     "Se frictionner les mains avant et après chaque soin."
+    ]
+   ],
+   "s": "ok",
+   "p": 1675591200000,
+   "v": 1675598400000
+  },
+  {
+   "c": "Achats/Marche linge.docx",
+   "n": "Marche linge",
+   "e": "docx",
+   "m": 1751364000000,
+   "t": 36476,
+   "b": [
+    [
+     "h",
+     "Contrat de blanchisserie"
+    ],
+    [
+     "p",
+     "Le linge est ramassé chaque matin. Le contrat se termine le 30 juin 2027, avec un préavis de trois mois."
+    ]
+   ],
+   "s": "ok",
+   "p": 1751364000000
+  },
+  {
+   "c": "Achats/Suivi commandes.xlsx",
+   "n": "Suivi commandes",
+   "e": "xlsx",
+   "m": 1796119200000,
+   "t": 5607,
+   "b": [
+    [
+     "tr",
+     "reference\tfournisseur\tdesignation\tmontant_commande\tmontant_regle\tetat"
+    ],
+    [
+     "tr",
+     "CDE-0401\tFournisseur 1\tCompresses\t200\t200\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0402\tFournisseur 2\tDraps\t400\t200\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0403\tFournisseur 3\tLampes\t600\t600\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0404\tFournisseur 0\tGants\t800\t400\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0405\tFournisseur 1\tCompresses\t1000\t1000\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0406\tFournisseur 2\tDraps\t1200\t600\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0407\tFournisseur 3\tLampes\t1400\t1400\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0408\tFournisseur 0\tGants\t1600\t800\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0409\tFournisseur 1\tCompresses\t1800\t1800\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0410\tFournisseur 2\tDraps\t2000\t1000\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0411\tFournisseur 3\tLampes\t2200\t2200\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0412\tFournisseur 0\tGants\t2400\t1200\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0413\tFournisseur 1\tCompresses\t2600\t2600\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0414\tFournisseur 2\tDraps\t2800\t1400\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0415\tFournisseur 3\tLampes\t3000\t3000\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0416\tFournisseur 0\tGants\t3200\t1600\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0417\tFournisseur 1\tCompresses\t3400\t3400\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0418\tFournisseur 2\tDraps\t3600\t1800\tLivrée"
+    ],
+    [
+     "tr",
+     "CDE-0419\tFournisseur 3\tLampes\t3800\t3800\tRéglée"
+    ],
+    [
+     "tr",
+     "CDE-0420\tFournisseur 0\tGants\t4000\t2000\tLivrée"
+    ]
+   ],
+   "s": "ok",
+   "z": {}
+  },
+  {
+   "c": "RH/Conges 2025.docx",
+   "n": "Conges 2025",
+   "e": "docx",
+   "m": 1736848800000,
+   "t": 36453,
+   "b": [
+    [
+     "h",
+     "Règles de congés"
+    ],
+    [
+     "p",
+     "Les demandes pour l’été 2025 se déposent avant le 15 mars."
+    ]
+   ],
+   "s": "ok",
+   "p": 1736848800000
+  },
+  {
+   "c": "RH/Conges 2026.docx",
+   "n": "Conges 2026",
+   "e": "docx",
+   "m": 1768212000000,
+   "t": 36456,
+   "b": [
+    [
+     "h",
+     "Règles de congés"
+    ],
+    [
+     "p",
+     "Les demandes pour l’été 2026 se déposent avant le 28 février."
+    ]
+   ],
+   "s": "ok",
+   "p": 1768212000000
+  },
+  {
+   "c": "Nouveau dossier/devis cable.docx",
+   "n": "devis cable",
+   "e": "docx",
+   "m": 1788516000000,
+   "t": 36509,
+   "b": [
+    [
+     "h",
+     "Devis n° A-2026-77"
+    ],
+    [
+     "p",
+     "Le 4 septembre 2026"
+    ],
+    [
+     "p",
+     "Suite au rapport n° 2026-08 : remplacement du câble de l’ascenseur B, une journée d’arrêt. Montant : 6 200 euros."
+    ]
+   ],
+   "s": "ok",
+   "p": 1788516000000
+  },
+  {
+   "c": "Nouveau dossier/note arret.docx",
+   "n": "note arret",
+   "e": "docx",
+   "m": 1789725600000,
+   "t": 36517,
+   "b": [
+    [
+     "h",
+     "Note d’information : arrêt de l’ascenseur B"
+    ],
+    [
+     "p",
+     "Le 18 septembre 2026"
+    ],
+    [
+     "p",
+     "D’après le devis n° A-2026-77, l’ascenseur B sera arrêté une journée. Les brancards passeront par l’ascenseur A."
+    ]
+   ],
+   "s": "ok",
+   "p": 1789725600000
+  },
+  {
+   "c": "Technique/Procedure panne ascenseur.docx",
+   "n": "Procedure panne ascenseur",
+   "e": "docx",
+   "m": 1746525600000,
+   "t": 36491,
+   "b": [
+    [
+     "h",
+     "Que faire si l’ascenseur tombe en panne"
+    ],
+    [
+     "p",
+     "Appeler l’astreinte technique, puis condamner l’accès à chaque étage."
+    ],
+    [
+     "p",
+     "Prévenir l’accueil et le bloc."
+    ]
+   ],
+   "s": "ok",
+   "p": 1746525600000
+  },
+  {
+   "c": "Technique/rapport 2026-08.docx",
+   "n": "rapport 2026-08",
+   "e": "docx",
+   "m": 1787133600000,
+   "t": 36478,
+   "b": [
+    [
+     "h",
+     "Rapport de visite n° 2026-08"
+    ],
+    [
+     "p",
+     "Le 19 août 2026"
+    ],
+    [
+     "p",
+     "Ascenseur B : câble usé. Remplacement à prévoir sous trois mois."
+    ]
+   ],
+   "s": "ok",
+   "p": 1787133600000
+  }
+ ]
+}

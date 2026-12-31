@@ -1,0 +1,151 @@
+# L'univers des collectivités territoriales, en mots simples.
+# Ce fichier se relit et se corrige sans savoir programmer. Une ligne qui commence par # est un commentaire.
+# Il n'agit que si le dossier parle vraiment de collectivités, et jamais sans le dire à l'écran.
+
+[missions]
+# Nom | Qui est compétent, en principe | Mots qui la signalent
+# Le singulier et le pluriel comptent pareil. Une étoile devant un mot : il compte double. Un tilde (~) : il compte à moitié.
+Assemblée et élus | Chaque collectivité | conseil municipal, conseil communautaire, conseil syndical, désignation des représentants, désignation des délégués, délégués communautaires, délégation du conseil, délégation au maire, délégations consenties, indemnités de fonction, indemnités des élus, droit à la formation des élus, règlement intérieur du conseil, règlement intérieur de l’assemblée, élection du maire, élection des adjoints, élection du président, installation du conseil, procès-verbal de la séance, procès-verbal du conseil, ordre du jour, secrétaire de séance, commissions municipales, référent déontologue, charte de l’élu local, huis clos, motion, vœu, *désignation, *représentant, *représentants, *élection des membres, *élection du vice-président, *élection des vice-présidents, *élection de la vice-présidente, *élection des autres membres, *élection des délégués, *élection des représentants, *délégations, délégation de pouvoirs, délégation de compétences, *vice-présidents, *conseillers communautaires, *conseiller communautaire, *conseiller municipal, *bureau communautaire, *composition de la commission, *composition du bureau, *création des commissions, commissions, *représentation au sein, *charte de l’élu, *frais de mission des élus, mandat spécial, *règlement intérieur de l’assemblée, *règlement intérieur du conseil, donné acte, procès-verbal, procès-verbaux, *administrateurs du CCAS, *administrateurs du CIAS, installation, démission, courriers du maire, riverains
+Finances et fiscalité | Chaque collectivité | budget primitif, budget principal, budget annexe, budget supplémentaire, décision modificative, compte administratif, compte de gestion, compte financier unique, affectation du résultat, affectation des résultats, débat d’orientation budgétaire, rapport d’orientation budgétaire, orientations budgétaires, amortissement, admission en non-valeur, créances éteintes, provision, taux d’imposition, taxe foncière, taxe d’habitation, taxe d’aménagement, taxe de séjour, attribution de compensation, CLECT, ligne de trésorerie, emprunt, fonds de concours, règlement budgétaire et financier, autorisation de programme, crédits de paiement, fongibilité, DETR, DSIL, FCTVA, DGF, virement de crédits, titres de recettes, régie de recettes, régie d’avances, tarifs communaux, tarifs municipaux, *vote des taux, fiscalité, taux, taxe, taxes, impôts, *impôts directs, tarif, tarifs, tarification, budget, budgétaire, *compte administratif, *budget primitif, *décision modificative, *affectation du résultat, comptes, exercice, chambre régionale des comptes, péréquation, dépenses, redevance, trésorerie, durée d’amortissement, imputation, compta, comptabilité, mandats, bordereau de mandats, factures, fournisseurs
+Commande publique | Chaque collectivité | marché public, marchés publics, appel d’offres, accord-cadre, groupement de commandes, commission d’appel d’offres, délégation de service public, concession de service, maîtrise d’œuvre, attribution du marché, attribution des marchés, avenant au marché, avenants aux marchés, dossier de consultation, cahier des charges, mise en concurrence, CCTP, CCAP, UGAP, sous-traitance, contrat de maintenance, commande publique, appel d’offre, CAO, marché, marchés, avenant n° 1 au marché, consultation des entreprises, centrale d’achat
+Personnel | Chaque collectivité | tableau des effectifs, tableau des emplois, création de poste, création d’un poste, création d’un emploi, création d’emploi, suppression de poste, emploi non permanent, accroissement temporaire, accroissement saisonnier, recrutement, agent contractuel, agents contractuels, RIFSEEP, régime indemnitaire, temps de travail, télétravail, comité social territorial, centre de gestion, CDG, assurance statutaire, protection sociale complémentaire, prévoyance, médecine préventive, titres-restaurant, avancement de grade, compte épargne temps, astreintes, apprentissage, apprenti, ressources humaines, mise à disposition de personnel, mise à disposition d’agents, heures supplémentaires, heures complémentaires, action sociale du personnel, CNAS, lignes directrices de gestion, plan de formation, frais de déplacement des agents, congés annuels, *tableau des effectifs, personnel, emplois permanents, emploi, poste, postes, vacataires, agents, agent, effectifs, service civique, signalement des actes de violence, remisage à domicile, véhicule de service, avantages en nature, formation du personnel, *comité social territorial, CST, chèques vacances, œuvres sociales, handicap et maintien dans l’emploi, vacations, *fonction publique, risques professionnels, RH, stagiaires, dispositif de signalement
+Urbanisme | Commune ou intercommunalité | plan local d’urbanisme, PLU, PLUi, SCOT, carte communale, permis de construire, permis d’aménager, permis de démolir, déclaration préalable, certificat d’urbanisme, droit de préemption, déclaration d’intention d’aliéner, préemption urbain, zone d’aménagement concerté, ZAC, lotissement, enquête publique, révision allégée, modification simplifiée, droit des sols, publicité extérieure, règlement local de publicité, clôtures, emplacement réservé, ravalement, urbanisme, plan d’occupation des sols, aménagement urbain, *plan local d’urbanisme, *droit de préemption, déclaration de projet, projet urbain partenarial, urba, PLUih, CU, CUa, zonage, étude de centre bourg, centre bourg, infractions d’urbanisme
+Foncier et bâtiments | Chaque collectivité, pour ses biens | acquisition de parcelle, acquisition d’une parcelle, acquisition de terrain, acquisition d’un terrain, cession de parcelle, cession d’une parcelle, cession de terrain, cession d’un terrain, vente d’un terrain, vente de terrain, vente d’un bien, parcelle cadastrée, parcelles cadastrées, échange de terrains, désaffectation, déclassement, domaine public, domaine privé, servitude, convention d’occupation, occupation du domaine public, bail, loyer, locaux, mise à disposition de salle, mise à disposition d’une salle, location de salle, portage foncier, établissement public foncier, bien sans maître, biens sans maître, chemin rural, chemins ruraux, délimitation, bornage, bâtiments communaux, bâtiment communal, toiture, chaufferie, foncier, foncière, *action foncière, aliénation, acquisition, cession, cessions, parcelle, parcelles, terrain, terrains, immeuble, immobilier, immobilière, immobiliers, emprise, propriété, délaissé, délaissés, bail emphytéotique, baux, location, bâtiment, bâtiments, indemnisation, logement de fonction, occupation précaire, domiciliation
+Voirie et routes | Commune ou intercommunalité (voies communales), département (routes départementales) | voirie, route départementale, routes départementales, chaussée, trottoir, carrefour, giratoire, ouvrage d’art, ouvrages d’art, enrobé, signalisation, stationnement, limitation de vitesse, alignement, dénomination de rue, dénomination des voies, dénomination de voie, nom de rue, numérotation, adressage, viabilité hivernale, déneigement, sécurité routière, marquage au sol, élagage, traversée de bourg, domaine public routier, amendes de police, RD, déviation, trafic, routier, routière, routes, infrastructures, carrefours, giratoires, entretien des routes, poids lourds, demi-échangeur, *voirie, *routes départementales, *domaine public routier, circulation routière, réfection de la rue, travaux de voirie, rue du bourg, salage, sel de déneigement, goudron, panneaux de rue
+Transports et mobilités | Région (car et transport scolaire), intercommunalité (déplacements du quotidien) | transport scolaire, transports scolaires, transport à la demande, transport public, mobilité, mobilités, piste cyclable, voie cyclable, véloroute, voie verte, liaison douce, vélo, covoiturage, autopartage, borne de recharge, bornes de recharge, gare, plan de mobilité, versement mobilité, autobus, abri-voyageurs, transport, transports, cyclable, cyclables, vélos, ligne ferroviaire, voies ferrées, itinéraire cyclable, itinéraires cyclables, navette, *transport scolaire
+Eau et assainissement | Commune, intercommunalité ou syndicat | eau potable, assainissement, station d’épuration, eaux usées, eaux pluviales, SPANC, assainissement non collectif, RPQS, prix et la qualité du service, captage, réseau d’eau, adduction, politique de l’eau, SATESE, boues, forage, château d’eau, performance des réseaux, ressource en eau, *service de l’eau, eau, eaux, *SATESE, milieux aquatiques, nappe, irrigation
+Déchets | Intercommunalité ou syndicat | déchet, déchets, ordures ménagères, déchetterie, déchèterie, tri sélectif, TEOM, REOM, redevance spéciale, compost, compostage, biodéchets, recyclage, éco-organisme, SICTOM, SMICTOM, SIRTOM, collecte des, dépôts sauvages, encombrants, composteurs, *redevance incitative, bacs, benne, bennes
+Environnement et biodiversité | Région chef de file ; intercommunalité pour les cours d’eau et les inondations | biodiversité, espace naturel sensible, espaces naturels sensibles, zone humide, zones humides, Natura 2000, GEMAPI, cours d’eau, rivière, bassin versant, inondation, PAPI, forêt communale, régime forestier, affouage, ONF, haie, plantation d’arbres, plan climat, PCAET, transition écologique, bas carbone, autorisation environnementale, frelon, chenilles, espaces verts, fleurissement, trame verte, SAGE, parc naturel, nuisances, environnement, environnemental, environnementale, forêt, forêts, naturel, naturels, naturelles, nature, *ressources naturelles, climat, faune, flore, arbres, chasse, pêche, abeilles, conservatoire d’espaces naturels, stratégie bas-carbone, tonte, tondeuse, taille des haies, débroussaillage, *espaces verts, aires de jeux, massifs
+Énergie et éclairage | Commune, souvent confiée à un syndicat d’énergie | éclairage public, électricité, gaz, photovoltaïque, panneaux solaires, énergies renouvelables, zones d’accélération, ZAER, éolien, éoliennes, réseau de chaleur, syndicat d’énergie, syndicat départemental d’énergie, enfouissement des réseaux, enfouissement, économies d’énergie, CEE, rénovation énergétique, performance énergétique, décret tertiaire, autoconsommation, méthanisation, bois énergie, énergie, énergies, énergétique, électrique, électrification, illuminations, éclairage
+Écoles, collèges et périscolaire | Commune (écoles), département (collèges), région (lycées) | école, écoles, scolaire, collège, collèges, collégiens, lycée, maternelle, élémentaire, périscolaire, restauration scolaire, cantine, garderie, sectorisation, carte scolaire, rythmes scolaires, frais de scolarité, forfait communal, classe de découverte, fournitures scolaires, réussite scolaire, éducation, espace numérique de travail, ATSEM, logement de fonction, enseignement, *restauration scolaire, *réussite scolaire, élèves, élève, étudiants, université, universitaire, enseignement supérieur, bourses, sectorisation des collèges, périsco, *SIVOS, rentrée, classes, menus, repas des enfants, instituteurs, maîtresses
+Petite enfance et jeunesse | Commune (accueil du jeune enfant), département (protection maternelle et infantile) | petite enfance, crèche, multi-accueil, micro-crèche, assistantes maternelles, assistants maternels, relais petite enfance, halte-garderie, accueil de loisirs, ALSH, centre de loisirs, extrascolaire, jeunesse, adolescents, CAF, convention territoriale globale, projet éducatif territorial, PEDT, colonie, séjour, BAFA, PMI, conseil municipal des jeunes, enfance, enfants, ~jeunes, *relais petite enfance, service national universel, protection maternelle et infantile, certificats de santé, naissance, éveil, animateurs, mercredis
+Protection de l’enfance | Département | protection de l’enfance, aide sociale à l’enfance, ASE, assistant familial, assistants familiaux, assistante familiale, assistantes familiales, mineurs non accompagnés, maison d’enfants, MECS, information préoccupante, prévention spécialisée, pupilles, adoption, placement familial, parentalité, violences intrafamiliales, enfance en danger, tribunaux judiciaires, *protection de l’enfance, *aide sociale à l’enfance, mineurs, jeune majeur, jeunes majeurs, droits des femmes, violences conjugales, féminicide, centre maternel, plateforme d’orientation
+Action sociale et insertion | Département chef de file ; commune par son centre d’action sociale | action sociale, aide sociale, CCAS, CIAS, RSA, revenu de solidarité active, insertion, précarité, aide alimentaire, épicerie sociale, allocataires, bénéficiaires du RSA, chantier d’insertion, travail social, travailleurs sociaux, pauvreté, solidarité, caritatif, politique de la ville, contrat de ville, quartiers prioritaires, gens du voyage, demandeurs d’emploi, citoyenneté, cohésion sociale, fonds d’aide aux jeunes, *autonomie sociale, banque alimentaire, fonds social européen, FSE, parcours autonomie, plan de lutte contre la pauvreté, social, sociale, sociaux, *RSA, *insertion, migrants, hébergement d’urgence, régie d’aide, produits d’hygiène, domiciliation, colis, bons d’achat
+Âge et handicap | Département | personnes âgées, personne âgée, EHPAD, autonomie, APA, PCH, handicap, handicapées, MDPH, maison de l’autonomie, aide à domicile, maintien à domicile, bien vieillir, vieillissement, seniors, séniors, aînés, résidence autonomie, habitat inclusif, aidants, accessibilité, perte d’autonomie, portage de repas, services autonomie, foyer de vie, conférence des financeurs, commission des financeurs, établissements et services, *personnes âgées, *EHPAD, *handicap, gérontopole, gérontologique, inclusion, inclusif, médico-social, médico-sociaux, *autonomie des personnes, CPOM, CNSA, dépendance, aide sociale à l’hébergement, proches aidants
+Santé | État ; communes, intercommunalités et départements en appui | maison de santé, démographie médicale, médecin, médecins, médical, médicale, dentiste, kinésithérapeute, infirmier, centre de santé, désert médical, offre de soins, contrat local de santé, télémédecine, télécabine, mutuelle communale, pharmacie, hôpital, vaccination, santé publique, soins, santé, soignants, *démographie médicale, *maison de santé, ambulatoire, internes, hospitalier, étudiants de santé, professionnels de santé
+Logement et habitat | Intercommunalité et État ; département pour l’accès au logement | logement, logements, habitat, bailleur, bailleurs, OPAH, programme local de l’habitat, HLM, logement social, logements sociaux, rénovation de l’habitat, habitat indigne, permis de louer, aide à la pierre, fonds de solidarité pour le logement, FSL, France Rénov, amélioration de l’habitat, ravalement de façade, aides façades, Action cœur de ville, Petites villes de demain, revitalisation de territoire, garantie d’emprunt, garanties d’emprunts, locative sociale, copropriété, copropriétés, *logements sociaux, *logement social, *organismes de logements, *OPAH, office public de l’habitat, revitalisation, compagnons bâtisseurs, hébergement, aide à la rénovation
+Économie et emploi | Région (aides aux entreprises), intercommunalité (zones d’activité) | développement économique, zone d’activité, zone d’activités, zones d’activités, zone artisanale, entreprise, entreprises, TPE, PME, commerce, commerces, commerçants, artisan, marché hebdomadaire, foire, droits de place, immobilier d’entreprise, pépinière, chambre de commerce, chambre de métiers, ouverture dominicale, dimanches du maire, dernier commerce, multiservice, attractivité, forum de l’emploi, mission locale, emploi et économie, économique, économiques, économie, *aide à l’investissement, *aides économiques, *immobilier d’entreprise, fonds partenarial, filière
+Tourisme | Compétence partagée ; office de tourisme : intercommunalité | tourisme, touristique, touristiques, office de tourisme, camping, hébergement touristique, randonnée, randonnées, sentier, sentiers, gîte, Loire à vélo, voies navigables, canal, canaux, aire de camping-car, label villages, station classée, *tourisme, *touristique, itinérance, bateau, navigation, vélorail, rando, circuit de randonnée
+Agriculture et alimentation | Région, avec l’appui possible du département | agriculture, agricole, agriculteurs, exploitation agricole, exploitations agricoles, chambre d’agriculture, SAFER, aménagement foncier, remembrement, projet alimentaire, circuit court, circuits courts, produits locaux, élevage, sécurité sanitaire, laboratoire, foncier agricole, comice, *agriculture, forestier, chambre régionale d’agriculture, GAEC, viticulture, apiculture
+Culture et patrimoine | Compétence partagée | culture, culturel, culturelle, culturels, culturelles, bibliothèque, médiathèque, lecture publique, musée, archives, école de musique, conservatoire, théâtre, spectacle, spectacles, festival, concert, cinéma, exposition, patrimoine historique, monument historique, monuments historiques, église, orgue, Fondation du patrimoine, archéologie, artistique, artistiques, compagnie, château, artistes, œuvre d’art, *culture, *culturel, *culturelle, *musée, musique, musiques, musical, œuvres, livre, livres, lecture, spectacle vivant, contrat de cession du droit, dons, *patrimoine historique, tournage, film, biblio, désherbage
+Sport et loisirs | Compétence partagée | sport, sports, sportif, sportive, sportifs, sportives, gymnase, stade, piscine, terrain de football, city stade, club, clubs, natation, jeux olympiques, équipement sportif, équipements sportifs, tennis, course cycliste, licenciés, aire de jeux, base de loisirs, *sport, *sportif, *sportive, *sportifs, *sportives, comité départemental, championnat, tournoi, loisirs, football, rugby, terrain de sport, foot, vestiaires, créneaux
+Associations et vie locale | Chaque collectivité | comité des fêtes, vie associative, fête, feu d’artifice, cérémonie, jumelage, bénévoles, amicale, fêtes et cérémonies, budget participatif, centre social, ~association, ~associations, ~subvention aux associations, ~attribution de subventions, ~animation, événement, manifestation, noël, asso, assos, forum des associations, salle polyvalente, salle des fêtes, buvette, barnum, stands, bal, kermesse
+Sécurité et secours | Maire (police), avec l’État ; service d’incendie financé par le département et les communes | police municipale, vidéoprotection, vidéosurveillance, sapeurs-pompiers, pompiers, SDIS, incendie, défense extérieure contre l’incendie, DECI, plan communal de sauvegarde, PCS, risques majeurs, prévention de la délinquance, gendarmerie, fourrière, garde champêtre, animaux errants, divagation, participation citoyenne, péril, mise en sécurité, débit de boissons, tranquillité publique, armement, réserve communale, sécurité des personnes, protection des personnes, *incendie et secours, sauvegarde, secours, sauvetage, risques naturels, crise, catastrophe, sinistre, inondations, *police municipale, brigade, sécurité civile, chien errant, chiens errants, cambriolages, tranquillité, objets trouvés
+État civil, élections et cimetière | Commune, pour l’État ou en propre | état civil, mariage, PACS, recensement, liste électorale, listes électorales, bureau de vote, cimetière, concession funéraire, concessions funéraires, columbarium, crématorium, funéraire, obsèques, inhumation, nationalité, titres d’identité, jury d’assises, *cimetière, *listes électorales, concession, funéraires, électoral, électorale, élections, livret de famille, naissances, passeport, passeports, carte d’identité, cartes d’identité, *attestation d’accueil, procuration, procurations, présidentielles, législatives, européennes, assesseurs, isoloir, agents recenseurs, scrutin
+Numérique et données | Commune, intercommunalité ou département | numérique, informatique, très haut débit, fibre, fibre optique, téléphonie mobile, antenne relais, logiciel, logiciels, RGPD, protection des données, délégué à la protection des données, cybersécurité, site internet, open data, dématérialisation, intelligence artificielle, système d’information, télécommunications, SIG, archivage électronique, *fibre, télétransmission, *numérique, infrastructures de communications électroniques, réseaux de communications électroniques, licence, charte informatique
+Coopération entre collectivités | Chaque collectivité | intercommunalité, statuts, modification statutaire, transfert de compétence, transfert de la compétence, prise de compétence, intérêt communautaire, pacte de gouvernance, mutualisation, service commun, syndicat mixte, syndicat intercommunal, adhésion au syndicat, retrait du syndicat, commune nouvelle, France services, PETR, aides aux communes, appel à projets, contrat départemental, CRTE, ingénierie territoriale, assistance technique, coopération décentralisée, solidarité territoriale, fusion, périmètre du syndicat, maisons de services, EPCI, communauté de communes, *pacte de gouvernance, *solidarité territoriale, *aides aux communes, *fonds de concours, coopération, groupement d’intérêt public, GIP, syndicat, syndicats, projet de territoire, contrat de ruralité, territoires, *modification des statuts, *adhésion de la commune, *retrait de la commune, solidarité des territoires, statutaires, comcom, *CLECT, interco, SIVOM, SIVU
+
+[mots]
+# Les mots de tous les jours et les mots de l'administration. L'outil cherche les uns et les autres.
+cantine = restauration scolaire = restaurant scolaire = demi-pension
+ramassage des ordures = collecte des déchets = ordures ménagères = déchets ménagers
+poubelle = bac roulant = déchets ménagers = ordures ménagères
+déchetterie = déchèterie
+eaux usées = assainissement = égout = tout-à-l’égout
+station d’épuration = STEP
+fosse septique = assainissement non collectif = ANC = SPANC
+facture d’eau = eau potable = prix de l’eau
+maison de retraite = EHPAD = établissement pour personnes âgées
+personnes âgées = seniors = séniors = aînés
+vieillir à la maison = maintien à domicile = aide à domicile
+handicap = personnes handicapées = PMR
+crèche = multi-accueil = établissement d’accueil du jeune enfant = EAJE
+nounou = assistante maternelle = assistant maternel
+centre de loisirs = accueil de loisirs = ALSH = centre aéré
+garderie = périscolaire = accueil périscolaire
+transport scolaire = car scolaire = ramassage scolaire = bus scolaire
+enfants placés = aide sociale à l’enfance = ASE = protection de l’enfance
+famille d’accueil = assistant familial = assistante familiale
+femmes battues = violences conjugales = violences intrafamiliales = violences faites aux femmes
+chômeur = demandeur d’emploi
+HLM = logement social = logements sociaux = bailleur social
+logement insalubre = habitat indigne = habitat insalubre
+manque de médecins = désert médical = démographie médicale
+pompiers = sapeurs-pompiers = SDIS = incendie et secours
+caméras = vidéoprotection = vidéosurveillance
+internet = très haut débit = fibre = THD
+piste cyclable = voie cyclable = itinéraire cyclable = véloroute
+rond-point = giratoire
+nids-de-poule = réfection de chaussée = entretien de la voirie
+réparation de route = réfection de chaussée = travaux routiers
+lampadaire = éclairage public = candélabre
+ralentisseur = dos d’âne = plateau surélevé
+nettoyage des rues = propreté urbaine = balayage
+bibliothèque = médiathèque = lecture publique
+école de musique = conservatoire = enseignement musical
+vieille église = patrimoine religieux = édifice cultuel
+monument = monument historique = patrimoine historique
+colombarium = columbarium
+tombe = concession funéraire = concession de cimetière
+paysan = agriculteur = exploitant agricole
+boutique = commerce de proximité = dernier commerce
+zone artisanale = zone d’activités = zone industrielle = parc d’activités
+espace vert = espaces verts = parc et jardin
+nature protégée = espace naturel sensible = ENS
+rivière = cours d’eau = milieux aquatiques = GEMAPI
+panneau solaire = panneaux solaires = photovoltaïque
+achat d’un terrain = acquisition de parcelle = acquisition foncière
+vente d’un terrain = cession de parcelle = aliénation
+prêt de salle = mise à disposition de salle = convention d’occupation
+impôts locaux = fiscalité locale = taux d’imposition = taxe foncière
+factures impayées des usagers = admission en non-valeur = créances irrécouvrables
+prime des agents = régime indemnitaire = RIFSEEP
+fiche de poste = profil de poste
+ouvrir un poste = création d’emploi = création de poste
+mutuelle des agents = protection sociale complémentaire = complémentaire santé
+accident du travail = accident de service = CITIS
+appel d’offres = consultation = mise en concurrence = marché public
+cahier des charges = CCTP
+permis de construire = autorisation d’urbanisme = droit des sols
+plan d’urbanisme = plan local d’urbanisme = PLU
+comcom = communauté de communes = intercommunalité = EPCI
+chiens errants = animaux errants = divagation = fourrière animale
+travaux dans les économies d’énergie = rénovation énergétique = performance énergétique
+subvention de l’État = DETR = DSIL
+arrêté de circulation = réglementation de la circulation = police de la circulation
+buvette = débit de boissons
+adresse = dénomination des voies = numérotation des habitations
+tableau du personnel = tableau des effectifs = tableau des emplois
+centre social = espace de vie sociale
+sans-abri = hébergement d’urgence
+gens du voyage = aire d’accueil
+
+[pièces]
+# Sigle | Nom complet | Ce que c'est, en une phrase
+# Un sigle de deux lettres a trop de sens possibles (CA : compte administratif, conseil d'administration…) : il n'est expliqué que si son nom complet est écrit.
+CCTP | cahier des clauses techniques particulières | Ce que l’entreprise doit faire, techniquement
+CCAP | cahier des clauses administratives particulières | Les règles du marché : prix, délais, pénalités
+RC | règlement de la consultation | Comment répondre à la consultation et comment les offres sont jugées
+DCE | dossier de consultation des entreprises | L’ensemble remis aux entreprises qui veulent répondre
+AE | acte d’engagement | La pièce signée qui engage l’entreprise et fixe le prix
+BPU | bordereau des prix unitaires | Le prix de chaque unité
+DQE | détail quantitatif estimatif | Une simulation de commande, pour comparer les offres
+DPGF | décomposition du prix global et forfaitaire | Le détail d’un prix fixé d’avance
+RAO | rapport d’analyse des offres | La comparaison des offres reçues
+CAO | commission d’appel d’offres | Le groupe qui choisit les offres des marchés les plus importants
+OS | ordre de service | L’instruction donnée à l’entreprise pendant le chantier
+DGD | décompte général et définitif | Le solde des comptes du marché
+DOE | dossier des ouvrages exécutés | Les plans et notices remis à la fin des travaux
+DIUO | dossier d’intervention ultérieure sur l’ouvrage | Les consignes de sécurité pour l’entretien futur
+APS | avant-projet sommaire | La première étude d’un bâtiment ou d’un ouvrage
+APD | avant-projet définitif | L’étude arrêtée, avec son coût
+DOB | débat d’orientation budgétaire | La discussion avant le vote du budget
+ROB | rapport d’orientation budgétaire | Le document qui prépare cette discussion
+BP | budget primitif | Le budget de l’année, voté au départ
+BS | budget supplémentaire | Le budget corrigé en cours d’année, avec les résultats de l’année passée
+DM | décision modificative | Une correction du budget en cours d’année
+CA | compte administratif | Ce que la collectivité a réellement encaissé et dépensé
+CFU | compte financier unique | Le document qui remplace le compte administratif et le compte de gestion
+PPI | plan pluriannuel d’investissement | Les travaux et achats prévus sur plusieurs années
+PADD | projet d’aménagement et de développement durables | Les grandes orientations du plan local d’urbanisme
+OAP | orientations d’aménagement et de programmation | Les intentions du plan local d’urbanisme sur un secteur
+DIA | déclaration d’intention d’aliéner | L’annonce d’une vente, pour savoir si la commune veut acheter
+DICT | déclaration d’intention de commencement de travaux | L’annonce d’un chantier aux exploitants de réseaux
+PCS | plan communal de sauvegarde | Qui fait quoi en cas de crise dans la commune
+RPQS | rapport sur le prix et la qualité du service | Le bilan annuel de l’eau, de l’assainissement ou des déchets
+DUERP | document unique d’évaluation des risques professionnels | Les risques au travail et les moyens de les réduire
+DUP | déclaration d’utilité publique | L’acte qui permet, si besoin, d’exproprier
+RBF | règlement budgétaire et financier | Les règles de gestion du budget
+CRAC | compte rendu annuel à la collectivité | Le bilan annuel d’une concession d’aménagement
+PLUi | plan local d’urbanisme intercommunal | Les règles de construction sur plusieurs communes
+SCOT | schéma de cohérence territoriale | Le cadre commun à plusieurs plans d’urbanisme

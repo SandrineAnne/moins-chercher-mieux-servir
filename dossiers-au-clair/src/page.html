@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'EMPREINTES'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="application-version" content="VERSION">
+<title>Dossiers au clair</title>
+<style id="style-aide"></style>
+<style id="style-outil"></style>
+</head>
+<body>
+<div id="appli"></div>
+<template id="page"><a class="evitement" href="#vue">Aller au contenu</a>
+<header class="entete">
+  <span class="logo"><img id="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23283583'/%3E%3Ccircle cx='30' cy='19' r='8.5' fill='%23ffd34d'/%3E%3Cpath d='M9 17.5a3 3 0 0 1 3-3h7.2l3.6 4H36a3 3 0 0 1 3 3V35a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3z' fill='%23fff' fill-opacity='.93'/%3E%3Cpath d='M9 25h30' stroke='%23283583' stroke-opacity='.18' stroke-width='2'/%3E%3C/svg%3E" alt="" width="44" height="44"></span>
+  <div class="titre"><h1 id="titre-guide">Dossiers au clair</h1><p id="etat-guide"></p></div>
+  <nav class="barre" id="barre" aria-label="Outils">
+    <button type="button" class="bouton" id="b-accueil" hidden><span data-icone="liste"></span>Accueil</button>
+    <button type="button" class="bouton" id="b-direction" hidden><span data-icone="bulle"></span>La direction</button>
+    <button type="button" class="bouton" id="b-ensemble" hidden><span data-icone="grille"></span>Toutes les directions</button>
+    <button type="button" class="bouton" id="b-affichage"><span data-icone="reglage"></span>Affichage</button>
+  </nav>
+</header>
+<div class="fond" id="fond" role="status" hidden></div>
+<main id="principal"><div id="vue"></div></main>
+<footer class="pied">
+  <p id="pied-guide"></p>
+  <p>Un défaut, une idée ? <a href="https://sandrineanne.github.io/ecrire/?outil=dossiers-au-clair" target="_blank" rel="noopener noreferrer">Écrire une carte postale</a>, sans compte. Le code : <a href="https://github.com/SandrineAnne/moins-chercher-mieux-servir/tree/main/dossiers-au-clair" target="_blank" rel="noopener noreferrer">dépôt GitHub</a>.</p>
+  <details><summary>Accessibilité : non conforme</summary>
+    <p>Cet outil n'a pas fait l'objet d'un audit d'accessibilité : il est donc déclaré non conforme. Il a été conçu pour être utilisable au clavier et avec un lecteur d'écran.</p>
+    <p>Une difficulté pour l'utiliser ? En parler à la personne qui conduit la démarche, qui proposera une solution.</p></details>
+</footer>
+<dialog id="d-affichage" class="moyenne" aria-labelledby="t-affichage"><div class="affichage"><h2 id="t-affichage">Affichage</h2><div id="choix"></div>
+  <p class="discret">Ces choix restent sur ce poste.</p><button type="button" class="bouton" id="b-fin-affichage">Fermer</button></div></dialog>
+<div class="annonce" id="annonce" role="status"></div>
+</template>
+<script id="tete" type="text/plain"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'EMPREINTES'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; frame-src 'self' blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="application-version" content="VERSION">
+<title>Dossiers au clair</title></script>
+<script id="profil" type="text/plain">{"nom": "Dossiers au clair", "titre": "Dossiers au clair", "archives": {"nom": "les Archives départementales", "mail": "", "page": "", "bordereau": ""}, "pdf": "non"}</script>
+<script id="plan-commun" type="text/plain" data-origine="Rangement proposé aux communes et intercommunalités, à valider"></script>
+<script id="plan-departement" type="text/plain" data-origine="Rangement proposé aux départements, à valider"></script>
+<script id="donnees-guide" type="text/plain"></script>
+<script id="donnees-exemple" type="text/plain"></script>
+<script id="donnees-exemple-dossier" type="text/plain"></script>
+<script id="lib-pdf" type="text/plain"></script>
+<script id="code-aide"></script>
+<script id="code-outil"></script>
+</body>
+</html>

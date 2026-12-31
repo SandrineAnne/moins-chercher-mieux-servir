@@ -1,0 +1,14 @@
+# Le fichier de l'équipe contient le texte des documents : il ne doit jamais arriver ici
+INTERNE*
+interne*
+Interne*
+Bazar compris - *
+*Sommaire*.csv
+Lignes trouv*.csv
+# Un dossier de vrais documents n'a rien à faire dans ce dépôt
+/essais-reels/
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+.DS_Store

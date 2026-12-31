@@ -1,0 +1,26 @@
+MOINS CHERCHER, MIEUX SERVIR
+Avant de lire un vrai dossier
+
+1. ESSAYER D'ABORD AVEC UN DOSSIER INVENTÉ
+   Ouvrir « Commencer ici.html » dans Chrome ou Edge. Chaque outil propose des dossiers inventés.
+
+2. CHOISIR UN PETIT DOSSIER D'ÉQUIPE
+   Un dossier que toute l'équipe a déjà le droit de lire. Pas un disque entier, pas des dossiers de personnes.
+   Le navigateur parle d'« importer ». En réalité, les fichiers sont lus sur place.
+
+3. PRÉVENIR
+   L'équipe : les outils regardent des dossiers, jamais le travail des agents.
+   Le délégué à la protection des données : un nom de fichier peut citer une personne.
+
+4. DEUX FICHIERS À GARDER À L'ABRI
+   « INTERNE - Bazar compris - ... » contient le texte de tous les documents lus.
+   Les listes de Dossiers au clair contiennent des noms de fichiers.
+   Ils restent dans le dossier de l'équipe. Ni courriel, ni mise en ligne.
+
+5. AVANT DE SUPPRIMER QUOI QUE CE SOIT
+   Faire une sauvegarde.
+   Les documents d'une administration sont des archives publiques : les supprimer demande le visa des Archives
+   départementales (code du patrimoine, article R. 212-14). Les outils ne le remplacent pas.
+
+Un défaut, une idée, sans compte : https://sandrineanne.github.io/ecrire/
+Le code et les nouvelles versions : https://github.com/SandrineAnne/moins-chercher-mieux-servir

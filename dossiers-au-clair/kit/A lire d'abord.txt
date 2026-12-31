@@ -1,0 +1,29 @@
+DOSSIERS AU CLAIR
+Moins chercher, mieux servir.
+
+1. ESSAYER
+   Double-cliquer sur « Dossiers au clair.html ». Il s'ouvre dans Chrome ou Edge. Rien à installer, internet est inutile.
+   Cliquer sur « Essayer avec un dossier inventé », puis suivre les étapes : Nettoyer, Ranger, Révéler les trésors, En parler.
+
+2. AVEC UN VRAI DOSSIER
+   « Choisir un dossier ». Le navigateur dit « importer » : en réalité, rien ne quitte l'ordinateur.
+   L'outil lit. Il ne modifie, ne déplace et ne supprime aucun fichier.
+   Commencer petit : un dossier d'équipe, quelques milliers de fichiers.
+
+3. AVANT DE SUPPRIMER QUOI QUE CE SOIT
+   Les documents d'une administration sont des archives publiques. Les supprimer demande le visa des Archives départementales
+   (code du patrimoine, article R. 212-14). L'outil prépare la demande, il ne la remplace pas.
+   Faire une sauvegarde. Prévenir les collègues qui utilisent le dossier.
+
+4. AVANT LE PREMIER VRAI DOSSIER
+   Demander l'avis du délégué à la protection des données : un nom de fichier peut citer une personne.
+   Garder les listes produites dans un dossier réservé.
+   Ne jamais s'en servir pour évaluer des personnes.
+
+5. ET L'IA ?
+   L'outil a été fabriqué avec l'aide d'une IA. Il fonctionne sans.
+
+C'est un prototype à essayer. Il n'est garanti contre aucun défaut : vérifier avant de décider.
+Le code et les nouvelles versions : https://github.com/SandrineAnne/moins-chercher-mieux-servir
+Un défaut, une idée, sans compte : https://sandrineanne.github.io/ecrire/?outil=dossiers-au-clair
+Licence : EUPL 1.2, voir LICENCE.txt

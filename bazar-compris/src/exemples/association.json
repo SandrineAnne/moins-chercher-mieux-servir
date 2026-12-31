@@ -1,0 +1,317 @@
+{
+ "v": 1,
+ "version": "0.6.0",
+ "date": 1798545600000,
+ "racine": "Les Amis du Sentier",
+ "titre": "Les Amis du Sentier",
+ "referent": "",
+ "equiv": "",
+ "docs": [
+  {
+   "c": "Assemblees/sans titre 3.docx",
+   "n": "sans titre 3",
+   "e": "docx",
+   "m": 1774000800000,
+   "t": 36524,
+   "b": [
+    [
+     "h",
+     "Les Amis du Sentier"
+    ],
+    [
+     "p",
+     "Assemblée générale du 20 mars 2026"
+    ],
+    [
+     "p",
+     "Résolution n° 2026-02"
+    ],
+    [
+     "p",
+     "Objet : Montant de la cotisation annuelle"
+    ],
+    [
+     "p",
+     "L’assemblée fixe la cotisation à vingt-cinq euros par adhérent."
+    ]
+   ],
+   "s": "ok",
+   "p": 1774000800000,
+   "A": {
+    "n": "2026-02",
+    "j": [
+     "2026-03-20"
+    ],
+    "s": "Assemblée générale",
+    "g": "Résolution"
+   },
+   "o": "Montant de la cotisation annuelle",
+   "l": 1774008000000
+  },
+  {
+   "c": "Assemblees/AG 2026 convocation.docx",
+   "n": "AG 2026 convocation",
+   "e": "docx",
+   "m": 1771581600000,
+   "t": 36518,
+   "b": [
+    [
+     "h",
+     "Convocation à l’assemblée générale"
+    ],
+    [
+     "p",
+     "Le 20 mars 2026 à dix-huit heures, au foyer. Ordre du jour : les comptes, la cotisation, les sorties de l’été. Un verre est offert à la fin."
+    ]
+   ],
+   "s": "ok",
+   "p": 1771581600000
+  },
+  {
+   "c": "Assemblees/resolution carte.docx",
+   "n": "resolution carte",
+   "e": "docx",
+   "m": 1741946400000,
+   "t": 36521,
+   "b": [
+    [
+     "h",
+     "Les Amis du Sentier"
+    ],
+    [
+     "p",
+     "Assemblée générale du 14 mars 2025"
+    ],
+    [
+     "p",
+     "Résolution n° 2025-03"
+    ],
+    [
+     "p",
+     "Objet : Montant de la cotisation annuelle"
+    ],
+    [
+     "p",
+     "L’assemblée fixe la cotisation à vingt euros par adhérent."
+    ]
+   ],
+   "s": "ok",
+   "p": 1741946400000,
+   "A": {
+    "n": "2025-03",
+    "j": [
+     "2025-03-14"
+    ],
+    "s": "Assemblée générale",
+    "g": "Résolution"
+   },
+   "o": "Montant de la cotisation annuelle",
+   "l": 1741953600000
+  },
+  {
+   "c": "Vrac/recette soupe du refuge.docx",
+   "n": "recette soupe du refuge",
+   "e": "docx",
+   "m": 1728122400000,
+   "t": 36484,
+   "b": [
+    [
+     "h",
+     "La soupe du refuge"
+    ],
+    [
+     "p",
+     "Pour vingt marcheurs : cinq kilos de légumes, deux heures de feu doux, et quelqu’un pour raconter des histoires."
+    ]
+   ],
+   "s": "ok",
+   "p": 1728122400000
+  },
+  {
+   "c": "Vrac/Copie de recette soupe du refuge.docx",
+   "n": "Copie de recette soupe du refuge",
+   "e": "docx",
+   "m": 1728208800000,
+   "t": 36484,
+   "b": [
+    [
+     "h",
+     "La soupe du refuge"
+    ],
+    [
+     "p",
+     "Pour vingt marcheurs : cinq kilos de légumes, deux heures de feu doux, et quelqu’un pour raconter des histoires."
+    ]
+   ],
+   "s": "ok",
+   "p": 1728208800000
+  },
+  {
+   "c": "Tresorerie/Subventions demandees.xlsx",
+   "n": "Subventions demandees",
+   "e": "xlsx",
+   "m": 1791453600000,
+   "t": 5132,
+   "b": [
+    [
+     "tr",
+     "numero_dossier\tstructure\tobjet\tmontant_accorde\tmontant_verse\tstatut"
+    ],
+    [
+     "tr",
+     "S-2026-01\tCommune\tBalisage\t800\t800\tTerminé"
+    ],
+    [
+     "tr",
+     "S-2026-02\tDépartement\tTopoguide\t2500\t1000\tEn cours"
+    ],
+    [
+     "tr",
+     "S-2026-03\tFondation\tJoëlette\t4000\t0\tEn cours"
+    ],
+    [
+     "tr",
+     "S-2026-04\tMagasin de sport\tCordes\t300\t300\tTerminé"
+    ]
+   ],
+   "s": "ok",
+   "z": {}
+  },
+  {
+   "c": "Partenaires/reponse mairie.docx",
+   "n": "reponse mairie",
+   "e": "docx",
+   "m": 1762164000000,
+   "t": 36510,
+   "b": [
+    [
+     "h",
+     "Objet : réparation du pont de bois"
+    ],
+    [
+     "p",
+     "Le 3 novembre 2025"
+    ],
+    [
+     "p",
+     "En réponse à votre courrier du 15 octobre 2025, la planche sera remplacée avant le 1er mars 2026. Merci pour votre vigilance."
+    ]
+   ],
+   "s": "ok",
+   "p": 1762164000000
+  },
+  {
+   "c": "Partenaires/Convention refuge.docx",
+   "n": "Convention refuge",
+   "e": "docx",
+   "m": 1775037600000,
+   "t": 36488,
+   "b": [
+    [
+     "h",
+     "Convention avec le refuge du Lac Clair"
+    ],
+    [
+     "p",
+     "Le refuge accueille les groupes à tarif réduit, du mois de mai au mois de septembre. La convention se termine le 31 mars 2027."
+    ]
+   ],
+   "s": "ok",
+   "p": 1775037600000
+  },
+  {
+   "c": "Partenaires/courrier pont.docx",
+   "n": "courrier pont",
+   "e": "docx",
+   "m": 1760522400000,
+   "t": 36494,
+   "b": [
+    [
+     "h",
+     "Objet : le pont de bois du sentier"
+    ],
+    [
+     "p",
+     "Le 15 octobre 2025"
+    ],
+    [
+     "p",
+     "Une planche manque sur le pont de bois. Le passage est dangereux. Une réparation est demandée avant le printemps."
+    ]
+   ],
+   "s": "ok",
+   "p": 1760522400000
+  },
+  {
+   "c": "Partenaires/note assurance.txt",
+   "n": "note assurance",
+   "e": "txt",
+   "m": 1768039200000,
+   "t": 100,
+   "b": [
+    [
+     "p",
+     "Assurance : le contrat couvre les sorties encadrées. Il faut déclarer un accident sous cinq jours."
+    ]
+   ],
+   "s": "ok"
+  },
+  {
+   "c": "Sorties/Materiel a emporter.docx",
+   "n": "Materiel a emporter",
+   "e": "docx",
+   "m": 1744970400000,
+   "t": 36437,
+   "b": [
+    [
+     "h",
+     "Matériel à emporter"
+    ],
+    [
+     "p",
+     "Trousse de secours, sifflet, carte et boussole."
+    ]
+   ],
+   "s": "ok",
+   "p": 1744970400000
+  },
+  {
+   "c": "Sorties/Compte rendu balisage.docx",
+   "n": "Compte rendu balisage",
+   "e": "docx",
+   "m": 1760263200000,
+   "t": 36490,
+   "b": [
+    [
+     "h",
+     "Compte rendu de la journée de balisage"
+    ],
+    [
+     "p",
+     "Douze kilomètres repeints. Le pont de bois est abîmé : une planche manque. À signaler à la commune."
+    ]
+   ],
+   "s": "ok",
+   "p": 1760263200000
+  },
+  {
+   "c": "Sorties/Fiche sortie crete.docx",
+   "n": "Fiche sortie crete",
+   "e": "docx",
+   "m": 1777716000000,
+   "t": 36495,
+   "b": [
+    [
+     "h",
+     "Sortie sur la crête"
+    ],
+    [
+     "p",
+     "Départ à huit heures du parking du lavoir. Prévoir de l’eau et un coupe-vent. En cas d’orage, la sortie est annulée."
+    ]
+   ],
+   "s": "ok",
+   "p": 1777716000000
+  }
+ ]
+}
