@@ -86,9 +86,11 @@ Aucun de ces textes n'est dans l'outil. Il n'en reste que des mots, sans rien de
 
 L'outil se croyait savant sur les collectivités. Puis il a été essayé sur des noms de fichiers de mairie écrits pour l'autre outil du kit, Dossiers au clair : « OM/composteurs commande », « CM/2026/DCM 22 ». Des noms courts, avec des abréviations. **Il n'en reconnaissait bien qu'un sur trois.** Il avait appris sur des délibérations, qui ont de longs titres. Les vrais fichiers n'en ont pas.
 
-Les deux outils partagent depuis le même vocabulaire. Sur 73 noms jamais regardés, l'outil passe de 24 à 44 bonnes missions, en laisse 20 de côté et se trompe 9 fois. C'est mieux, pas parfait.
+D'où deux corrections. D'abord, comprendre les abréviations : sur 73 noms jamais regardés, l'outil passe de 24 à 44 bonnes missions. Ensuite, partager le vocabulaire de Dossiers au clair, environ 3 000 mots.
 
-> **À retenir.** Un outil se juge mal lui-même. Un jeu d'essai écrit par d'autres montre ce qu'on ne voyait pas.
+Cette seconde correction a été annoncée un jour trop tôt. **Les mots étaient dans le fichier, mais l'outil les lisait au mauvais moment et les ignorait.** Les essais étaient tous verts : aucun ne posait la question. Le défaut a été vu le lendemain, en comptant les mots vraiment chargés. Une fois corrigé : 66 bonnes missions sur 73, 1 nom laissé de côté, 6 erreurs.
+
+> **À retenir.** Un outil se juge mal lui-même. Un jeu d'essai écrit par d'autres montre ce qu'on ne voyait pas. Et un essai vert ne prouve que ce qu'il vérifie.
 
 ## Les mesures
 
@@ -96,15 +98,15 @@ Les deux outils partagent depuis le même vocabulaire. Sur 73 noms jamais regard
 |---|---|---|
 | 40 questions sur un vrai dossier : le bon fichier en premier | 30 (0.2.5) | **39** |
 | La même chose, en triant simplement par nom et par date | 24 | |
-| 300 sujets sur 1 996 délibérations | 251 (0.3) | **287** |
+| 300 sujets sur 1 996 délibérations | 251 (0.3) | **286** |
 | 144 sujets votés plusieurs fois : le plus récent en premier | 61 (0.3) | **122** |
 | 60 numéros de délibération avec leur date | 0 (0.3) | **60** |
 | 200 questions sur le texte même des articles | 147 (0.3) | **154** |
-| 227 objets bretons servant de questions : la bonne matière en premier | 89 (sans l'univers) | **97** |
-| 73 noms de fichiers de mairie, très courts : la bonne mission | 24 (0.6.0) | **44** |
+| 227 objets bretons servant de questions : la bonne matière en premier | 89 (sans l'univers) | **100** |
+| 73 noms de fichiers de mairie, très courts : la bonne mission | 24 (0.6.0) | **66** |
 | 20 questions avec des mots de tous les jours | 9 (sans l'univers) | **14** |
 
-Le classement par mission a été comparé aux étiquettes posées par les collectivités : **80 % d'accord** sur les titres des délibérations du département, **69 %** sur les objets bretons, dont les erreurs n’ont jamais été regardées pour régler l’outil. Une partie des écarts n'en sont pas : un « budget de l'eau » est classé en finances par les uns, en eau par les autres.
+Le classement par mission a été comparé aux étiquettes posées par les collectivités : **76 % d'accord** sur les titres des délibérations du département, **69 %** sur les objets bretons, dont les erreurs n’ont jamais été regardées pour régler l’outil. Une partie des écarts n'en sont pas : un « budget de l'eau » est classé en finances par les uns, en eau par les autres.
 
 **Ce que ces chiffres ne disent pas.**
 
@@ -121,7 +123,7 @@ Le classement par mission a été comparé aux étiquettes posées par les colle
 3. **Mesurer avant de changer**, avec des questions tirées au sort.
 4. **Garder ce qui améliore, retirer le reste.** Lire les gros PDF par morceaux n'apportait rien : supprimé.
 5. **Modifier, ne pas réécrire.** Une version toute neuve oublie les petites corrections que personne ne pense à redemander.
-6. **Un défaut corrigé, un test ajouté.** Il y en a 107.
+6. **Un défaut corrigé, un test ajouté.** Il y en a 108.
 7. **Écouter celle qui utilise l'outil.** La meilleure correction de la 0.4 vient d'une question posée au bon moment.
 8. **Dire ce qui n'est pas prouvé.**
 

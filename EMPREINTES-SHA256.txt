@@ -1,4 +1,4 @@
-fedc47fbb850db19142c8d32283c5baf12ca25d4c0bb333141993c2ddca8576b  bazar-compris/Bazar-compris.html
+c3901ac8e4a07c82d747073653d8ebdb3e2c1af0a3aac8f245a6854686122b6e  bazar-compris/Bazar-compris.html
 83ec21985424e8c85fa9a2229cde1b0d6b5cccecc929ce482f5dd97c4c7fadb5  dossiers-au-clair/index.html
 28b53c1c945dbb00d05c7ef3ad2438f2eed8cc5d120766986843829c313d98bf  dossiers-au-clair/Dossiers-au-clair.zip
-0f187006e2ddde09ecf2d31c6d4ebbeba85ce6fe01813db698beb788716f5edd  Kit-moins-chercher-mieux-servir.zip
+0658cff023122c262451df883971adf8dabe2b50d9cc109ade3065728bcd3424  Kit-moins-chercher-mieux-servir.zip

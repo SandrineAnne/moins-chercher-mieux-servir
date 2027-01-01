@@ -91,7 +91,7 @@ Pour effacer les réglages : supprimer les données du site dans le navigateur.
 | Fabrication identique | `python3 assembler.py` redonne les deux outils à l'octet près, sur tous les ordinateurs. GitHub le vérifie à chaque changement. Rien n'est téléchargé. Un zip peut varier d'une machine à l'autre, pas son contenu |
 | Empreintes publiées | [`EMPREINTES-SHA256.txt`](EMPREINTES-SHA256.txt). Sous Windows : `Get-FileHash fichier`. Ailleurs : `sha256sum -c EMPREINTES-SHA256.txt` |
 | Composants figés et listés | [Bazar compris](bazar-compris/LICENCES-TIERS.md), [Dossiers au clair](dossiers-au-clair/LICENCES-TIERS.md) |
-| Essais automatiques | 107 contrôles pour Bazar compris, 213 règles et 18 étapes pour Dossiers au clair, 35 pour la sécurité |
+| Essais automatiques | 108 contrôles pour Bazar compris, 213 règles et 18 étapes pour Dossiers au clair, 35 pour la sécurité |
 | Robot d'essais | Droits en lecture seule, actions épinglées à une version exacte |
 | Aucun document réel dans ce dépôt | Tous les exemples sont inventés |
 

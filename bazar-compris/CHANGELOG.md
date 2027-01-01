@@ -1,11 +1,16 @@
 # Journal des versions
 
+## [0.6.3] — 2027-01-01
+- **Corrigé : les mots partagés avec Dossiers au clair n'étaient jamais chargés.** La 0.6.1 les annonçait, ils étaient dans le fichier, mais l'outil les lisait trop tôt et les ignorait. Un essai le vérifie maintenant.
+- Sur 73 noms de fichiers de mairie jamais regardés, la bonne mission passe de 44 à 66. Sur les délibérations d'un département, aux longs titres, rien ne gagne : 1 063 bonnes au lieu de 1 074, sur 1 389.
+- À l'accueil, « Pour essayer » ne propose plus une recherche à laquelle le dossier ne répond pas.
+
 ## [0.6.2] — 2026-12-31
 
 - **Mettre à jour sans crainte** : dans « Aide », un lien dit si le fichier téléchargé est à jour, et une page explique comment le remplacer, pas à pas, sans perdre son travail. Rien ne part tout seul : il faut cliquer.
 
 ## [0.6.1] — 2026-12-31
-- **Un vocabulaire partagé avec Dossiers au clair** : environ 3 000 mots de plus pour reconnaître les missions des collectivités.
+- **Un vocabulaire partagé avec Dossiers au clair** : environ 3 000 mots de plus pour reconnaître les missions des collectivités. *Annoncé à tort : ces mots ne sont chargés que depuis la 0.6.3.*
 - Les abréviations courantes en mairie sont comprises : « urba », « compta », « biblio », « périsco ».
 - Un nom de dossier clair suffit à dire la mission. « Tarifs cantine » va à l'école, pas aux finances.
 

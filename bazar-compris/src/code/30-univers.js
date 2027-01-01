@@ -6,6 +6,7 @@ var UNIVERS_TEXTE = "{{UNIVERS}}",
     / (conseil (?:municipal|communautaire|departemental|regional|syndical)|communautes? de communes|communaute d agglomeration|deliberations?|collectivites? territoriales?|code general des collectivites|cgct|intercommunalites?|epci|ccas|hotel de ville|mairie|conseillers? (?:municipal|municipaux|departemental|departementaux|communautaires?)|syndicat (?:mixte|intercommunal)|m57|m14|controle de legalite|fonction publique territoriale|police municipale|listes? electorales?|budget primitif|cnfpt|rifseep|fctva|detr|dsil|clect)(?= )/g;
 function lireUnivers(texte3) {
   let u = { missions: [], mots: [], pieces: [] },
+    suites = [],
     ou = "";
   for (let l of texte3.split(/\r?\n/)) {
     l = l.trim();
@@ -25,12 +26,16 @@ function lireUnivers(texte3) {
     }
     let [a, b, c] = l.split("|").map((t) => t.trim());
     if (ou === "suite") {
-      let m2 = u.missions.find((x2) => x2.nom === a);
-      m2 && b && m2.mots.push(...b.split(/\s*,\s*/));
+      b && suites.push([a, b.split(/\s*,\s*/)]);
       continue;
     }
     ou === "missions" && c && u.missions.push({ nom: a, qui: b, commune: /^chaque/i.test(b), mots: c.split(/\s*,\s*/) });
     ou === "pieces" && c && u.pieces.push({ sigle: a, nom: b, dit: c });
+  }
+  /* les compléments se rangent à la fin : peu importe l'ordre des fichiers */
+  for (let [nom, mots] of suites) {
+    let m = u.missions.find((x2) => x2.nom === nom);
+    m && m.mots.push(...mots);
   }
   return u;
 }

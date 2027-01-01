@@ -62,7 +62,9 @@ function idees() {
   ].slice(0, 5);
   for (let g of E.equiv.groupes) {
     if (l.length >= 3) break;
-    g[0].length > 4 && chercher(E.prepares, g[0], E.equiv, E.index).resultats.length > 1 && l.push(g[0]);
+    /* proposer seulement une recherche à laquelle le dossier répond vraiment */
+    let r = g[0].length > 4 && chercher(E.prepares, g[0], E.equiv, E.index);
+    r && r.resultats.length > 1 && !r.partiel && l.push(g[0]);
   }
   return l;
 }
